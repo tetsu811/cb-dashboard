@@ -2,7 +2,8 @@ name: Update Cybersecurity Dashboard
 
 on:
   schedule:
-    # 美股收盤後，待日線資料完成再刷新。
+    # 美股收盤後錯開重試；只有交易日真的前進才會提交，因此同一個
+    # 收盤日最多發布一次。三個時段用來吸收 GitHub 排程延遲與行情源延遲。
     - cron: '50 22 * * 1-5'
     - cron: '50 23 * * 1-5'
     - cron: '50 0 * * 2-6'
@@ -33,15 +34,50 @@ jobs:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
         run: python generate_cybersecurity.py
 
+      - name: Verify a complete new trading session
+        id: freshness
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          from pathlib import Path
+
+          previous = json.loads(
+              subprocess.check_output(
+                  ["git", "show", "HEAD:cybersecurity_latest.json"],
+                  text=True,
+              )
+          )
+          current = json.loads(Path("cybersecurity_latest.json").read_text())
+          tickers = current.get("tickers", {})
+          dates = set(tickers.values())
+
+          if current.get("failed") or current.get("updated") != current.get("total"):
+              raise SystemExit(f"incomplete quote refresh: {current}")
+          if len(tickers) != 18 or len(dates) != 1 or current.get("trade_date") not in dates:
+              raise SystemExit(f"inconsistent trade dates: {current}")
+
+          old_date = previous.get("trade_date")
+          new_date = current["trade_date"]
+          if new_date < old_date:
+              raise SystemExit(f"trade date moved backwards: {old_date} -> {new_date}")
+
+          advanced = new_date > old_date
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"updated={'true' if advanced else 'false'}\n")
+          print(
+              f"Verified {len(tickers)} tickers: {old_date} -> {new_date}; "
+              f"publish={advanced}"
+          )
+          PY
+
       - name: Commit and push
+        if: steps.freshness.outputs.updated == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add cybersecurity.html cybersecurity_latest.json
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Auto update cybersecurity dashboard $(date -u +%Y-%m-%d)"
-            git pull --rebase --autostash origin main
-            git push
-          fi
+          git commit -m "Auto update cybersecurity dashboard $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin main
+          git push
