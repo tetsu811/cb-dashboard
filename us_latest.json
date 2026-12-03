@@ -1,924 +1,14 @@
 {
-  "fetched_at": "2026-12-03T21:41:32.110601",
+  "fetched_at": "2026-12-03T22:12:47.273042",
   "trade_date": "2026-12-03",
   "sectors": [
     {
       "code": "XLK",
       "name_zh": "科技",
       "name_en": "Technology",
-      "status": "ok",
-      "as_of": "2026-12-03",
-      "close": 167.08999633789062,
-      "day_pct": 1.8406709812013755,
-      "pct_5d": 7.253356145284373,
-      "pct_20d": -5.331446834056308,
-      "volume": 12803953,
-      "vol_ratio": 0.7611618758987706,
-      "ma20": 164.04049987792968,
-      "ma50": 179.97199981689454,
-      "ma200": 172.12235008239747,
-      "above_ma20": true,
-      "above_ma50": false,
-      "above_ma200": false,
-      "holdings_count": 10,
-      "gainers": [
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "weight": 0.045416098,
-          "day_pct": 7.139266559427915,
-          "contribution": 0.32423762971110104,
-          "tech": {
-            "close": 490.42999267578125,
-            "pct_5d": 20.78663994045453,
-            "pct_20d": 0.33757393931934665,
-            "vol_vs_yday": 1.2061404434373095,
-            "vol_ratio": 0.6048132128448914,
-            "above_ma20": true,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 476.89300231933595,
-            "ma50": 534.4583978271485,
-            "ma200": 439.1306500244141,
-            "rsi": 50.726693756174136
-          },
-          "news": [
-            {
-              "symbol": "AMD",
-              "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-              "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T20:11:23+00:00",
-              "ts_epoch": 1796328683.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMD",
-              "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-              "provider": "Reuters",
-              "timestamp": "2026-12-03T21:14:10+00:00",
-              "ts_epoch": 1796332450.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMD",
-              "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-              "provider": "Simply Wall St.",
-              "timestamp": "2026-12-03T19:08:25+00:00",
-              "ts_epoch": 1796324905.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "wins",
-                "partnership"
-              ]
-            }
-          ],
-          "chip": {
-            "insider_buys": 34,
-            "insider_sells": 17,
-            "insider_net_shares": 0.107,
-            "institutional_pct": 75.335
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [
-              {
-                "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-                "sentiment": "positive"
-              },
-              {
-                "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/amd-jumps-8-waymo-deal-153537619.html",
-                "sentiment": "positive"
-              }
-            ],
-            "guidance": [],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 34,
-              "sells": 17,
-              "net_shares": 0.107
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": 7.139266559427915,
-              "vol_vs_yday": 1.2061404434373095
-            },
-            "reasons": [
-              "訂單/合約"
-            ],
-            "conclusion": "放量漲幅主因疑為：訂單/合約"
-          }
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "weight": 0.0403578,
-          "day_pct": 5.7803178907629205,
-          "contribution": 0.2332809133718318,
-          "tech": {
-            "close": 761.0999755859375,
-            "pct_5d": 26.58627452572766,
-            "pct_20d": -4.291840815998227,
-            "vol_vs_yday": 1.03154739817871,
-            "vol_ratio": 0.8764405230835595,
-            "above_ma20": true,
-            "above_ma50": false,
-            "above_ma200": false,
-            "ma20": 705.1350036621094,
-            "ma50": 862.361201171875,
-            "ma200": 783.9437013244628,
-            "rsi": 50.80686665646472
-          },
-          "news": [
-            {
-              "symbol": "MU",
-              "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-              "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-              "provider": "TipRanks",
-              "timestamp": "2026-12-03T21:36:33+00:00",
-              "ts_epoch": 1796333793.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "MU",
-              "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-              "provider": "Reuters",
-              "timestamp": "2026-12-03T21:14:10+00:00",
-              "ts_epoch": 1796332450.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "MU",
-              "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html",
-              "provider": "24/7 Wall St.",
-              "timestamp": "2026-12-03T20:11:29+00:00",
-              "ts_epoch": 1796328689.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 3,
-            "insider_sells": 11,
-            "insider_net_shares": -0.071,
-            "institutional_pct": 70.5
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "CSCO",
-          "name": "Cisco Systems Inc",
-          "weight": 0.0253917,
-          "day_pct": 7.511824658707944,
-          "contribution": 0.1907379981865145,
-          "tech": {
-            "close": 109.05999755859375,
-            "pct_5d": 15.774948080429695,
-            "pct_20d": 5.26010705157518,
-            "vol_vs_yday": 1.8321140253187573,
-            "vol_ratio": 1.3613804948505666,
-            "above_ma20": true,
-            "above_ma50": true,
-            "above_ma200": true,
-            "ma20": 97.46349983215332,
-            "ma50": 104.65979965209961,
-            "ma200": 103.39349979400635,
-            "rsi": 62.078987878359655
-          },
-          "news": [
-            {
-              "symbol": "CSCO",
-              "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-              "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo",
-              "provider": "Barrons.com",
-              "timestamp": "2026-12-03T18:12:50+00:00",
-              "ts_epoch": 1796321570.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "CSCO",
-              "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-              "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-              "provider": "Investor's Business Daily",
-              "timestamp": "2026-12-03T17:57:42+00:00",
-              "ts_epoch": 1796320662.0,
-              "category": "guidance",
-              "category_label": "指引修訂",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "upgrades"
-              ]
-            },
-            {
-              "symbol": "CSCO",
-              "title": "Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth",
-              "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-sees-ai-fueling-faster-171556571.html",
-              "provider": "MarketBeat",
-              "timestamp": "2026-12-03T17:15:56+00:00",
-              "ts_epoch": 1796318156.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 5,
-            "insider_sells": 20,
-            "insider_net_shares": -0.153,
-            "institutional_pct": 82.545996
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [],
-            "guidance": [
-              {
-                "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-                "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-                "sentiment": "positive"
-              }
-            ],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 5,
-              "sells": 20,
-              "net_shares": -0.153
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": 7.511824658707944,
-              "vol_vs_yday": 1.8321140253187573
-            },
-            "reasons": [
-              "分析師指引"
-            ],
-            "conclusion": "放量漲幅主因疑為：分析師指引"
-          }
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "MSFT",
-          "name": "Microsoft Corp",
-          "weight": 0.117986,
-          "day_pct": -1.978852357465899,
-          "contribution": -0.23347687424797153,
-          "tech": {
-            "close": 467.1099853515625,
-            "pct_5d": -4.657809822906723,
-            "pct_20d": -15.95717963103709,
-            "vol_vs_yday": 0.8699329247590776,
-            "vol_ratio": 0.6734673707528805,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 505.29749603271483,
-            "ma50": 517.6997991943359,
-            "ma200": 446.86104888916014,
-            "rsi": 31.766415431064004
-          },
-          "news": [
-            {
-              "symbol": "MSFT",
-              "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-              "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T16:33:17+00:00",
-              "ts_epoch": 1796315597.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "MSFT",
-              "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-              "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-02T22:00:11+00:00",
-              "ts_epoch": 1796248811.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
-            },
-            {
-              "symbol": "MSFT",
-              "title": "5 Best Dow Jones Stocks To Buy Right Now",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-              "provider": "Insider Monkey",
-              "timestamp": "2026-12-03T21:26:11+00:00",
-              "ts_epoch": 1796333171.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 17,
-            "insider_sells": 10,
-            "insider_net_shares": 0.033,
-            "institutional_pct": 76.941
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "AAPL",
-          "name": "Apple Inc",
-          "weight": 0.15312271,
-          "day_pct": -1.1682592850565165,
-          "contribution": -0.17888702771051632,
-          "tech": {
-            "close": 346.8500061035156,
-            "pct_5d": -2.455138308796745,
-            "pct_20d": -0.7610665182073428,
-            "vol_vs_yday": 1.0678683845661796,
-            "vol_ratio": 0.6947694968225945,
-            "above_ma20": false,
-            "above_ma50": true,
-            "above_ma200": true,
-            "ma20": 351.0845016479492,
-            "ma50": 344.4982019042969,
-            "ma200": 306.6036001586914,
-            "rsi": 47.84420365401798
-          },
-          "news": [
-            {
-              "symbol": "AAPL",
-              "title": "Meta considers smartphone and 'constellation' of other AI devices",
-              "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-03T18:57:35+00:00",
-              "ts_epoch": 1796324255.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AAPL",
-              "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-              "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T16:33:17+00:00",
-              "ts_epoch": 1796315597.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AAPL",
-              "title": "Apple's new iPhone Duo is already showing cracking signs",
-              "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T15:07:05+00:00",
-              "ts_epoch": 1796310425.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 11,
-            "insider_sells": 22,
-            "insider_net_shares": 0.001,
-            "institutional_pct": 66.502
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "weight": 0.15076919,
-          "day_pct": -0.7579711885260965,
-          "contribution": -0.11427870213741685,
-          "tech": {
-            "close": 150.57000732421875,
-            "pct_5d": 0.8506391470204155,
-            "pct_20d": -24.763901638644313,
-            "vol_vs_yday": 1.2620705672516914,
-            "vol_ratio": 0.6975069353084218,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": false,
-            "ma20": 159.21850204467773,
-            "ma50": 196.427001953125,
-            "ma200": 202.02035034179687,
-            "rsi": 39.21099399926066
-          },
-          "news": [
-            {
-              "symbol": "NVDA",
-              "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-              "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T21:25:31+00:00",
-              "ts_epoch": 1796333131.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "NVDA",
-              "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-              "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-03T21:18:08+00:00",
-              "ts_epoch": 1796332688.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "NVDA",
-              "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-              "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-03T20:53:44+00:00",
-              "ts_epoch": 1796331224.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 18,
-            "insider_sells": 9,
-            "insider_net_shares": -0.004,
-            "institutional_pct": 71.607
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [],
-            "guidance": [],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 18,
-              "sells": 9,
-              "net_shares": -0.004
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": -0.7579711885260965,
-              "vol_vs_yday": 1.2620705672516914
-            },
-            "reasons": [],
-            "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
-          }
-        }
-      ],
-      "surges": [
-        {
-          "symbol": "CSCO",
-          "name": "Cisco Systems Inc",
-          "weight": 0.0253917,
-          "day_pct": 7.511824658707944,
-          "contribution": 0.1907379981865145,
-          "tech": {
-            "close": 109.05999755859375,
-            "pct_5d": 15.774948080429695,
-            "pct_20d": 5.26010705157518,
-            "vol_vs_yday": 1.8321140253187573,
-            "vol_ratio": 1.3613804948505666,
-            "above_ma20": true,
-            "above_ma50": true,
-            "above_ma200": true,
-            "ma20": 97.46349983215332,
-            "ma50": 104.65979965209961,
-            "ma200": 103.39349979400635,
-            "rsi": 62.078987878359655
-          },
-          "news": [
-            {
-              "symbol": "CSCO",
-              "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-              "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo",
-              "provider": "Barrons.com",
-              "timestamp": "2026-12-03T18:12:50+00:00",
-              "ts_epoch": 1796321570.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "CSCO",
-              "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-              "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-              "provider": "Investor's Business Daily",
-              "timestamp": "2026-12-03T17:57:42+00:00",
-              "ts_epoch": 1796320662.0,
-              "category": "guidance",
-              "category_label": "指引修訂",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "upgrades"
-              ]
-            },
-            {
-              "symbol": "CSCO",
-              "title": "Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth",
-              "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-sees-ai-fueling-faster-171556571.html",
-              "provider": "MarketBeat",
-              "timestamp": "2026-12-03T17:15:56+00:00",
-              "ts_epoch": 1796318156.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 5,
-            "insider_sells": 20,
-            "insider_net_shares": -0.153,
-            "institutional_pct": 82.545996
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [],
-            "guidance": [
-              {
-                "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
-                "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-                "sentiment": "positive"
-              }
-            ],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 5,
-              "sells": 20,
-              "net_shares": -0.153
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": 7.511824658707944,
-              "vol_vs_yday": 1.8321140253187573
-            },
-            "reasons": [
-              "分析師指引"
-            ],
-            "conclusion": "放量漲幅主因疑為：分析師指引"
-          }
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "weight": 0.15076919,
-          "day_pct": -0.7579711885260965,
-          "contribution": -0.11427870213741685,
-          "tech": {
-            "close": 150.57000732421875,
-            "pct_5d": 0.8506391470204155,
-            "pct_20d": -24.763901638644313,
-            "vol_vs_yday": 1.2620705672516914,
-            "vol_ratio": 0.6975069353084218,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": false,
-            "ma20": 159.21850204467773,
-            "ma50": 196.427001953125,
-            "ma200": 202.02035034179687,
-            "rsi": 39.21099399926066
-          },
-          "news": [
-            {
-              "symbol": "NVDA",
-              "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-              "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T21:25:31+00:00",
-              "ts_epoch": 1796333131.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "NVDA",
-              "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-              "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-03T21:18:08+00:00",
-              "ts_epoch": 1796332688.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "NVDA",
-              "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-              "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-03T20:53:44+00:00",
-              "ts_epoch": 1796331224.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 18,
-            "insider_sells": 9,
-            "insider_net_shares": -0.004,
-            "institutional_pct": 71.607
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [],
-            "guidance": [],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 18,
-              "sells": 9,
-              "net_shares": -0.004
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": -0.7579711885260965,
-              "vol_vs_yday": 1.2620705672516914
-            },
-            "reasons": [],
-            "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
-          }
-        },
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "weight": 0.045416098,
-          "day_pct": 7.139266559427915,
-          "contribution": 0.32423762971110104,
-          "tech": {
-            "close": 490.42999267578125,
-            "pct_5d": 20.78663994045453,
-            "pct_20d": 0.33757393931934665,
-            "vol_vs_yday": 1.2061404434373095,
-            "vol_ratio": 0.6048132128448914,
-            "above_ma20": true,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 476.89300231933595,
-            "ma50": 534.4583978271485,
-            "ma200": 439.1306500244141,
-            "rsi": 50.726693756174136
-          },
-          "news": [
-            {
-              "symbol": "AMD",
-              "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-              "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-03T20:11:23+00:00",
-              "ts_epoch": 1796328683.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMD",
-              "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-              "provider": "Reuters",
-              "timestamp": "2026-12-03T21:14:10+00:00",
-              "ts_epoch": 1796332450.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMD",
-              "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-              "provider": "Simply Wall St.",
-              "timestamp": "2026-12-03T19:08:25+00:00",
-              "ts_epoch": 1796324905.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "wins",
-                "partnership"
-              ]
-            }
-          ],
-          "chip": {
-            "insider_buys": 34,
-            "insider_sells": 17,
-            "insider_net_shares": 0.107,
-            "institutional_pct": 75.335
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          },
-          "attribution": {
-            "orders": [
-              {
-                "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-                "sentiment": "positive"
-              },
-              {
-                "title": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/amd-jumps-8-waymo-deal-153537619.html",
-                "sentiment": "positive"
-              }
-            ],
-            "guidance": [],
-            "insider_news": [],
-            "insider_chip": {
-              "buys": 34,
-              "sells": 17,
-              "net_shares": 0.107
-            },
-            "earnings": {
-              "past": null,
-              "upcoming": null,
-              "news": []
-            },
-            "fundamentals": {
-              "day_pct": 7.139266559427915,
-              "vol_vs_yday": 1.2061404434373095
-            },
-            "reasons": [
-              "訂單/合約"
-            ],
-            "conclusion": "放量漲幅主因疑為：訂單/合約"
-          }
-        }
-      ],
-      "news": [
-        {
-          "symbol": "MU",
-          "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-          "provider": "TipRanks",
-          "timestamp": "2026-12-03T21:36:33+00:00",
-          "ts_epoch": 1796333793.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "AAPL",
-          "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html",
-          "provider": "Insider Monkey",
-          "timestamp": "2026-12-03T21:31:49+00:00",
-          "ts_epoch": 1796333509.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "MSFT",
-          "title": "5 Best Dow Jones Stocks To Buy Right Now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-          "provider": "Insider Monkey",
-          "timestamp": "2026-12-03T21:26:11+00:00",
-          "ts_epoch": 1796333171.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "NVDA",
-          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-          "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-          "provider": "Yahoo Finance Video",
-          "timestamp": "2026-12-03T21:25:31+00:00",
-          "ts_epoch": 1796333131.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "AAPL",
-          "title": "The Best Dividend Stocks To Buy Now",
-          "url": "https://finance.yahoo.com/video/best-dividend-stocks-buy-now-212025426.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-03T21:20:25+00:00",
-          "ts_epoch": 1796332825.0,
-          "category": "order",
-          "category_label": "訂單 / 合約",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "deal"
-          ]
-        },
-        {
-          "symbol": "NVDA",
-          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
-          "provider": "Yahoo Finance",
-          "timestamp": "2026-12-03T21:18:08+00:00",
-          "ts_epoch": 1796332688.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        }
-      ],
-      "earnings": [
-        {
-          "symbol": "AVGO",
-          "name": "Broadcom Inc",
-          "weight": 0.0472298,
-          "day_pct": 1.0929608005655123,
-          "past": null,
-          "upcoming": {
-            "date": "2026-12-09",
-            "eps_est": 3.83,
-            "eps_actual": null,
-            "surprise_pct": null
-          }
-        }
-      ]
+      "status": "error",
+      "day_pct": 0,
+      "holdings": []
     },
     {
       "code": "XLF",
@@ -930,8 +20,8 @@
       "day_pct": -1.0662482435122467,
       "pct_5d": 0.15926412185645056,
       "pct_20d": -4.391895701538607,
-      "volume": 38545996,
-      "vol_ratio": 0.9352148105859844,
+      "volume": 38596130,
+      "vol_ratio": 0.9364311771137535,
       "ma20": 57.061499977111815,
       "ma50": 55.99460006713867,
       "ma200": 54.16740003585815,
@@ -951,8 +41,8 @@
             "close": 320.9100036621094,
             "pct_5d": 1.3165415029054994,
             "pct_20d": -8.860862510985502,
-            "vol_vs_yday": 1.0418562143858436,
-            "vol_ratio": 0.7875734632833246,
+            "vol_vs_yday": 1.0600143822024795,
+            "vol_ratio": 0.8012998210251727,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -1020,8 +110,8 @@
             "close": 47.4900016784668,
             "pct_5d": -2.163162787919659,
             "pct_20d": -8.018592492737998,
-            "vol_vs_yday": 1.131866973731558,
-            "vol_ratio": 1.1203724921916607,
+            "vol_vs_yday": 1.1424297948902482,
+            "vol_ratio": 1.130828044425967,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -1089,8 +179,8 @@
             "close": 430.3299865722656,
             "pct_5d": 1.3996493128493492,
             "pct_20d": -1.4293287782637276,
-            "vol_vs_yday": 0.9705050628919799,
-            "vol_ratio": 0.7431673544073536,
+            "vol_vs_yday": 0.9758871448092218,
+            "vol_ratio": 0.7472887008408502,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -1100,6 +190,18 @@
             "rsi": 60.09472538990322
           },
           "news": [
+            {
+              "symbol": "V",
+              "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/visas-dividend-gives-2008-ipo-214002190.html",
+              "provider": "Motley Fool",
+              "timestamp": "2026-12-03T21:40:02+00:00",
+              "ts_epoch": 1796334002.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
             {
               "symbol": "V",
               "title": "5 Best Dow Jones Stocks To Buy Right Now",
@@ -1123,18 +225,6 @@
               "category_label": "一般新聞",
               "sentiment": "positive",
               "matched_keywords": []
-            },
-            {
-              "symbol": "V",
-              "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
-              "provider": "Zacks",
-              "timestamp": "2026-12-03T13:31:00+00:00",
-              "ts_epoch": 1796304660.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
             }
           ],
           "chip": {
@@ -1151,6 +241,18 @@
       ],
       "surges": [],
       "news": [
+        {
+          "symbol": "V",
+          "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visas-dividend-gives-2008-ipo-214002190.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-03T21:40:02+00:00",
+          "ts_epoch": 1796334002.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
         {
           "symbol": "BAC",
           "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
@@ -1210,18 +312,6 @@
           "category_label": "一般新聞",
           "sentiment": "positive",
           "matched_keywords": []
-        },
-        {
-          "symbol": "JPM",
-          "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html",
-          "provider": "Simply Wall St.",
-          "timestamp": "2026-12-03T19:08:19+00:00",
-          "ts_epoch": 1796324899.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
         }
       ],
       "earnings": []
@@ -1236,8 +326,8 @@
       "day_pct": -0.7180113640796626,
       "pct_5d": -0.6315268127040086,
       "pct_20d": -3.7646310512409187,
-      "volume": 10796884,
-      "vol_ratio": 0.8244249885081695,
+      "volume": 10798349,
+      "vol_ratio": 0.8245368525059826,
       "ma20": 184.20050125122071,
       "ma50": 178.78960021972657,
       "ma200": 161.91340003967287,
@@ -1256,8 +346,8 @@
             "close": 362.9700012207031,
             "pct_5d": 4.847048921390207,
             "pct_20d": -11.336656189496729,
-            "vol_vs_yday": 0.7648386365924882,
-            "vol_ratio": 0.7658203958226076,
+            "vol_vs_yday": 0.8513115496928809,
+            "vol_ratio": 0.8524043069512509,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -1325,8 +415,8 @@
             "close": 142.75,
             "pct_5d": 1.753515454840615,
             "pct_20d": -5.061186871149593,
-            "vol_vs_yday": 0.7012737391934462,
-            "vol_ratio": 0.6577116996619375,
+            "vol_vs_yday": 0.7033796962590956,
+            "vol_ratio": 0.6596868379334154,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": true,
@@ -1398,8 +488,8 @@
             "close": 1390.949951171875,
             "pct_5d": -0.09122261984280122,
             "pct_20d": -1.9069273583539603,
-            "vol_vs_yday": 0.7457798758787023,
-            "vol_ratio": 0.7881046588609739,
+            "vol_vs_yday": 0.7649216153416277,
+            "vol_ratio": 0.8083327375975582,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -1467,8 +557,8 @@
             "close": 264.3800048828125,
             "pct_5d": -3.4898143656980407,
             "pct_20d": -4.321077781167149,
-            "vol_vs_yday": 0.7229529024362549,
-            "vol_ratio": 0.6686141377274435,
+            "vol_vs_yday": 0.7262000227097816,
+            "vol_ratio": 0.671617197144544,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": true,
@@ -1536,8 +626,8 @@
             "close": 102.11000061035156,
             "pct_5d": -5.4537031385633705,
             "pct_20d": -11.60072831621558,
-            "vol_vs_yday": 1.5788525045321662,
-            "vol_ratio": 1.2410193473681237,
+            "vol_vs_yday": 1.5877479625667577,
+            "vol_ratio": 1.2480114099534128,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": true,
@@ -1616,7 +706,7 @@
             },
             "fundamentals": {
               "day_pct": -3.7424596080096517,
-              "vol_vs_yday": 1.5788525045321662
+              "vol_vs_yday": 1.5877479625667577
             },
             "reasons": [
               "訂單/合約"
@@ -1636,8 +726,8 @@
             "close": 102.11000061035156,
             "pct_5d": -5.4537031385633705,
             "pct_20d": -11.60072831621558,
-            "vol_vs_yday": 1.5788525045321662,
-            "vol_ratio": 1.2410193473681237,
+            "vol_vs_yday": 1.5877479625667577,
+            "vol_ratio": 1.2480114099534128,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": true,
@@ -1716,7 +806,7 @@
             },
             "fundamentals": {
               "day_pct": -3.7424596080096517,
-              "vol_vs_yday": 1.5788525045321662
+              "vol_vs_yday": 1.5877479625667577
             },
             "reasons": [
               "訂單/合約"
@@ -1811,8 +901,8 @@
       "day_pct": -0.4861601551729322,
       "pct_5d": 2.791725967260672,
       "pct_20d": -1.2752433292224974,
-      "volume": 6228549,
-      "vol_ratio": 0.6378850668885617,
+      "volume": 6233814,
+      "vol_ratio": 0.6384242719068041,
       "ma20": 118.87200012207032,
       "ma50": 115.44519989013672,
       "ma200": 115.43979988098144,
@@ -1831,8 +921,8 @@
             "close": 281.0,
             "pct_5d": -0.881834215167554,
             "pct_20d": 0.2783522860249077,
-            "vol_vs_yday": 0.8293563614719948,
-            "vol_ratio": 0.7501240036087278,
+            "vol_vs_yday": 0.9207885392935574,
+            "vol_ratio": 0.8328212306058728,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -1900,8 +990,8 @@
             "close": 137.52999877929688,
             "pct_5d": -5.859400214368815,
             "pct_20d": -4.99447084960869,
-            "vol_vs_yday": 0.8052475412065084,
-            "vol_ratio": 0.619490299132832,
+            "vol_vs_yday": 0.8183707754830717,
+            "vol_ratio": 0.629586221084233,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -1957,8 +1047,8 @@
             "close": 238.0800018310547,
             "pct_5d": 1.0311937184423359,
             "pct_20d": 3.7928314426041165,
-            "vol_vs_yday": 0.9718132870169345,
-            "vol_ratio": 0.6325806064117693,
+            "vol_vs_yday": 0.9719817629179331,
+            "vol_ratio": 0.6326902721150924,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -2028,8 +1118,8 @@
             "close": 258.7799987792969,
             "pct_5d": 5.870804129405616,
             "pct_20d": -2.7252565625182523,
-            "vol_vs_yday": 0.6029980576039095,
-            "vol_ratio": 0.6809802529820234,
+            "vol_vs_yday": 0.6075159302846797,
+            "vol_ratio": 0.6860823955881151,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -2097,8 +1187,8 @@
             "close": 147.9199981689453,
             "pct_5d": -1.0568574120767171,
             "pct_20d": -13.481899097610018,
-            "vol_vs_yday": 0.5737912165158053,
-            "vol_ratio": 0.7542622622224181,
+            "vol_vs_yday": 0.5780974164314527,
+            "vol_ratio": 0.7599228648884555,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -2166,8 +1256,8 @@
             "close": 368.92999267578125,
             "pct_5d": 0.7454889070857229,
             "pct_20d": -2.0184330938184725,
-            "vol_vs_yday": 1.3685982877287226,
-            "vol_ratio": 0.9536706906232454,
+            "vol_vs_yday": 1.5492168876951486,
+            "vol_ratio": 1.0795298755380873,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -2216,7 +1306,7 @@
             },
             "fundamentals": {
               "day_pct": -1.247357720439246,
-              "vol_vs_yday": 1.3685982877287226
+              "vol_vs_yday": 1.5492168876951486
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -2234,8 +1324,8 @@
             "close": 368.92999267578125,
             "pct_5d": 0.7454889070857229,
             "pct_20d": -2.0184330938184725,
-            "vol_vs_yday": 1.3685982877287226,
-            "vol_ratio": 0.9536706906232454,
+            "vol_vs_yday": 1.5492168876951486,
+            "vol_ratio": 1.0795298755380873,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -2284,7 +1374,7 @@
             },
             "fundamentals": {
               "day_pct": -1.247357720439246,
-              "vol_vs_yday": 1.3685982877287226
+              "vol_vs_yday": 1.5492168876951486
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -2292,6 +1382,18 @@
         }
       ],
       "news": [
+        {
+          "symbol": "AMZN",
+          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+          "url": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T21:58:56+00:00",
+          "ts_epoch": 1796335136.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
         {
           "symbol": "AMZN",
           "title": "5 Best Dow Jones Stocks To Buy Right Now",
@@ -2306,35 +1408,23 @@
         },
         {
           "symbol": "AMZN",
+          "title": "Anthropic Eyes New High After Joint Statement",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/anthropic-eyes-new-high-after-joint-statement-qQRfkw7ZBDPOVfQMY3sz?siteid=yhoof2&yptr=yahoo",
+          "provider": "Barrons.com",
+          "timestamp": "2026-12-03T20:48:15+00:00",
+          "ts_epoch": 1796330895.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "AMZN",
           "title": "Citi says Amazon's AWS could hit $1 trillion by 2032",
           "url": "https://finance.yahoo.com/technology/ai/articles/citi-says-amazons-aws-could-204700365.html",
           "provider": "TheStreet",
           "timestamp": "2026-12-03T20:47:00+00:00",
           "ts_epoch": 1796330820.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "AMZN",
-          "title": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
-          "url": "https://finance.yahoo.com/technology/ai/articles/pentagon-official-more-60-tokens-203422384.html",
-          "provider": "TIKR",
-          "timestamp": "2026-12-03T20:34:22+00:00",
-          "ts_epoch": 1796330062.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "AMZN",
-          "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer",
-          "url": "https://finance.yahoo.com/technology/ai/articles/qualtrics-appoints-former-microsoft-amazon-202600333.html",
-          "provider": "CX Dive",
-          "timestamp": "2026-12-03T20:26:00+00:00",
-          "ts_epoch": 1796329560.0,
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "neutral",
@@ -2377,8 +1467,8 @@
       "day_pct": -1.7545468452208612,
       "pct_5d": 3.084076755273002,
       "pct_20d": 3.4965684079243164,
-      "volume": 4182966,
-      "vol_ratio": 0.58745149588584,
+      "volume": 4184993,
+      "vol_ratio": 0.5877361657067662,
       "ma20": 106.4904998779297,
       "ma50": 107.70880004882812,
       "ma200": 111.69119987487792,
@@ -2397,8 +1487,8 @@
             "close": 291.7099914550781,
             "pct_5d": 6.814348200530107,
             "pct_20d": 0.9621703699056239,
-            "vol_vs_yday": 0.7657340916773052,
-            "vol_ratio": 0.6927315183947333,
+            "vol_vs_yday": 0.7692103594405164,
+            "vol_ratio": 0.6958763702070395,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -2410,11 +1500,11 @@
           "news": [
             {
               "symbol": "GOOGL",
-              "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
-              "url": "https://finance.yahoo.com/technology/ai/articles/stark-warning-ai-debt-crisis-212941101.html",
-              "provider": "TIKR",
-              "timestamp": "2026-12-03T21:29:41+00:00",
-              "ts_epoch": 1796333381.0,
+              "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+              "url": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
+              "provider": "Investor's Business Daily",
+              "timestamp": "2026-12-03T21:58:56+00:00",
+              "ts_epoch": 1796335136.0,
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "negative",
@@ -2422,26 +1512,26 @@
             },
             {
               "symbol": "GOOGL",
-              "title": "5 Best Dow Jones Stocks To Buy Right Now",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-              "provider": "Insider Monkey",
-              "timestamp": "2026-12-03T21:26:11+00:00",
-              "ts_epoch": 1796333171.0,
+              "title": "Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag",
+              "url": "https://finance.yahoo.com/technology/articles/blackstone-sequoia-looking-lead-waymo-214602511.html",
+              "provider": "Benzinga Private Markets",
+              "timestamp": "2026-12-03T21:46:02+00:00",
+              "ts_epoch": 1796334362.0,
               "category": "general",
               "category_label": "一般新聞",
-              "sentiment": "positive",
+              "sentiment": "neutral",
               "matched_keywords": []
             },
             {
               "symbol": "GOOGL",
-              "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-avoid-once-decade-210501788.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-03T21:05:01+00:00",
-              "ts_epoch": 1796331901.0,
+              "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+              "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
+              "provider": "TipRanks",
+              "timestamp": "2026-12-03T21:42:00+00:00",
+              "ts_epoch": 1796334120.0,
               "category": "general",
               "category_label": "一般新聞",
-              "sentiment": "neutral",
+              "sentiment": "positive",
               "matched_keywords": []
             }
           ],
@@ -2468,8 +1558,8 @@
             "close": 627.510009765625,
             "pct_5d": 2.889044695598808,
             "pct_20d": -0.3952365451388884,
-            "vol_vs_yday": 0.8257323790826935,
-            "vol_ratio": 0.5976043643121562,
+            "vol_vs_yday": 0.8614181224787323,
+            "vol_ratio": 0.6234310807367774,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": true,
@@ -2505,14 +1595,14 @@
             },
             {
               "symbol": "META",
-              "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/market-sell-off-2-consumer-205002189.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-03T20:50:02+00:00",
-              "ts_epoch": 1796331002.0,
+              "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-4-3b-loan-offering-215828305.html",
+              "provider": "Stocktwits",
+              "timestamp": "2026-12-03T21:58:28+00:00",
+              "ts_epoch": 1796335108.0,
               "category": "general",
               "category_label": "一般新聞",
-              "sentiment": "negative",
+              "sentiment": "neutral",
               "matched_keywords": []
             }
           ],
@@ -2537,8 +1627,8 @@
             "close": 229.1999969482422,
             "pct_5d": 0.8181581069382382,
             "pct_20d": 9.717569959249017,
-            "vol_vs_yday": 1.4061895194492935,
-            "vol_ratio": 0.7292126089826746,
+            "vol_vs_yday": 1.407458252363229,
+            "vol_ratio": 0.7298705402397896,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -2611,7 +1701,7 @@
             },
             "fundamentals": {
               "day_pct": -4.615255169900012,
-              "vol_vs_yday": 1.4061895194492935
+              "vol_vs_yday": 1.407458252363229
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -2627,8 +1717,8 @@
             "close": 168.72000122070312,
             "pct_5d": 1.4857150199718117,
             "pct_20d": 5.9998763344969674,
-            "vol_vs_yday": 0.7500139740887236,
-            "vol_ratio": 0.6195559303364125,
+            "vol_vs_yday": 0.7500535278652803,
+            "vol_ratio": 0.6195886040967418,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": false,
@@ -2705,8 +1795,8 @@
             "close": 229.1999969482422,
             "pct_5d": 0.8181581069382382,
             "pct_20d": 9.717569959249017,
-            "vol_vs_yday": 1.4061895194492935,
-            "vol_ratio": 0.7292126089826746,
+            "vol_vs_yday": 1.407458252363229,
+            "vol_ratio": 0.7298705402397896,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -2779,7 +1869,7 @@
             },
             "fundamentals": {
               "day_pct": -4.615255169900012,
-              "vol_vs_yday": 1.4061895194492935
+              "vol_vs_yday": 1.407458252363229
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -2787,6 +1877,66 @@
         }
       ],
       "news": [
+        {
+          "symbol": "GOOGL",
+          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+          "url": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T21:58:56+00:00",
+          "ts_epoch": 1796335136.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "META",
+          "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-4-3b-loan-offering-215828305.html",
+          "provider": "Stocktwits",
+          "timestamp": "2026-12-03T21:58:28+00:00",
+          "ts_epoch": 1796335108.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "GOOGL",
+          "title": "Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag",
+          "url": "https://finance.yahoo.com/technology/articles/blackstone-sequoia-looking-lead-waymo-214602511.html",
+          "provider": "Benzinga Private Markets",
+          "timestamp": "2026-12-03T21:46:02+00:00",
+          "ts_epoch": 1796334362.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "GOOGL",
+          "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
+          "provider": "TipRanks",
+          "timestamp": "2026-12-03T21:42:00+00:00",
+          "ts_epoch": 1796334120.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "GOOGL",
+          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+          "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+          "provider": "Reuters",
+          "timestamp": "2026-12-03T21:38:17+00:00",
+          "ts_epoch": 1796333897.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
         {
           "symbol": "GOOGL",
           "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
@@ -2798,68 +1948,6 @@
           "category_label": "一般新聞",
           "sentiment": "negative",
           "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "5 Best Dow Jones Stocks To Buy Right Now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
-          "provider": "Insider Monkey",
-          "timestamp": "2026-12-03T21:26:11+00:00",
-          "ts_epoch": 1796333171.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-avoid-once-decade-210501788.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-03T21:05:01+00:00",
-          "ts_epoch": 1796331901.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "META",
-          "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/market-sell-off-2-consumer-205002189.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-03T20:50:02+00:00",
-          "ts_epoch": 1796331002.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/greg-abel-berkshire-hathaways-377-203501969.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-03T20:35:01+00:00",
-          "ts_epoch": 1796330101.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
-          "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
-          "provider": "Simply Wall St.",
-          "timestamp": "2026-12-03T20:14:39+00:00",
-          "ts_epoch": 1796328879.0,
-          "category": "guidance",
-          "category_label": "指引修訂",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "upgrades"
-          ]
         }
       ],
       "earnings": []
@@ -2874,8 +1962,8 @@
       "day_pct": 0.830991414073945,
       "pct_5d": 5.737960281450927,
       "pct_20d": 1.6759094921351858,
-      "volume": 8215152,
-      "vol_ratio": 0.8827625928347652,
+      "volume": 8227148,
+      "vol_ratio": 0.8840516280301757,
       "ma20": 165.8745002746582,
       "ma50": 167.44879974365233,
       "ma200": 173.02339973449708,
@@ -2894,8 +1982,8 @@
             "close": 841.3900146484375,
             "pct_5d": 17.676925125655597,
             "pct_20d": 1.0278204895285858,
-            "vol_vs_yday": 0.9216745135482172,
-            "vol_ratio": 0.6331110940235115,
+            "vol_vs_yday": 0.9235758733085306,
+            "vol_ratio": 0.6344171645942926,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -2905,6 +1993,18 @@
             "rsi": 54.88727991769544
           },
           "news": [
+            {
+              "symbol": "GEV",
+              "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+              "url": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
+              "provider": "Investor's Business Daily",
+              "timestamp": "2026-12-03T22:01:43+00:00",
+              "ts_epoch": 1796335303.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
             {
               "symbol": "GEV",
               "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
@@ -2930,18 +2030,6 @@
               "category_label": "一般新聞",
               "sentiment": "neutral",
               "matched_keywords": []
-            },
-            {
-              "symbol": "GEV",
-              "title": "Can BWXT's Medical Business Sale Strengthen Its Core Nuclear Focus?",
-              "url": "https://finance.yahoo.com/healthcare/articles/bwxts-medical-business-sale-strengthen-143200404.html",
-              "provider": "Zacks",
-              "timestamp": "2026-12-03T14:32:00+00:00",
-              "ts_epoch": 1796308320.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
             }
           ],
           "chip": {
@@ -2965,8 +2053,8 @@
             "close": 665.7899780273438,
             "pct_5d": 3.864147412152108,
             "pct_20d": -1.5831518067488948,
-            "vol_vs_yday": 0.8959252898239588,
-            "vol_ratio": 0.7151925416873747,
+            "vol_vs_yday": 0.8959957063117218,
+            "vol_ratio": 0.7152487532347346,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3024,8 +2112,8 @@
             "close": 596.1099853515625,
             "pct_5d": 9.641520475779863,
             "pct_20d": 0.8134614675956886,
-            "vol_vs_yday": 1.2126881985535831,
-            "vol_ratio": 0.7616083283547809,
+            "vol_vs_yday": 1.4133140203813281,
+            "vol_ratio": 0.8876079851249885,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -3035,6 +2123,18 @@
             "rsi": 48.411371986641065
           },
           "news": [
+            {
+              "symbol": "CAT",
+              "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+              "url": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
+              "provider": "Investor's Business Daily",
+              "timestamp": "2026-12-03T22:01:43+00:00",
+              "ts_epoch": 1796335303.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
             {
               "symbol": "CAT",
               "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
@@ -3060,20 +2160,6 @@
               "category_label": "一般新聞",
               "sentiment": "positive",
               "matched_keywords": []
-            },
-            {
-              "symbol": "CAT",
-              "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-03T14:14:05+00:00",
-              "ts_epoch": 1796307245.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
             }
           ],
           "chip": {
@@ -3113,7 +2199,7 @@
             },
             "fundamentals": {
               "day_pct": 1.6974909005903482,
-              "vol_vs_yday": 1.2126881985535831
+              "vol_vs_yday": 1.4133140203813281
             },
             "reasons": [
               "訂單/合約"
@@ -3133,8 +2219,8 @@
             "close": 65.33999633789062,
             "pct_5d": -1.5222338499742527,
             "pct_20d": -6.483478217571714,
-            "vol_vs_yday": 0.8798091776676136,
-            "vol_ratio": 0.981616916685397,
+            "vol_vs_yday": 0.8807524740526189,
+            "vol_ratio": 0.9826693672763581,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": false,
@@ -3204,8 +2290,8 @@
             "close": 301.9599914550781,
             "pct_5d": 1.1998078000138301,
             "pct_20d": -2.1294549477240743,
-            "vol_vs_yday": 0.8147954386922633,
-            "vol_ratio": 0.8477524482387039,
+            "vol_vs_yday": 0.8346538076608134,
+            "vol_ratio": 0.8684140525036169,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3277,8 +2363,8 @@
             "close": 339.5400085449219,
             "pct_5d": 7.117167258716139,
             "pct_20d": 3.0626789995533255,
-            "vol_vs_yday": 1.4877597223573675,
-            "vol_ratio": 1.0920920022427958,
+            "vol_vs_yday": 1.489933508481723,
+            "vol_ratio": 1.0936876728375295,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3359,7 +2445,7 @@
             },
             "fundamentals": {
               "day_pct": 0.40809228408673626,
-              "vol_vs_yday": 1.4877597223573675
+              "vol_vs_yday": 1.489933508481723
             },
             "reasons": [
               "訂單/合約"
@@ -3377,8 +2463,8 @@
             "close": 618.280029296875,
             "pct_5d": 3.1773645572374276,
             "pct_20d": 3.9056285506355204,
-            "vol_vs_yday": 1.3492560197571517,
-            "vol_ratio": 1.0163095418027928,
+            "vol_vs_yday": 1.442151677299856,
+            "vol_ratio": 1.0862819871876852,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3462,7 +2548,7 @@
             },
             "fundamentals": {
               "day_pct": 1.9170863619506928,
-              "vol_vs_yday": 1.3492560197571517
+              "vol_vs_yday": 1.442151677299856
             },
             "reasons": [
               "訂單/合約"
@@ -3480,8 +2566,8 @@
             "close": 596.1099853515625,
             "pct_5d": 9.641520475779863,
             "pct_20d": 0.8134614675956886,
-            "vol_vs_yday": 1.2126881985535831,
-            "vol_ratio": 0.7616083283547809,
+            "vol_vs_yday": 1.4133140203813281,
+            "vol_ratio": 0.8876079851249885,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -3491,6 +2577,18 @@
             "rsi": 48.411371986641065
           },
           "news": [
+            {
+              "symbol": "CAT",
+              "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+              "url": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
+              "provider": "Investor's Business Daily",
+              "timestamp": "2026-12-03T22:01:43+00:00",
+              "ts_epoch": 1796335303.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
             {
               "symbol": "CAT",
               "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
@@ -3516,20 +2614,6 @@
               "category_label": "一般新聞",
               "sentiment": "positive",
               "matched_keywords": []
-            },
-            {
-              "symbol": "CAT",
-              "title": "Caterpillar vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-honeywell-technologies-stock-141405499.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-03T14:14:05+00:00",
-              "ts_epoch": 1796307245.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
             }
           ],
           "chip": {
@@ -3569,7 +2653,7 @@
             },
             "fundamentals": {
               "day_pct": 1.6974909005903482,
-              "vol_vs_yday": 1.2126881985535831
+              "vol_vs_yday": 1.4133140203813281
             },
             "reasons": [
               "訂單/合約"
@@ -3579,6 +2663,18 @@
         }
       ],
       "news": [
+        {
+          "symbol": "GEV",
+          "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+          "url": "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T22:01:43+00:00",
+          "ts_epoch": 1796335303.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
         {
           "symbol": "UNP",
           "title": "11 Big Funds Bought CSX Last Quarter, While 8 Sold. Who’s Right?",
@@ -3642,18 +2738,6 @@
           "category_label": "一般新聞",
           "sentiment": "neutral",
           "matched_keywords": []
-        },
-        {
-          "symbol": "UBER",
-          "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/target-uber-both-bull-cases-154909890.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-03T15:49:09+00:00",
-          "ts_epoch": 1796312949.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
         }
       ],
       "earnings": []
@@ -3668,8 +2752,8 @@
       "day_pct": 0.03272475171385292,
       "pct_5d": -0.6500607623806554,
       "pct_20d": -0.2610457763659757,
-      "volume": 16081802,
-      "vol_ratio": 0.7461471132376396,
+      "volume": 16133533,
+      "vol_ratio": 0.7485472756270842,
       "ma20": 91.30049896240234,
       "ma50": 87.7459994506836,
       "ma200": 85.15819995880128,
@@ -3688,8 +2772,8 @@
             "close": 188.0500030517578,
             "pct_5d": 2.02365211551776,
             "pct_20d": -10.994886341231535,
-            "vol_vs_yday": 0.7790971591002991,
-            "vol_ratio": 0.7491641458746017,
+            "vol_vs_yday": 0.7837672081839065,
+            "vol_ratio": 0.7536547710707625,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": true,
@@ -3757,8 +2841,8 @@
             "close": 1095.260009765625,
             "pct_5d": 0.7775002729371705,
             "pct_20d": 4.6623448764342434,
-            "vol_vs_yday": 0.8440529032258065,
-            "vol_ratio": 0.72496527418616,
+            "vol_vs_yday": 0.8509002150537635,
+            "vol_ratio": 0.7308464971258848,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3831,8 +2915,8 @@
             "close": 175.14999389648438,
             "pct_5d": 1.1083520269579372,
             "pct_20d": 4.679647519434615,
-            "vol_vs_yday": 1.033398892919343,
-            "vol_ratio": 0.9630884271598148,
+            "vol_vs_yday": 1.0655433902403852,
+            "vol_ratio": 0.9930458749361614,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -3902,8 +2986,8 @@
             "close": 139.50999450683594,
             "pct_5d": -3.0709361452562978,
             "pct_20d": -2.0432549498121677,
-            "vol_vs_yday": 1.1278707350114994,
-            "vol_ratio": 0.7668156041661088,
+            "vol_vs_yday": 1.1375337891055732,
+            "vol_ratio": 0.7733853115210582,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": false,
@@ -3971,8 +3055,8 @@
             "close": 126.04000091552734,
             "pct_5d": -4.471730647798844,
             "pct_20d": -2.4231611812242537,
-            "vol_vs_yday": 0.4509687849731375,
-            "vol_ratio": 0.5589893976557333,
+            "vol_vs_yday": 0.4518182776398228,
+            "vol_ratio": 0.5600423694131725,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -4042,8 +3126,8 @@
             "close": 66.45999908447266,
             "pct_5d": -1.990854627231886,
             "pct_20d": -1.3653876616901206,
-            "vol_vs_yday": 1.6143024257356329,
-            "vol_ratio": 0.9462981554477639,
+            "vol_vs_yday": 1.6248797147607315,
+            "vol_ratio": 0.9524985234423344,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -4116,7 +3200,7 @@
             },
             "fundamentals": {
               "day_pct": -0.7467144666015169,
-              "vol_vs_yday": 1.6143024257356329
+              "vol_vs_yday": 1.6248797147607315
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -4134,8 +3218,8 @@
             "close": 66.45999908447266,
             "pct_5d": -1.990854627231886,
             "pct_20d": -1.3653876616901206,
-            "vol_vs_yday": 1.6143024257356329,
-            "vol_ratio": 0.9462981554477639,
+            "vol_vs_yday": 1.6248797147607315,
+            "vol_ratio": 0.9524985234423344,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -4208,7 +3292,7 @@
             },
             "fundamentals": {
               "day_pct": -0.7467144666015169,
-              "vol_vs_yday": 1.6143024257356329
+              "vol_vs_yday": 1.6248797147607315
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -4315,8 +3399,8 @@
       "day_pct": -1.2727805882498222,
       "pct_5d": 3.16913014255944,
       "pct_20d": -1.0862698704918738,
-      "volume": 22353087,
-      "vol_ratio": 0.6386542456285011,
+      "volume": 22375387,
+      "vol_ratio": 0.6392913831154852,
       "ma20": 62.223499870300294,
       "ma50": 64.39199981689453,
       "ma200": 60.04569993972778,
@@ -4335,8 +3419,8 @@
             "close": 73.83000183105469,
             "pct_5d": 11.106102666281203,
             "pct_20d": 8.797526034493508,
-            "vol_vs_yday": 1.3886132506304956,
-            "vol_ratio": 1.4490933835672142,
+            "vol_vs_yday": 1.4020271283484425,
+            "vol_ratio": 1.4630914938691508,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -4415,7 +3499,7 @@
             },
             "fundamentals": {
               "day_pct": 2.130309719219503,
-              "vol_vs_yday": 1.3886132506304956
+              "vol_vs_yday": 1.4020271283484425
             },
             "reasons": [
               "訂單/合約"
@@ -4433,8 +3517,8 @@
             "close": 356.8599853515625,
             "pct_5d": 10.482967601102944,
             "pct_20d": -2.321128557324792,
-            "vol_vs_yday": 0.7358564264977566,
-            "vol_ratio": 0.7628318644601079,
+            "vol_vs_yday": 0.7392438638163104,
+            "vol_ratio": 0.7663434803574544,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": true,
@@ -4504,8 +3588,8 @@
             "close": 212.3300018310547,
             "pct_5d": 0.654185779936789,
             "pct_20d": -2.134036107824555,
-            "vol_vs_yday": 0.6565256204013818,
-            "vol_ratio": 0.5645855976758704,
+            "vol_vs_yday": 0.667134681821778,
+            "vol_ratio": 0.5737089633095716,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": true,
@@ -4575,8 +3659,8 @@
             "close": 161.3699951171875,
             "pct_5d": 2.0812204251167365,
             "pct_20d": -4.667105190449094,
-            "vol_vs_yday": 0.7544352305107036,
-            "vol_ratio": 0.5351873549386066,
+            "vol_vs_yday": 0.8849853875940674,
+            "vol_ratio": 0.627798079399298,
             "above_ma20": false,
             "above_ma50": false,
             "above_ma200": true,
@@ -4644,8 +3728,8 @@
             "close": 137.50999450683594,
             "pct_5d": 1.8441639428113055,
             "pct_20d": 0.41623488773747663,
-            "vol_vs_yday": 0.880561232792007,
-            "vol_ratio": 0.7420858045980953,
+            "vol_vs_yday": 0.8877744329091678,
+            "vol_ratio": 0.7481646702275735,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": true,
@@ -4719,8 +3803,8 @@
             "close": 73.83000183105469,
             "pct_5d": 11.106102666281203,
             "pct_20d": 8.797526034493508,
-            "vol_vs_yday": 1.3886132506304956,
-            "vol_ratio": 1.4490933835672142,
+            "vol_vs_yday": 1.4020271283484425,
+            "vol_ratio": 1.4630914938691508,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -4799,7 +3883,7 @@
             },
             "fundamentals": {
               "day_pct": 2.130309719219503,
-              "vol_vs_yday": 1.3886132506304956
+              "vol_vs_yday": 1.4020271283484425
             },
             "reasons": [
               "訂單/合約"
@@ -4896,8 +3980,8 @@
       "day_pct": 0.3370820806267494,
       "pct_5d": 2.3847762003481376,
       "pct_20d": 2.3847762003481376,
-      "volume": 23017738,
-      "vol_ratio": 0.9504312148650158,
+      "volume": 23091161,
+      "vol_ratio": 0.9534629424435048,
       "ma20": 43.65349998474121,
       "ma50": 42.39040000915527,
       "ma200": 44.29339992523193,
@@ -4916,8 +4000,8 @@
             "close": 81.80999755859375,
             "pct_5d": 3.439121692562308,
             "pct_20d": -1.3148419146227552,
-            "vol_vs_yday": 0.7180219686284567,
-            "vol_ratio": 0.9624662698299026,
+            "vol_vs_yday": 0.7180226809704948,
+            "vol_ratio": 0.9624672246825592,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": false,
@@ -4948,8 +4032,8 @@
             "close": 263.5,
             "pct_5d": 11.99422023423875,
             "pct_20d": 7.23587770265679,
-            "vol_vs_yday": 0.7630149971224482,
-            "vol_ratio": 0.5329047466487603,
+            "vol_vs_yday": 0.7671430989539253,
+            "vol_ratio": 0.5357878945147131,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -5019,8 +4103,8 @@
             "close": 96.1500015258789,
             "pct_5d": 1.2105279219777998,
             "pct_20d": 3.2538645725159077,
-            "vol_vs_yday": 0.7599315660271267,
-            "vol_ratio": 0.6212399252430331,
+            "vol_vs_yday": 0.7737982912078116,
+            "vol_ratio": 0.6325758977170424,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5090,8 +4174,8 @@
             "close": 69.83000183105469,
             "pct_5d": 2.7062862554753098,
             "pct_20d": 0.11469796566980772,
-            "vol_vs_yday": 1.1522698694180236,
-            "vol_ratio": 0.9805259630309017,
+            "vol_vs_yday": 1.1523136270468206,
+            "vol_ratio": 0.9805631986579496,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5147,8 +4231,8 @@
             "close": 87.44000244140625,
             "pct_5d": 2.3767693387858335,
             "pct_20d": -1.1418819012814052,
-            "vol_vs_yday": 0.6651319224246,
-            "vol_ratio": 0.733638478741017,
+            "vol_vs_yday": 0.6664485657399897,
+            "vol_ratio": 0.7350907322961101,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5220,8 +4304,8 @@
             "close": 110.12999725341797,
             "pct_5d": 2.61833541426042,
             "pct_20d": -1.5817732335344004,
-            "vol_vs_yday": 1.3567570843570844,
-            "vol_ratio": 1.0527535797171814,
+            "vol_vs_yday": 1.3567587223587223,
+            "vol_ratio": 1.0527548506978954,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5302,7 +4386,7 @@
             },
             "fundamentals": {
               "day_pct": 0.4194393107985972,
-              "vol_vs_yday": 1.3567570843570844
+              "vol_vs_yday": 1.3567587223587223
             },
             "reasons": [
               "分析師指引"
@@ -5399,8 +4483,8 @@
       "day_pct": 0.22835915056040879,
       "pct_5d": 0.06839666867171079,
       "pct_20d": -2.7260628797735387,
-      "volume": 5924229,
-      "vol_ratio": 0.7600100578131825,
+      "volume": 5924714,
+      "vol_ratio": 0.7600722777034061,
       "ma20": 43.84650001525879,
       "ma50": 42.73299995422363,
       "ma200": 43.570300064086915,
@@ -5419,8 +4503,8 @@
             "close": 250.74000549316406,
             "pct_5d": 1.8523084544032509,
             "pct_20d": 1.1089156575206482,
-            "vol_vs_yday": 0.7899862839227981,
-            "vol_ratio": 0.7664151571076665,
+            "vol_vs_yday": 0.7922628261650502,
+            "vol_ratio": 0.7686237732770433,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5464,8 +4548,8 @@
             "close": 1016.8400268554688,
             "pct_5d": 3.947993018848761,
             "pct_20d": -3.533848169767473,
-            "vol_vs_yday": 0.9339909825870647,
-            "vol_ratio": 0.7563603628557579,
+            "vol_vs_yday": 0.9339987562189055,
+            "vol_ratio": 0.7563666580632165,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": false,
@@ -5533,8 +4617,8 @@
             "close": 88.88999938964844,
             "pct_5d": 1.7513722168124302,
             "pct_20d": -0.34753090717438706,
-            "vol_vs_yday": 1.1988339597973525,
-            "vol_ratio": 0.873782354412588,
+            "vol_vs_yday": 1.200225527046903,
+            "vol_ratio": 0.874796612390266,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -5578,6 +4662,27 @@
           "earnings": {
             "past": null,
             "upcoming": null
+          },
+          "attribution": {
+            "orders": [],
+            "guidance": [],
+            "insider_news": [],
+            "insider_chip": {
+              "buys": 0,
+              "sells": 0,
+              "net_shares": 0.0
+            },
+            "earnings": {
+              "past": null,
+              "upcoming": null,
+              "news": []
+            },
+            "fundamentals": {
+              "day_pct": 0.6795769259252182,
+              "vol_vs_yday": 1.200225527046903
+            },
+            "reasons": [],
+            "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
           }
         }
       ],
@@ -5592,8 +4697,8 @@
             "close": 181.77999877929688,
             "pct_5d": -1.5222913561632412,
             "pct_20d": -6.7125124654032415,
-            "vol_vs_yday": 1.1953557009606015,
-            "vol_ratio": 0.6809234161003037,
+            "vol_vs_yday": 1.1957900598635667,
+            "vol_ratio": 0.6811708446672007,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -5637,8 +4742,8 @@
             "close": 127.94000244140625,
             "pct_5d": 0.7163691024593577,
             "pct_20d": -2.603530871692006,
-            "vol_vs_yday": 0.700417501155446,
-            "vol_ratio": 0.5949163188128918,
+            "vol_vs_yday": 0.7436752426436605,
+            "vol_ratio": 0.6316583138142657,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -5706,8 +4811,8 @@
             "close": 230.5399932861328,
             "pct_5d": -1.470212199427512,
             "pct_20d": 0.8927760552003505,
-            "vol_vs_yday": 0.767065609738835,
-            "vol_ratio": 0.7632786585065251,
+            "vol_vs_yday": 0.8363684620284522,
+            "vol_ratio": 0.832239367283842,
             "above_ma20": false,
             "above_ma50": true,
             "above_ma200": true,
@@ -5779,8 +4884,8 @@
             "close": 59.599998474121094,
             "pct_5d": -1.078840706852957,
             "pct_20d": 0.6416704586036381,
-            "vol_vs_yday": 1.2900588981731989,
-            "vol_ratio": 0.8113239565562403,
+            "vol_vs_yday": 1.5994392702372686,
+            "vol_ratio": 1.0058946911942517,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": false,
@@ -5853,7 +4958,85 @@
             },
             "fundamentals": {
               "day_pct": 0.43815018682953344,
-              "vol_vs_yday": 1.2900588981731989
+              "vol_vs_yday": 1.5994392702372686
+            },
+            "reasons": [],
+            "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
+          }
+        },
+        {
+          "symbol": "VTR",
+          "name": "Ventas Inc",
+          "weight": 0.042790398,
+          "day_pct": 0.6795769259252182,
+          "contribution": 0.029079367131956607,
+          "tech": {
+            "close": 88.88999938964844,
+            "pct_5d": 1.7513722168124302,
+            "pct_20d": -0.34753090717438706,
+            "vol_vs_yday": 1.200225527046903,
+            "vol_ratio": 0.874796612390266,
+            "above_ma20": true,
+            "above_ma50": true,
+            "above_ma200": true,
+            "ma20": 88.36249923706055,
+            "ma50": 86.20659973144531,
+            "ma200": 87.49994998931885,
+            "rsi": 56.357192859600325
+          },
+          "news": [
+            {
+              "symbol": "VTR",
+              "title": "Is Ventas (VTR) Still Below Fair Value On Cash Flow?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/ventas-vtr-still-below-fair-163544656.html",
+              "provider": "Simply Wall St.",
+              "timestamp": "2026-12-03T16:35:44+00:00",
+              "ts_epoch": 1796315744.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "VTR",
+              "title": "Why Is Healthpeak (DOC) Up 3.8% Since Last Earnings Report?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/why-healthpeak-doc-3-8-153009318.html",
+              "provider": "Zacks",
+              "timestamp": "2026-12-02T15:30:09+00:00",
+              "ts_epoch": 1796225409.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 0,
+            "insider_sells": 0,
+            "insider_net_shares": 0.0,
+            "institutional_pct": 104.481
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          },
+          "attribution": {
+            "orders": [],
+            "guidance": [],
+            "insider_news": [],
+            "insider_chip": {
+              "buys": 0,
+              "sells": 0,
+              "net_shares": 0.0
+            },
+            "earnings": {
+              "past": null,
+              "upcoming": null,
+              "news": []
+            },
+            "fundamentals": {
+              "day_pct": 0.6795769259252182,
+              "vol_vs_yday": 1.200225527046903
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -5946,8 +5129,8 @@
       "day_pct": 1.2412710872811816,
       "pct_5d": 1.933219480894266,
       "pct_20d": -3.1539901944589666,
-      "volume": 11293306,
-      "vol_ratio": 0.9053454256563436,
+      "volume": 11296683,
+      "vol_ratio": 0.9056161481093119,
       "ma20": 51.44600009918213,
       "ma50": 50.94480003356934,
       "ma200": 51.17810001373291,
@@ -5966,8 +5149,8 @@
             "close": 561.1400146484375,
             "pct_5d": 4.584940102979629,
             "pct_20d": 0.8229152490179859,
-            "vol_vs_yday": 1.4241575522636023,
-            "vol_ratio": 1.1835344877178853,
+            "vol_vs_yday": 1.4674567354284924,
+            "vol_ratio": 1.2195179198067077,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -6003,7 +5186,7 @@
             },
             "fundamentals": {
               "day_pct": 3.6078360308935187,
-              "vol_vs_yday": 1.4241575522636023
+              "vol_vs_yday": 1.4674567354284924
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -6019,8 +5202,8 @@
             "close": 110.83999633789062,
             "pct_5d": 9.266555274300202,
             "pct_20d": -6.1552825627737455,
-            "vol_vs_yday": 0.8356313300967182,
-            "vol_ratio": 0.8180988624299063,
+            "vol_vs_yday": 0.8695611555476682,
+            "vol_ratio": 0.8513168026914985,
             "above_ma20": true,
             "above_ma50": false,
             "above_ma200": false,
@@ -6076,8 +5259,8 @@
             "close": 528.1400146484375,
             "pct_5d": 0.6728864099888154,
             "pct_20d": 0.6479445968171627,
-            "vol_vs_yday": 0.8717579730503096,
-            "vol_ratio": 0.7429307439921965,
+            "vol_vs_yday": 0.8896597471515529,
+            "vol_ratio": 0.7581870178238893,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -6124,8 +5307,8 @@
             "close": 561.1400146484375,
             "pct_5d": 4.584940102979629,
             "pct_20d": 0.8229152490179859,
-            "vol_vs_yday": 1.4241575522636023,
-            "vol_ratio": 1.1835344877178853,
+            "vol_vs_yday": 1.4674567354284924,
+            "vol_ratio": 1.2195179198067077,
             "above_ma20": true,
             "above_ma50": true,
             "above_ma200": true,
@@ -6161,7 +5344,7 @@
             },
             "fundamentals": {
               "day_pct": 3.6078360308935187,
-              "vol_vs_yday": 1.4241575522636023
+              "vol_vs_yday": 1.4674567354284924
             },
             "reasons": [],
             "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -6219,8 +5402,8 @@
       "day_pct": 0.04331095614367175,
       "pct_5d": 3.1365955191662964,
       "pct_20d": -3.6032400426157962,
-      "volume": 35306126,
-      "vol_ratio": 0.5530386117661967,
+      "volume": 35735299,
+      "vol_ratio": 0.5597612196254542,
       "ma20": 734.3284973144531,
       "ma50": 754.6757946777344,
       "ma200": 734.4317492675781,
@@ -6237,8 +5420,8 @@
       "day_pct": 0.8855346700129552,
       "pct_5d": 6.0306312858591005,
       "pct_20d": -2.8600388342183924,
-      "volume": 37661737,
-      "vol_ratio": 0.6119508853258395,
+      "volume": 38002096,
+      "vol_ratio": 0.6174812460571731,
       "ma20": 659.401498413086,
       "ma50": 700.0308020019531,
       "ma200": 684.9730001831055,
@@ -6255,8 +5438,8 @@
       "day_pct": -0.17166547480164107,
       "pct_5d": 2.0867042116839984,
       "pct_20d": -4.010424668961177,
-      "volume": 2142664,
-      "vol_ratio": 0.5376762370312004,
+      "volume": 2147413,
+      "vol_ratio": 0.5388679425200971,
       "ma20": 509.17699737548827,
       "ma50": 514.4979968261719,
       "ma200": 507.91734954833987,
@@ -6273,8 +5456,8 @@
       "day_pct": -0.09387650809800085,
       "pct_5d": 2.9159060067202924,
       "pct_20d": -2.5737616510652983,
-      "volume": 18355337,
-      "vol_ratio": 0.6596941634221667,
+      "volume": 18480273,
+      "vol_ratio": 0.6641843860751919,
       "ma20": 272.90449981689454,
       "ma50": 276.2062005615234,
       "ma200": 279.89995094299314,
@@ -6310,12 +5493,12 @@
       "pct_5d": 17.904680661516114,
       "pct_20d": 21.138879142850175,
       "pct_60d": 46.27722974879585,
-      "volume": 5833097,
+      "volume": 5834839,
       "vol_yesterday": 948200,
-      "vol_vs_yday": 6.151758067918161,
-      "vol_vs_avg5": 5.18331644984716,
-      "vol_ratio": 5.288368593070747,
-      "dollar_vol": 1798052150.25,
+      "vol_vs_yday": 6.153595233073191,
+      "vol_vs_avg5": 5.184864398947893,
+      "vol_ratio": 5.289947915013984,
+      "dollar_vol": 1798589121.75,
       "rsi": 76.891786953175,
       "rsi_5d_ago": 60.45541960540161,
       "ma20": 257.20549926757815,
@@ -6335,6 +5518,18 @@
         "60 日新高"
       ],
       "news": [
+        {
+          "symbol": "BIIB",
+          "title": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T21:42:24+00:00",
+          "ts_epoch": 1796334144.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
         {
           "symbol": "BIIB",
           "title": "Incyte Flies, Falls And Flounders — The News Behind Its Move",
@@ -6358,18 +5553,6 @@
           "category_label": "一般新聞",
           "sentiment": "positive",
           "matched_keywords": []
-        },
-        {
-          "symbol": "BIIB",
-          "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022",
-          "url": "https://www.barrons.com/articles/biogen-lupus-drug-stock-price-221074c2?siteid=yhoof2&yptr=yahoo",
-          "provider": "Barrons.com",
-          "timestamp": "2026-12-03T18:21:00+00:00",
-          "ts_epoch": 1796322060.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
         }
       ],
       "chip": {
@@ -6386,8 +5569,8 @@
         "close": 308.25,
         "pct_5d": 17.904680661516114,
         "pct_20d": 21.138879142850175,
-        "vol_vs_yday": 6.151758067918161,
-        "vol_ratio": 5.288368593070747,
+        "vol_vs_yday": 6.153595233073191,
+        "vol_ratio": 5.289947915013984,
         "ma20": 257.20549926757815,
         "ma50": 244.42239959716798,
         "ma200": 209.76834999084474,
@@ -6413,7 +5596,7 @@
         },
         "fundamentals": {
           "day_pct": 18.708354473045596,
-          "vol_vs_yday": 6.151758067918161
+          "vol_vs_yday": 6.153595233073191
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -6427,12 +5610,12 @@
       "pct_5d": 23.60826651486645,
       "pct_20d": 18.858423039420092,
       "pct_60d": -3.146086754000099,
-      "volume": 2847253,
+      "volume": 2850316,
       "vol_yesterday": 504100,
-      "vol_vs_yday": 5.648190835151755,
-      "vol_vs_avg5": 3.5939273452489147,
-      "vol_ratio": 3.4876351231343055,
-      "dollar_vol": 1115838433.3217468,
+      "vol_vs_yday": 5.654267010513787,
+      "vol_vs_avg5": 3.5977935978996265,
+      "vol_ratio": 3.491387029404019,
+      "dollar_vol": 1117038823.0030518,
       "rsi": 65.97338830507273,
       "rsi_5d_ago": 36.82469095159422,
       "ma20": 321.0489990234375,
@@ -6503,8 +5686,8 @@
         "close": 391.8999938964844,
         "pct_5d": 23.60826651486645,
         "pct_20d": 18.858423039420092,
-        "vol_vs_yday": 5.648190835151755,
-        "vol_ratio": 3.4876351231343055,
+        "vol_vs_yday": 5.654267010513787,
+        "vol_ratio": 3.491387029404019,
         "ma20": 321.0489990234375,
         "ma50": 388.28979736328125,
         "ma200": 368.8894995117187,
@@ -6536,7 +5719,7 @@
         },
         "fundamentals": {
           "day_pct": 18.141804067986158,
-          "vol_vs_yday": 5.648190835151755
+          "vol_vs_yday": 5.654267010513787
         },
         "reasons": [
           "訂單/合約"
@@ -6552,12 +5735,12 @@
       "pct_5d": 46.564182327843696,
       "pct_20d": 34.23776337594697,
       "pct_60d": 24.70333913066005,
-      "volume": 11125146,
+      "volume": 11126676,
       "vol_yesterday": 2993200,
-      "vol_vs_yday": 3.7168067619938525,
-      "vol_vs_avg5": 4.1417467704106325,
-      "vol_ratio": 4.171541275218745,
-      "dollar_vol": 1601687283.2005005,
+      "vol_vs_yday": 3.717317920620072,
+      "vol_vs_avg5": 4.1423163694575775,
+      "vol_ratio": 4.172114971793252,
+      "dollar_vol": 1601907557.3023682,
       "rsi": 67.26534738714255,
       "rsi_5d_ago": 43.35490012203159,
       "ma20": 111.91249961853028,
@@ -6631,8 +5814,8 @@
         "close": 143.97000122070312,
         "pct_5d": 46.564182327843696,
         "pct_20d": 34.23776337594697,
-        "vol_vs_yday": 3.7168067619938525,
-        "vol_ratio": 4.171541275218745,
+        "vol_vs_yday": 3.717317920620072,
+        "vol_ratio": 4.172114971793252,
         "ma20": 111.91249961853028,
         "ma50": 113.45420043945313,
         "ma200": 118.41320034027099,
@@ -6670,7 +5853,7 @@
         },
         "fundamentals": {
           "day_pct": 18.085632695960996,
-          "vol_vs_yday": 3.7168067619938525
+          "vol_vs_yday": 3.717317920620072
         },
         "reasons": [
           "訂單/合約",
@@ -6687,12 +5870,12 @@
       "pct_5d": 31.89199082124281,
       "pct_20d": 40.16430816917074,
       "pct_60d": 18.928640463135203,
-      "volume": 9863522,
+      "volume": 9904817,
       "vol_yesterday": 2671400,
-      "vol_vs_yday": 3.6922669761173914,
-      "vol_vs_avg5": 2.9013430833853,
-      "vol_ratio": 2.2728632690353456,
-      "dollar_vol": 3685504935.0978394,
+      "vol_vs_yday": 3.707725162835966,
+      "vol_vs_avg5": 2.9134899577602336,
+      "vol_ratio": 2.282378925683632,
+      "dollar_vol": 3700934811.5957947,
       "rsi": 67.4275284879035,
       "rsi_5d_ago": 45.28660093352858,
       "ma20": 301.8224983215332,
@@ -6705,8 +5888,8 @@
       "new_60d_high": true,
       "ma_align": false,
       "vol_reasons": [
-        "量 / 昨 ×3.69",
-        "量 / 20 日均 ×2.27"
+        "量 / 昨 ×3.71",
+        "量 / 20 日均 ×2.28"
       ],
       "patterns": [
         "60 日新高"
@@ -6763,8 +5946,8 @@
         "close": 373.6499938964844,
         "pct_5d": 31.89199082124281,
         "pct_20d": 40.16430816917074,
-        "vol_vs_yday": 3.6922669761173914,
-        "vol_ratio": 2.2728632690353456,
+        "vol_vs_yday": 3.707725162835966,
+        "vol_ratio": 2.282378925683632,
         "ma20": 301.8224983215332,
         "ma50": 315.885598449707,
         "ma200": 261.4782996368408,
@@ -6790,7 +5973,125 @@
         },
         "fundamentals": {
           "day_pct": 13.23412978247509,
-          "vol_vs_yday": 3.6922669761173914
+          "vol_vs_yday": 3.707725162835966
+        },
+        "reasons": [],
+        "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
+      }
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "close": 461.9100036621094,
+      "day_pct": 14.170255324679415,
+      "pct_5d": 29.698990470947884,
+      "pct_20d": 32.71750152899165,
+      "pct_60d": 37.84243367617872,
+      "volume": 19994500,
+      "vol_yesterday": 5731500,
+      "vol_vs_yday": 3.4885283084707317,
+      "vol_vs_avg5": 2.645937104654425,
+      "vol_ratio": 2.3833349524602485,
+      "dollar_vol": 9235659568.222046,
+      "rsi": 73.99694773623152,
+      "rsi_5d_ago": 52.65716325170833,
+      "ma20": 351.64100189208983,
+      "ma50": 369.3094012451172,
+      "ma60": 368.9593338012695,
+      "ma200": 290.36220008850097,
+      "above_ma20": true,
+      "above_ma50": true,
+      "above_ma200": true,
+      "new_60d_high": true,
+      "ma_align": true,
+      "vol_reasons": [
+        "量 / 昨 ×3.49",
+        "量 / 20 日均 ×2.38"
+      ],
+      "patterns": [
+        "60 日新高",
+        "MA20/60 糾結突破（價差 4.8%）"
+      ],
+      "news": [
+        {
+          "symbol": "PANW",
+          "title": "Cybersecurity stocks pop on new encryption warnings",
+          "url": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
+          "provider": "Yahoo Finance Video",
+          "timestamp": "2026-12-03T15:48:51+00:00",
+          "ts_epoch": 1796312931.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "PANW",
+          "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+          "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+          "provider": "Yahoo Finance",
+          "timestamp": "2026-12-03T10:25:36+00:00",
+          "ts_epoch": 1796293536.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "PANW",
+          "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/one-government-warning-sent-cybersecurity-215941810.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-03T21:59:41+00:00",
+          "ts_epoch": 1796335181.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        }
+      ],
+      "chip": {
+        "insider_buys": 5,
+        "insider_sells": 20,
+        "insider_net_shares": 0.077,
+        "institutional_pct": 84.41499999999999
+      },
+      "earnings": {
+        "past": null,
+        "upcoming": null
+      },
+      "tech": {
+        "close": 461.9100036621094,
+        "pct_5d": 29.698990470947884,
+        "pct_20d": 32.71750152899165,
+        "vol_vs_yday": 3.4885283084707317,
+        "vol_ratio": 2.3833349524602485,
+        "ma20": 351.64100189208983,
+        "ma50": 369.3094012451172,
+        "ma200": 290.36220008850097,
+        "above_ma20": true,
+        "above_ma50": true,
+        "above_ma200": true,
+        "rsi": 73.99694773623152
+      },
+      "weight": 0.0,
+      "attribution": {
+        "orders": [],
+        "guidance": [],
+        "insider_news": [],
+        "insider_chip": {
+          "buys": 5,
+          "sells": 20,
+          "net_shares": 0.077
+        },
+        "earnings": {
+          "past": null,
+          "upcoming": null,
+          "news": []
+        },
+        "fundamentals": {
+          "day_pct": 14.170255324679415,
+          "vol_vs_yday": 3.4885283084707317
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -6804,12 +6105,12 @@
       "pct_5d": 22.47264832890803,
       "pct_20d": 18.229828982464568,
       "pct_60d": 66.2310788965996,
-      "volume": 7828660,
+      "volume": 7832866,
       "vol_yesterday": 2280900,
-      "vol_vs_yday": 3.4322679644000176,
-      "vol_vs_avg5": 3.3803088136237243,
-      "vol_ratio": 2.706168042739194,
-      "dollar_vol": 438170109.7564697,
+      "vol_vs_yday": 3.4341119733438554,
+      "vol_vs_avg5": 3.382124907165927,
+      "vol_ratio": 2.7076219496386837,
+      "dollar_vol": 438405519.581604,
       "rsi": 71.51682131619268,
       "rsi_5d_ago": 55.74081559197496,
       "ma20": 44.7144998550415,
@@ -6868,8 +6169,8 @@
         "close": 55.970001220703125,
         "pct_5d": 22.47264832890803,
         "pct_20d": 18.229828982464568,
-        "vol_vs_yday": 3.4322679644000176,
-        "vol_ratio": 2.706168042739194,
+        "vol_vs_yday": 3.4341119733438554,
+        "vol_ratio": 2.7076219496386837,
         "ma20": 44.7144998550415,
         "ma50": 42.635799942016604,
         "ma200": 31.414400062561036,
@@ -6895,7 +6196,7 @@
         },
         "fundamentals": {
           "day_pct": 12.18681480344177,
-          "vol_vs_yday": 3.4322679644000176
+          "vol_vs_yday": 3.4341119733438554
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -6909,12 +6210,12 @@
       "pct_5d": 22.088293566158022,
       "pct_20d": 1.4113367278769884,
       "pct_60d": -4.084428715038502,
-      "volume": 3523014,
+      "volume": 3526076,
       "vol_yesterday": 1030300,
-      "vol_vs_yday": 3.419405998252936,
-      "vol_vs_avg5": 2.9340356779985677,
-      "vol_ratio": 2.564504716981132,
-      "dollar_vol": 296179785.90486145,
+      "vol_vs_yday": 3.422377948170436,
+      "vol_vs_avg5": 2.9365857721072004,
+      "vol_ratio": 2.5667336361518753,
+      "dollar_vol": 296437208.243927,
       "rsi": 53.85518994508426,
       "rsi_5d_ago": 37.988595325393945,
       "ma20": 77.0360008239746,
@@ -6928,7 +6229,7 @@
       "ma_align": false,
       "vol_reasons": [
         "量 / 昨 ×3.42",
-        "量 / 20 日均 ×2.56"
+        "量 / 20 日均 ×2.57"
       ],
       "patterns": [
         "RSI 反彈（38→54）"
@@ -6973,8 +6274,8 @@
         "close": 84.06999969482422,
         "pct_5d": 22.088293566158022,
         "pct_20d": 1.4113367278769884,
-        "vol_vs_yday": 3.419405998252936,
-        "vol_ratio": 2.564504716981132,
+        "vol_vs_yday": 3.422377948170436,
+        "vol_ratio": 2.5667336361518753,
         "ma20": 77.0360008239746,
         "ma50": 89.10380111694336,
         "ma200": 104.4214003753662,
@@ -7000,125 +6301,7 @@
         },
         "fundamentals": {
           "day_pct": 7.355385411576187,
-          "vol_vs_yday": 3.419405998252936
-        },
-        "reasons": [],
-        "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
-      }
-    },
-    {
-      "symbol": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "close": 461.9100036621094,
-      "day_pct": 14.170255324679415,
-      "pct_5d": 29.698990470947884,
-      "pct_20d": 32.71750152899165,
-      "pct_60d": 37.84243367617872,
-      "volume": 19425857,
-      "vol_yesterday": 5731500,
-      "vol_vs_yday": 3.3893146645729737,
-      "vol_vs_avg5": 2.570686730151336,
-      "vol_ratio": 2.315552975548005,
-      "dollar_vol": 8972997678.009613,
-      "rsi": 73.99694773623152,
-      "rsi_5d_ago": 52.65716325170833,
-      "ma20": 351.64100189208983,
-      "ma50": 369.3094012451172,
-      "ma60": 368.9593338012695,
-      "ma200": 290.36220008850097,
-      "above_ma20": true,
-      "above_ma50": true,
-      "above_ma200": true,
-      "new_60d_high": true,
-      "ma_align": true,
-      "vol_reasons": [
-        "量 / 昨 ×3.39",
-        "量 / 20 日均 ×2.32"
-      ],
-      "patterns": [
-        "60 日新高",
-        "MA20/60 糾結突破（價差 4.8%）"
-      ],
-      "news": [
-        {
-          "symbol": "PANW",
-          "title": "Cybersecurity stocks pop on new encryption warnings",
-          "url": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
-          "provider": "Yahoo Finance Video",
-          "timestamp": "2026-12-03T15:48:51+00:00",
-          "ts_epoch": 1796312931.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "PANW",
-          "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-          "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
-          "provider": "Yahoo Finance",
-          "timestamp": "2026-12-03T10:25:36+00:00",
-          "ts_epoch": 1796293536.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "PANW",
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-          "provider": "Yahoo Finance",
-          "timestamp": "2026-12-03T09:18:40+00:00",
-          "ts_epoch": 1796289520.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        }
-      ],
-      "chip": {
-        "insider_buys": 5,
-        "insider_sells": 20,
-        "insider_net_shares": 0.077,
-        "institutional_pct": 84.41499999999999
-      },
-      "earnings": {
-        "past": null,
-        "upcoming": null
-      },
-      "tech": {
-        "close": 461.9100036621094,
-        "pct_5d": 29.698990470947884,
-        "pct_20d": 32.71750152899165,
-        "vol_vs_yday": 3.3893146645729737,
-        "vol_ratio": 2.315552975548005,
-        "ma20": 351.64100189208983,
-        "ma50": 369.3094012451172,
-        "ma200": 290.36220008850097,
-        "above_ma20": true,
-        "above_ma50": true,
-        "above_ma200": true,
-        "rsi": 73.99694773623152
-      },
-      "weight": 0.0,
-      "attribution": {
-        "orders": [],
-        "guidance": [],
-        "insider_news": [],
-        "insider_chip": {
-          "buys": 5,
-          "sells": 20,
-          "net_shares": 0.077
-        },
-        "earnings": {
-          "past": null,
-          "upcoming": null,
-          "news": []
-        },
-        "fundamentals": {
-          "day_pct": 14.170255324679415,
-          "vol_vs_yday": 3.3893146645729737
+          "vol_vs_yday": 3.422377948170436
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -7132,12 +6315,12 @@
       "pct_5d": 12.814725448967623,
       "pct_20d": 8.0017322732979,
       "pct_60d": 14.474456377822719,
-      "volume": 13397028,
+      "volume": 13448352,
       "vol_yesterday": 4240100,
-      "vol_vs_yday": 3.1596018961816936,
-      "vol_vs_avg5": 2.6457516391500118,
-      "vol_ratio": 3.043413013476905,
-      "dollar_vol": 3679761860.6517334,
+      "vol_vs_yday": 3.1717063276809507,
+      "vol_vs_avg5": 2.6558875108618376,
+      "vol_ratio": 3.0550723254902628,
+      "dollar_vol": 3693859024.4208984,
       "rsi": 72.15944845916417,
       "rsi_5d_ago": 53.806734907636915,
       "ma20": 242.62500076293946,
@@ -7150,8 +6333,8 @@
       "new_60d_high": true,
       "ma_align": true,
       "vol_reasons": [
-        "量 / 昨 ×3.16",
-        "量 / 20 日均 ×3.04"
+        "量 / 昨 ×3.17",
+        "量 / 20 日均 ×3.06"
       ],
       "patterns": [
         "60 日新高",
@@ -7209,8 +6392,8 @@
         "close": 274.6700134277344,
         "pct_5d": 12.814725448967623,
         "pct_20d": 8.0017322732979,
-        "vol_vs_yday": 3.1596018961816936,
-        "vol_ratio": 3.043413013476905,
+        "vol_vs_yday": 3.1717063276809507,
+        "vol_ratio": 3.0550723254902628,
         "ma20": 242.62500076293946,
         "ma50": 238.96579986572266,
         "ma200": 243.86509925842284,
@@ -7242,7 +6425,7 @@
         },
         "fundamentals": {
           "day_pct": 8.711315382968055,
-          "vol_vs_yday": 3.1596018961816936
+          "vol_vs_yday": 3.1717063276809507
         },
         "reasons": [
           "分析師指引"
@@ -7258,12 +6441,12 @@
       "pct_5d": -3.072794207861862,
       "pct_20d": 1.40974596783221,
       "pct_60d": 2.7701981560074085,
-      "volume": 3764705,
+      "volume": 3771093,
       "vol_yesterday": 1361600,
-      "vol_vs_yday": 2.7649126028202113,
-      "vol_vs_avg5": 1.945503545073072,
-      "vol_ratio": 1.752097212946523,
-      "dollar_vol": 666202222.0757294,
+      "vol_vs_yday": 2.769604142185664,
+      "vol_vs_avg5": 1.9488047005808546,
+      "vol_ratio": 1.7550701940954583,
+      "dollar_vol": 667332642.5986176,
       "rsi": 53.48978050410506,
       "rsi_5d_ago": 63.1033503239262,
       "ma20": 176.20499954223632,
@@ -7276,12 +6459,26 @@
       "new_60d_high": false,
       "ma_align": true,
       "vol_reasons": [
-        "量 / 昨 ×2.76"
+        "量 / 昨 ×2.77"
       ],
       "patterns": [
         "MA20/60 糾結突破（價差 3.7%）"
       ],
       "news": [
+        {
+          "symbol": "HSY",
+          "title": "Hershey Just Bought Its Way To The Top Of Protein Bars, By A Nose",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hershey-just-bought-way-top-214158231.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-03T21:41:58+00:00",
+          "ts_epoch": 1796334118.0,
+          "category": "order",
+          "category_label": "訂單 / 合約",
+          "sentiment": "positive",
+          "matched_keywords": [
+            "deal"
+          ]
+        },
         {
           "symbol": "HSY",
           "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
@@ -7305,18 +6502,6 @@
           "category_label": "一般新聞",
           "sentiment": "negative",
           "matched_keywords": []
-        },
-        {
-          "symbol": "HSY",
-          "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-182803589.html",
-          "provider": "MT Newswires",
-          "timestamp": "2026-12-03T18:28:03+00:00",
-          "ts_epoch": 1796322483.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
         }
       ],
       "chip": {
@@ -7333,8 +6518,8 @@
         "close": 176.9600067138672,
         "pct_5d": -3.072794207861862,
         "pct_20d": 1.40974596783221,
-        "vol_vs_yday": 2.7649126028202113,
-        "vol_ratio": 1.752097212946523,
+        "vol_vs_yday": 2.769604142185664,
+        "vol_ratio": 1.7550701940954583,
         "ma20": 176.20499954223632,
         "ma50": 169.67419952392578,
         "ma200": 185.19714988708495,
@@ -7346,6 +6531,11 @@
       "weight": 0.0,
       "attribution": {
         "orders": [
+          {
+            "title": "Hershey Just Bought Its Way To The Top Of Protein Bars, By A Nose",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/hershey-just-bought-way-top-214158231.html",
+            "sentiment": "positive"
+          },
           {
             "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
             "url": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?siteid=yhoof2&yptr=yahoo",
@@ -7366,7 +6556,7 @@
         },
         "fundamentals": {
           "day_pct": -0.5619240066718212,
-          "vol_vs_yday": 2.7649126028202113
+          "vol_vs_yday": 2.769604142185664
         },
         "reasons": [
           "訂單/合約"
@@ -7382,12 +6572,12 @@
       "pct_5d": 32.635623406435066,
       "pct_20d": 2.0039378853506706,
       "pct_60d": -30.64552396787815,
-      "volume": 165844,
+      "volume": 165892,
       "vol_yesterday": 63300,
-      "vol_vs_yday": 2.6199684044233806,
-      "vol_vs_avg5": 0.4214801260546915,
-      "vol_ratio": 0.2854605229185672,
-      "dollar_vol": 5149456.073471069,
+      "vol_vs_yday": 2.6207266982622435,
+      "vol_vs_avg5": 0.42160211446579243,
+      "vol_ratio": 0.28554314336368486,
+      "dollar_vol": 5150946.473434448,
       "rsi": 52.785872876830105,
       "rsi_5d_ago": 34.26450838929688,
       "ma20": 27.48400001525879,
@@ -7420,8 +6610,8 @@
         "close": 31.049999237060547,
         "pct_5d": 32.635623406435066,
         "pct_20d": 2.0039378853506706,
-        "vol_vs_yday": 2.6199684044233806,
-        "vol_ratio": 0.2854605229185672,
+        "vol_vs_yday": 2.6207266982622435,
+        "vol_ratio": 0.28554314336368486,
         "ma20": 27.48400001525879,
         "ma50": 35.02219997406006,
         "ma200": null,
@@ -7447,7 +6637,7 @@
         },
         "fundamentals": {
           "day_pct": 5.361384324804064,
-          "vol_vs_yday": 2.6199684044233806
+          "vol_vs_yday": 2.6207266982622435
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -7461,12 +6651,12 @@
       "pct_5d": 31.140084553228988,
       "pct_20d": 34.89128350862403,
       "pct_60d": 82.26971034024066,
-      "volume": 6910749,
+      "volume": 6930768,
       "vol_yesterday": 3308600,
-      "vol_vs_yday": 2.088723024844345,
-      "vol_vs_avg5": 1.8385225839749286,
-      "vol_ratio": 1.8296926131850675,
-      "dollar_vol": 2092229259.75,
+      "vol_vs_yday": 2.094773620262347,
+      "vol_vs_avg5": 1.843848400844937,
+      "vol_ratio": 1.8349928514694203,
+      "dollar_vol": 2098290012.0,
       "rsi": 77.99830423094005,
       "rsi_5d_ago": 59.64789012557219,
       "ma20": 218.3312515258789,
@@ -7488,6 +6678,30 @@
       "news": [
         {
           "symbol": "ZS",
+          "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/one-government-warning-sent-cybersecurity-215941810.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-03T21:59:41+00:00",
+          "ts_epoch": 1796335181.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "ZS",
+          "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
+          "url": "https://www.investors.com/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T21:33:42+00:00",
+          "ts_epoch": 1796333622.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "ZS",
           "title": "Why Are Zscaler (ZS) Shares Rising On Post Quantum Crypto Urgency?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-zs-shares-rising-201637904.html",
           "provider": "Simply Wall St.",
@@ -7496,32 +6710,6 @@
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "ZS",
-          "title": "3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-hold-zscaler-crowdstrike-181902037.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-03T18:19:02+00:00",
-          "ts_epoch": 1796321942.0,
-          "category": "order",
-          "category_label": "訂單 / 合約",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "deal"
-          ]
-        },
-        {
-          "symbol": "ZS",
-          "title": "CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle",
-          "url": "https://www.investors.com/research/ibd-stock-of-the-day/crowdstrike-stock-crwd-artificial-intelligence-cybersecurity-battle-intensifies/?src=A00220&yptr=yahoo",
-          "provider": "Investor's Business Daily",
-          "timestamp": "2026-12-03T18:03:20+00:00",
-          "ts_epoch": 1796321000.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
           "matched_keywords": []
         }
       ],
@@ -7539,8 +6727,8 @@
         "close": 302.75,
         "pct_5d": 31.140084553228988,
         "pct_20d": 34.89128350862403,
-        "vol_vs_yday": 2.088723024844345,
-        "vol_ratio": 1.8296926131850675,
+        "vol_vs_yday": 2.094773620262347,
+        "vol_ratio": 1.8349928514694203,
         "ma20": 218.3312515258789,
         "ma50": 220.6938003540039,
         "ma200": 169.93219985961915,
@@ -7577,7 +6765,7 @@
         },
         "fundamentals": {
           "day_pct": 14.271154680371744,
-          "vol_vs_yday": 2.088723024844345
+          "vol_vs_yday": 2.094773620262347
         },
         "reasons": [
           "訂單/合約"
@@ -7593,12 +6781,12 @@
       "pct_5d": 29.775437724202302,
       "pct_20d": 12.705392164808082,
       "pct_60d": 30.712219022217102,
-      "volume": 22107290,
+      "volume": 22982907,
       "vol_yesterday": 11029700,
-      "vol_vs_yday": 2.004341913198002,
-      "vol_vs_avg5": 1.7646839543345025,
-      "vol_ratio": 1.7963220043918184,
-      "dollar_vol": 6004782001.854248,
+      "vol_vs_yday": 2.083729113212508,
+      "vol_vs_avg5": 1.8345788745188631,
+      "vol_ratio": 1.8674700322378164,
+      "dollar_vol": 6242617087.118774,
       "rsi": 65.30660623154188,
       "rsi_5d_ago": 38.312758999782915,
       "ma20": 227.6055000305176,
@@ -7611,7 +6799,7 @@
       "new_60d_high": false,
       "ma_align": false,
       "vol_reasons": [
-        "量 / 昨 ×2.00"
+        "量 / 昨 ×2.08"
       ],
       "patterns": [
         "RSI 反彈（38→65）"
@@ -7643,14 +6831,14 @@
         },
         {
           "symbol": "CRWD",
-          "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html",
-          "provider": "MT Newswires",
-          "timestamp": "2026-12-03T20:53:46+00:00",
-          "ts_epoch": 1796331226.0,
+          "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/one-government-warning-sent-cybersecurity-215941810.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-03T21:59:41+00:00",
+          "ts_epoch": 1796335181.0,
           "category": "general",
           "category_label": "一般新聞",
-          "sentiment": "positive",
+          "sentiment": "negative",
           "matched_keywords": []
         }
       ],
@@ -7668,8 +6856,8 @@
         "close": 271.6199951171875,
         "pct_5d": 29.775437724202302,
         "pct_20d": 12.705392164808082,
-        "vol_vs_yday": 2.004341913198002,
-        "vol_ratio": 1.7963220043918184,
+        "vol_vs_yday": 2.083729113212508,
+        "vol_ratio": 1.8674700322378164,
         "ma20": 227.6055000305176,
         "ma50": 244.2633999633789,
         "ma200": 181.18876232147215,
@@ -7680,13 +6868,7 @@
       },
       "weight": 0.0,
       "attribution": {
-        "orders": [
-          {
-            "title": "3 Reasons to Hold Zscaler Through the CrowdStrike Deal",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-hold-zscaler-crowdstrike-181902037.html",
-            "sentiment": "positive"
-          }
-        ],
+        "orders": [],
         "guidance": [],
         "insider_news": [],
         "insider_chip": {
@@ -7701,12 +6883,10 @@
         },
         "fundamentals": {
           "day_pct": 13.529778523380354,
-          "vol_vs_yday": 2.004341913198002
+          "vol_vs_yday": 2.083729113212508
         },
-        "reasons": [
-          "訂單/合約"
-        ],
-        "conclusion": "放量漲幅主因疑為：訂單/合約"
+        "reasons": [],
+        "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
       }
     },
     {
@@ -7717,12 +6897,12 @@
       "pct_5d": 10.33623808778048,
       "pct_20d": 13.154534621950752,
       "pct_60d": 36.72839091305384,
-      "volume": 22743610,
+      "volume": 24614252,
       "vol_yesterday": 12068600,
-      "vol_vs_yday": 1.8845276171221186,
-      "vol_vs_avg5": 2.3008716430714693,
-      "vol_ratio": 2.176275189090114,
-      "dollar_vol": 604525152.0648003,
+      "vol_vs_yday": 2.0395283628589893,
+      "vol_vs_avg5": 2.4901163202418264,
+      "vol_ratio": 2.355271917062055,
+      "dollar_vol": 654246816.2820816,
       "rsi": 62.61379439332297,
       "rsi_5d_ago": 53.54056321600432,
       "ma20": 23.685500144958496,
@@ -7735,14 +6915,38 @@
       "new_60d_high": true,
       "ma_align": true,
       "vol_reasons": [
-        "量 / 昨 ×1.88",
-        "量 / 20 日均 ×2.18"
+        "量 / 昨 ×2.04",
+        "量 / 20 日均 ×2.36"
       ],
       "patterns": [
         "60 日新高",
         "MA20/60 糾結突破（價差 0.1%）"
       ],
       "news": [
+        {
+          "symbol": "S",
+          "title": "SentinelOne climbs on earnings beat and raised outlook",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-climbs-earnings-beat-raised-215759941.html",
+          "provider": "Investing.com",
+          "timestamp": "2026-12-03T21:57:59+00:00",
+          "ts_epoch": 1796335079.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "S",
+          "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "timestamp": "2026-12-03T21:56:26+00:00",
+          "ts_epoch": 1796334986.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
         {
           "symbol": "S",
           "title": "SentinelOne Earnings, Revenue Top Estimates; Guidance In-Line",
@@ -7753,30 +6957,6 @@
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "S",
-          "title": "SentinelOne: Fiscal Q3 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-fiscal-q3-earnings-snapshot-211745158.html",
-          "provider": "Associated Press",
-          "timestamp": "2026-12-03T21:17:45+00:00",
-          "ts_epoch": 1796332665.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "S",
-          "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-154957027.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-03T15:49:57+00:00",
-          "ts_epoch": 1796312997.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
           "matched_keywords": []
         }
       ],
@@ -7794,8 +6974,8 @@
         "close": 26.579999923706055,
         "pct_5d": 10.33623808778048,
         "pct_20d": 13.154534621950752,
-        "vol_vs_yday": 1.8845276171221186,
-        "vol_ratio": 2.176275189090114,
+        "vol_vs_yday": 2.0395283628589893,
+        "vol_ratio": 2.355271917062055,
         "ma20": 23.685500144958496,
         "ma50": 23.911999969482423,
         "ma200": 18.752649936676026,
@@ -7821,7 +7001,132 @@
         },
         "fundamentals": {
           "day_pct": 3.706596933462558,
-          "vol_vs_yday": 1.8845276171221186
+          "vol_vs_yday": 2.0395283628589893
+        },
+        "reasons": [],
+        "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
+      }
+    },
+    {
+      "symbol": "IOT",
+      "name": "Samsara Inc.",
+      "close": 41.81999969482422,
+      "day_pct": 1.381817441998101,
+      "pct_5d": 7.617084503298144,
+      "pct_20d": -2.312547644729712,
+      "pct_60d": 8.201806064154415,
+      "volume": 10096229,
+      "vol_yesterday": 5300000,
+      "vol_vs_yday": 1.9049488679245283,
+      "vol_vs_avg5": 2.3419256891544578,
+      "vol_ratio": 2.776454298580317,
+      "dollar_vol": 422224293.6988754,
+      "rsi": 55.82198022542144,
+      "rsi_5d_ago": 42.99817055830914,
+      "ma20": 40.38850021362305,
+      "ma50": 40.9768000793457,
+      "ma60": 40.76366672515869,
+      "ma200": 35.612700090408325,
+      "above_ma20": true,
+      "above_ma50": true,
+      "above_ma200": true,
+      "new_60d_high": false,
+      "ma_align": true,
+      "vol_reasons": [
+        "量 / 昨 ×1.90",
+        "量 / 20 日均 ×2.78"
+      ],
+      "patterns": [
+        "MA20/60 糾結突破（價差 0.9%）"
+      ],
+      "news": [
+        {
+          "symbol": "IOT",
+          "title": "Our Pick Of The Best Cybersecurity Stocks In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-cybersecurity-stocks-december-201352440.html",
+          "provider": "Simply Wall St.",
+          "timestamp": "2026-12-03T20:13:52+00:00",
+          "ts_epoch": 1796328832.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "IOT",
+          "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-154957027.html",
+          "provider": "24/7 Wall St.",
+          "timestamp": "2026-12-03T15:49:57+00:00",
+          "ts_epoch": 1796312997.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "IOT",
+          "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-beats-q3-earnings-211002135.html",
+          "provider": "Zacks",
+          "timestamp": "2026-12-02T21:10:02+00:00",
+          "ts_epoch": 1796245802.0,
+          "category": "earnings",
+          "category_label": "財報",
+          "sentiment": "positive",
+          "matched_keywords": [
+            "beats"
+          ]
+        }
+      ],
+      "chip": {
+        "insider_buys": 15,
+        "insider_sells": 40,
+        "insider_net_shares": -0.006,
+        "institutional_pct": 105.47800000000001
+      },
+      "earnings": {
+        "past": null,
+        "upcoming": null
+      },
+      "tech": {
+        "close": 41.81999969482422,
+        "pct_5d": 7.617084503298144,
+        "pct_20d": -2.312547644729712,
+        "vol_vs_yday": 1.9049488679245283,
+        "vol_ratio": 2.776454298580317,
+        "ma20": 40.38850021362305,
+        "ma50": 40.9768000793457,
+        "ma200": 35.612700090408325,
+        "above_ma20": true,
+        "above_ma50": true,
+        "above_ma200": true,
+        "rsi": 55.82198022542144
+      },
+      "weight": 0.0,
+      "attribution": {
+        "orders": [],
+        "guidance": [],
+        "insider_news": [],
+        "insider_chip": {
+          "buys": 15,
+          "sells": 40,
+          "net_shares": -0.006
+        },
+        "earnings": {
+          "past": null,
+          "upcoming": null,
+          "news": [
+            {
+              "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-beats-q3-earnings-211002135.html",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        "fundamentals": {
+          "day_pct": 1.381817441998101,
+          "vol_vs_yday": 1.9049488679245283
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -7835,12 +7140,12 @@
       "pct_5d": 1.2140880434014178,
       "pct_20d": 2.500002540525892,
       "pct_60d": 8.526796034204654,
-      "volume": 9608622,
+      "volume": 9614430,
       "vol_yesterday": 5207500,
-      "vol_vs_yday": 1.8451506481036966,
-      "vol_vs_avg5": 3.030155156102176,
-      "vol_ratio": 2.615665756542144,
-      "dollar_vol": 480623276.8384781,
+      "vol_vs_yday": 1.8462659625540085,
+      "vol_vs_avg5": 3.0319867549668875,
+      "vol_ratio": 2.6172468143373195,
+      "dollar_vol": 480913793.0011368,
       "rsi": 62.66163873041093,
       "rsi_5d_ago": 58.676016784751646,
       "ma20": 49.22049961090088,
@@ -7911,8 +7216,8 @@
         "close": 50.02000045776367,
         "pct_5d": 1.2140880434014178,
         "pct_20d": 2.500002540525892,
-        "vol_vs_yday": 1.8451506481036966,
-        "vol_ratio": 2.615665756542144,
+        "vol_vs_yday": 1.8462659625540085,
+        "vol_ratio": 2.6172468143373195,
         "ma20": 49.22049961090088,
         "ma50": 48.69389999389649,
         "ma200": 37.788549966812134,
@@ -7938,132 +7243,7 @@
         },
         "fundamentals": {
           "day_pct": 1.687338593670984,
-          "vol_vs_yday": 1.8451506481036966
-        },
-        "reasons": [],
-        "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
-      }
-    },
-    {
-      "symbol": "IOT",
-      "name": "Samsara Inc.",
-      "close": 41.81999969482422,
-      "day_pct": 1.381817441998101,
-      "pct_5d": 7.617084503298144,
-      "pct_20d": -2.312547644729712,
-      "pct_60d": 8.201806064154415,
-      "volume": 9646749,
-      "vol_yesterday": 5300000,
-      "vol_vs_yday": 1.820141320754717,
-      "vol_vs_avg5": 2.237664112009056,
-      "vol_ratio": 2.6528476848509848,
-      "dollar_vol": 403427040.23604584,
-      "rsi": 55.82198022542144,
-      "rsi_5d_ago": 42.99817055830914,
-      "ma20": 40.38850021362305,
-      "ma50": 40.9768000793457,
-      "ma60": 40.76366672515869,
-      "ma200": 35.612700090408325,
-      "above_ma20": true,
-      "above_ma50": true,
-      "above_ma200": true,
-      "new_60d_high": false,
-      "ma_align": true,
-      "vol_reasons": [
-        "量 / 昨 ×1.82",
-        "量 / 20 日均 ×2.65"
-      ],
-      "patterns": [
-        "MA20/60 糾結突破（價差 0.9%）"
-      ],
-      "news": [
-        {
-          "symbol": "IOT",
-          "title": "Our Pick Of The Best Cybersecurity Stocks In December 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-cybersecurity-stocks-december-201352440.html",
-          "provider": "Simply Wall St.",
-          "timestamp": "2026-12-03T20:13:52+00:00",
-          "ts_epoch": 1796328832.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "IOT",
-          "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-154957027.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-03T15:49:57+00:00",
-          "ts_epoch": 1796312997.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "IOT",
-          "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-beats-q3-earnings-211002135.html",
-          "provider": "Zacks",
-          "timestamp": "2026-12-02T21:10:02+00:00",
-          "ts_epoch": 1796245802.0,
-          "category": "earnings",
-          "category_label": "財報",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "beats"
-          ]
-        }
-      ],
-      "chip": {
-        "insider_buys": 15,
-        "insider_sells": 40,
-        "insider_net_shares": -0.006,
-        "institutional_pct": 105.47800000000001
-      },
-      "earnings": {
-        "past": null,
-        "upcoming": null
-      },
-      "tech": {
-        "close": 41.81999969482422,
-        "pct_5d": 7.617084503298144,
-        "pct_20d": -2.312547644729712,
-        "vol_vs_yday": 1.820141320754717,
-        "vol_ratio": 2.6528476848509848,
-        "ma20": 40.38850021362305,
-        "ma50": 40.9768000793457,
-        "ma200": 35.612700090408325,
-        "above_ma20": true,
-        "above_ma50": true,
-        "above_ma200": true,
-        "rsi": 55.82198022542144
-      },
-      "weight": 0.0,
-      "attribution": {
-        "orders": [],
-        "guidance": [],
-        "insider_news": [],
-        "insider_chip": {
-          "buys": 15,
-          "sells": 40,
-          "net_shares": -0.006
-        },
-        "earnings": {
-          "past": null,
-          "upcoming": null,
-          "news": [
-            {
-              "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-beats-q3-earnings-211002135.html",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        "fundamentals": {
-          "day_pct": 1.381817441998101,
-          "vol_vs_yday": 1.820141320754717
+          "vol_vs_yday": 1.8462659625540085
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -8077,12 +7257,12 @@
       "pct_5d": 1.0908141419479378,
       "pct_20d": -0.40301322127702655,
       "pct_60d": 4.717508748479782,
-      "volume": 6218739,
+      "volume": 6219004,
       "vol_yesterday": 3460700,
-      "vol_vs_yday": 1.7969598636114081,
-      "vol_vs_avg5": 1.7652329047091884,
-      "vol_ratio": 1.7104371575681563,
-      "dollar_vol": 230528652.83219147,
+      "vol_vs_yday": 1.797036437714913,
+      "vol_vs_avg5": 1.7653081268273298,
+      "vol_ratio": 1.7105100446674149,
+      "dollar_vol": 230538476.3821106,
       "rsi": 61.60169641947285,
       "rsi_5d_ago": 59.384063752530196,
       "ma20": 36.34500007629394,
@@ -8128,8 +7308,8 @@
         "close": 37.06999969482422,
         "pct_5d": 1.0908141419479378,
         "pct_20d": -0.40301322127702655,
-        "vol_vs_yday": 1.7969598636114081,
-        "vol_ratio": 1.7104371575681563,
+        "vol_vs_yday": 1.797036437714913,
+        "vol_ratio": 1.7105100446674149,
         "ma20": 36.34500007629394,
         "ma50": 35.262399978637696,
         "ma200": 36.66569995880127,
@@ -8155,7 +7335,7 @@
         },
         "fundamentals": {
           "day_pct": 1.0632480545356149,
-          "vol_vs_yday": 1.7969598636114081
+          "vol_vs_yday": 1.797036437714913
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
@@ -8169,12 +7349,12 @@
       "pct_5d": 5.368939353922775,
       "pct_20d": 11.474261368270366,
       "pct_60d": 13.588842749445696,
-      "volume": 970014,
+      "volume": 970202,
       "vol_yesterday": 559500,
-      "vol_vs_yday": 1.7337158176943699,
-      "vol_vs_avg5": 1.4561713753865553,
-      "vol_ratio": 1.1579076790851468,
-      "dollar_vol": 568069303.5563965,
+      "vol_vs_yday": 1.7340518319928508,
+      "vol_vs_avg5": 1.4564535983426907,
+      "vol_ratio": 1.1581320950664296,
+      "dollar_vol": 568179401.9973145,
       "rsi": 69.10627028638142,
       "rsi_5d_ago": 58.77615827739489,
       "ma20": 549.1000030517578,
@@ -8247,8 +7427,8 @@
         "close": 585.6300048828125,
         "pct_5d": 5.368939353922775,
         "pct_20d": 11.474261368270366,
-        "vol_vs_yday": 1.7337158176943699,
-        "vol_ratio": 1.1579076790851468,
+        "vol_vs_yday": 1.7340518319928508,
+        "vol_ratio": 1.1581320950664296,
         "ma20": 549.1000030517578,
         "ma50": 528.8571978759766,
         "ma200": 575.25445022583,
@@ -8280,7 +7460,7 @@
         },
         "fundamentals": {
           "day_pct": 3.5395449249019606,
-          "vol_vs_yday": 1.7337158176943699
+          "vol_vs_yday": 1.7340518319928508
         },
         "reasons": [
           "訂單/合約"
@@ -8296,12 +7476,12 @@
       "pct_5d": 7.816572573523017,
       "pct_20d": 3.7957027073105998,
       "pct_60d": 9.90323279370282,
-      "volume": 1221393,
+      "volume": 1221775,
       "vol_yesterday": 716300,
-      "vol_vs_yday": 1.7051417004048584,
-      "vol_vs_avg5": 1.4192672383741198,
-      "vol_ratio": 1.1378148129171692,
-      "dollar_vol": 172008778.42643738,
+      "vol_vs_yday": 1.7056749965098423,
+      "vol_vs_avg5": 1.4197111250551953,
+      "vol_ratio": 1.1381706732000876,
+      "dollar_vol": 172062575.48713684,
       "rsi": 65.14925780652197,
       "rsi_5d_ago": 51.086105825219654,
       "ma20": 130.77599906921387,
@@ -8361,8 +7541,8 @@
         "close": 140.8300018310547,
         "pct_5d": 7.816572573523017,
         "pct_20d": 3.7957027073105998,
-        "vol_vs_yday": 1.7051417004048584,
-        "vol_ratio": 1.1378148129171692,
+        "vol_vs_yday": 1.7056749965098423,
+        "vol_ratio": 1.1381706732000876,
         "ma20": 130.77599906921387,
         "ma50": 128.8441995239258,
         "ma200": 134.8942498779297,
@@ -8394,7 +7574,7 @@
         },
         "fundamentals": {
           "day_pct": 6.705566290353326,
-          "vol_vs_yday": 1.7051417004048584
+          "vol_vs_yday": 1.7056749965098423
         },
         "reasons": [
           "分析師指引"
@@ -8479,6 +7659,130 @@
         },
         "reasons": [],
         "conclusion": "公開資訊無明確催化劑（可能為技術面/短線情緒或不在此 48h 新聞窗內）"
+      }
+    },
+    {
+      "symbol": "NRG",
+      "name": "NRG Energy, Inc.",
+      "close": 102.9000015258789,
+      "day_pct": 1.1004153664912808,
+      "pct_5d": 11.920816612396234,
+      "pct_20d": 23.603605436491183,
+      "pct_60d": -10.808703236398742,
+      "volume": 4168774,
+      "vol_yesterday": 2651200,
+      "vol_vs_yday": 1.5724102293301148,
+      "vol_vs_avg5": 1.5487283318596892,
+      "vol_ratio": 1.0112492722685813,
+      "dollar_vol": 428966850.9610443,
+      "rsi": 58.272991204439904,
+      "rsi_5d_ago": 46.56478616065845,
+      "ma20": 94.68800086975098,
+      "ma50": 97.11120040893555,
+      "ma60": 98.65250040690104,
+      "ma200": 128.29229991912842,
+      "above_ma20": true,
+      "above_ma50": true,
+      "above_ma200": false,
+      "new_60d_high": false,
+      "ma_align": true,
+      "vol_reasons": [
+        "量 / 昨 ×1.57"
+      ],
+      "patterns": [
+        "MA20/60 糾結突破（價差 4.1%）"
+      ],
+      "news": [
+        {
+          "symbol": "NRG",
+          "title": "NRG Energy (NRG): Core Power Fundamentals Intact Despite Short-Term Texas Audit Headwinds",
+          "url": "https://finance.yahoo.com/energy/articles/nrg-energy-nrg-core-power-163424266.html",
+          "provider": "Insider Monkey",
+          "timestamp": "2026-12-03T16:34:24+00:00",
+          "ts_epoch": 1796315664.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "NRG",
+          "title": "Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html",
+          "provider": "Insider Monkey",
+          "timestamp": "2026-12-02T17:38:57+00:00",
+          "ts_epoch": 1796233137.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "NRG",
+          "title": "Why Is NRG Energy Stock Going Up?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-nrg-energy-stock-going-171344763.html",
+          "provider": "Trefis",
+          "timestamp": "2026-12-02T17:13:44+00:00",
+          "ts_epoch": 1796231624.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        }
+      ],
+      "chip": {
+        "insider_buys": 45,
+        "insider_sells": 3,
+        "insider_net_shares": 0.003,
+        "institutional_pct": 92.844003
+      },
+      "earnings": {
+        "past": null,
+        "upcoming": null
+      },
+      "tech": {
+        "close": 102.9000015258789,
+        "pct_5d": 11.920816612396234,
+        "pct_20d": 23.603605436491183,
+        "vol_vs_yday": 1.5724102293301148,
+        "vol_ratio": 1.0112492722685813,
+        "ma20": 94.68800086975098,
+        "ma50": 97.11120040893555,
+        "ma200": 128.29229991912842,
+        "above_ma20": true,
+        "above_ma50": true,
+        "above_ma200": false,
+        "rsi": 58.272991204439904
+      },
+      "weight": 0.0,
+      "attribution": {
+        "orders": [
+          {
+            "title": "IPPs see power supply hedging, load management as keys to affordability",
+            "url": "https://finance.yahoo.com/energy/articles/ipps-see-power-supply-hedging-151351454.html",
+            "sentiment": "positive"
+          }
+        ],
+        "guidance": [],
+        "insider_news": [],
+        "insider_chip": {
+          "buys": 45,
+          "sells": 3,
+          "net_shares": 0.003
+        },
+        "earnings": {
+          "past": null,
+          "upcoming": null,
+          "news": []
+        },
+        "fundamentals": {
+          "day_pct": 1.1004153664912808,
+          "vol_vs_yday": 1.5724102293301148
+        },
+        "reasons": [
+          "訂單/合約"
+        ],
+        "conclusion": "放量漲幅主因疑為：訂單/合約"
       }
     },
     {
@@ -8574,130 +7878,6 @@
       }
     },
     {
-      "symbol": "NRG",
-      "name": "NRG Energy, Inc.",
-      "close": 102.9000015258789,
-      "day_pct": 1.1004153664912808,
-      "pct_5d": 11.920816612396234,
-      "pct_20d": 23.603605436491183,
-      "pct_60d": -10.808703236398742,
-      "volume": 4152279,
-      "vol_yesterday": 2651200,
-      "vol_vs_yday": 1.5661885184067592,
-      "vol_vs_avg5": 1.54260032544005,
-      "vol_ratio": 1.0072479623520278,
-      "dollar_vol": 427269515.43587494,
-      "rsi": 58.272991204439904,
-      "rsi_5d_ago": 46.56478616065845,
-      "ma20": 94.68800086975098,
-      "ma50": 97.11120040893555,
-      "ma60": 98.65250040690104,
-      "ma200": 128.29229991912842,
-      "above_ma20": true,
-      "above_ma50": true,
-      "above_ma200": false,
-      "new_60d_high": false,
-      "ma_align": true,
-      "vol_reasons": [
-        "量 / 昨 ×1.57"
-      ],
-      "patterns": [
-        "MA20/60 糾結突破（價差 4.1%）"
-      ],
-      "news": [
-        {
-          "symbol": "NRG",
-          "title": "NRG Energy (NRG): Core Power Fundamentals Intact Despite Short-Term Texas Audit Headwinds",
-          "url": "https://finance.yahoo.com/energy/articles/nrg-energy-nrg-core-power-163424266.html",
-          "provider": "Insider Monkey",
-          "timestamp": "2026-12-03T16:34:24+00:00",
-          "ts_epoch": 1796315664.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "NRG",
-          "title": "Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html",
-          "provider": "Insider Monkey",
-          "timestamp": "2026-12-02T17:38:57+00:00",
-          "ts_epoch": 1796233137.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "NRG",
-          "title": "Why Is NRG Energy Stock Going Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-nrg-energy-stock-going-171344763.html",
-          "provider": "Trefis",
-          "timestamp": "2026-12-02T17:13:44+00:00",
-          "ts_epoch": 1796231624.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        }
-      ],
-      "chip": {
-        "insider_buys": 45,
-        "insider_sells": 3,
-        "insider_net_shares": 0.003,
-        "institutional_pct": 92.844003
-      },
-      "earnings": {
-        "past": null,
-        "upcoming": null
-      },
-      "tech": {
-        "close": 102.9000015258789,
-        "pct_5d": 11.920816612396234,
-        "pct_20d": 23.603605436491183,
-        "vol_vs_yday": 1.5661885184067592,
-        "vol_ratio": 1.0072479623520278,
-        "ma20": 94.68800086975098,
-        "ma50": 97.11120040893555,
-        "ma200": 128.29229991912842,
-        "above_ma20": true,
-        "above_ma50": true,
-        "above_ma200": false,
-        "rsi": 58.272991204439904
-      },
-      "weight": 0.0,
-      "attribution": {
-        "orders": [
-          {
-            "title": "IPPs see power supply hedging, load management as keys to affordability",
-            "url": "https://finance.yahoo.com/energy/articles/ipps-see-power-supply-hedging-151351454.html",
-            "sentiment": "positive"
-          }
-        ],
-        "guidance": [],
-        "insider_news": [],
-        "insider_chip": {
-          "buys": 45,
-          "sells": 3,
-          "net_shares": 0.003
-        },
-        "earnings": {
-          "past": null,
-          "upcoming": null,
-          "news": []
-        },
-        "fundamentals": {
-          "day_pct": 1.1004153664912808,
-          "vol_vs_yday": 1.5661885184067592
-        },
-        "reasons": [
-          "訂單/合約"
-        ],
-        "conclusion": "放量漲幅主因疑為：訂單/合約"
-      }
-    },
-    {
       "symbol": "RPD",
       "name": "Rapid7, Inc.",
       "close": 18.139999389648438,
@@ -8705,12 +7885,12 @@
       "pct_5d": 13.87318921616474,
       "pct_20d": 20.611698375386634,
       "pct_60d": 71.78029042452323,
-      "volume": 2151936,
+      "volume": 2163963,
       "vol_yesterday": 1418900,
-      "vol_vs_yday": 1.5166227359221933,
-      "vol_vs_avg5": 1.7107097430679217,
-      "vol_ratio": 1.3420578000074839,
-      "dollar_vol": 39036117.7265625,
+      "vol_vs_yday": 1.5250990203678907,
+      "vol_vs_avg5": 1.72027076443653,
+      "vol_ratio": 1.3495584548414055,
+      "dollar_vol": 39254287.4992218,
       "rsi": 67.80370611689254,
       "rsi_5d_ago": 57.64659820317467,
       "ma20": 15.534499979019165,
@@ -8723,7 +7903,7 @@
       "new_60d_high": true,
       "ma_align": false,
       "vol_reasons": [
-        "量 / 昨 ×1.52"
+        "量 / 昨 ×1.53"
       ],
       "patterns": [
         "60 日新高"
@@ -8758,8 +7938,8 @@
         "close": 18.139999389648438,
         "pct_5d": 13.87318921616474,
         "pct_20d": 20.611698375386634,
-        "vol_vs_yday": 1.5166227359221933,
-        "vol_ratio": 1.3420578000074839,
+        "vol_vs_yday": 1.5250990203678907,
+        "vol_ratio": 1.3495584548414055,
         "ma20": 15.534499979019165,
         "ma50": 14.481000003814698,
         "ma200": 9.979725008010865,
@@ -8791,7 +7971,7 @@
         },
         "fundamentals": {
           "day_pct": 2.8927978057808446,
-          "vol_vs_yday": 1.5166227359221933
+          "vol_vs_yday": 1.5250990203678907
         },
         "reasons": [
           "訂單/合約"
