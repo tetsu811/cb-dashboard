@@ -1,56 +1,56 @@
 {
-  "trade_date": "2026-12-03",
+  "trade_date": "2026-12-04",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Apple",
-      "industry": "Consumer Electronics",
-      "price": 346.8500061035156,
-      "day_pct": -1.1682592850565165,
-      "market_cap": 5040487530496,
+      "industry": null,
+      "price": 345.8699951171875,
+      "day_pct": -0.2825460484598197,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.117,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.33009997,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.27604,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.48786,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.84286,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.023,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 1.42257,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.7197075041315115,
@@ -59,10 +59,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2841402240366598,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.0293625874787213,
@@ -71,200 +71,10 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.026992627037926955,
-          "color": "yellow",
-          "label": "FCF 殖利率",
-          "source": "yf"
-        },
-        "forward_peg": {
-          "value": 3.96,
-          "color": "red",
-          "label": "Forward PEG",
-          "source": "yf"
-        }
-      },
-      "score": 18,
-      "score_max": 24,
-      "cross_check": [],
-      "price_target": {
-        "consensus": null,
-        "high": null,
-        "low": null,
-        "upside_pct": null
-      },
-      "grades": null,
-      "piotroski": null,
-      "altman_z": null
-    },
-    "ADBE": {
-      "symbol": "ADBE",
-      "as_of": "2026-12-03",
-      "name": "ADBE",
-      "industry": "Software - Application",
-      "price": 217.80999755859375,
-      "day_pct": -2.244064474119978,
-      "market_cap": 84771651584,
-      "lights": {
-        "revenue_growth_yoy": {
-          "value": 0.129,
-          "color": "yellow",
-          "label": "營收年增",
-          "source": "yf"
-        },
-        "operating_margin": {
-          "value": 0.36323002,
-          "color": "green",
-          "label": "營業利益率",
-          "source": "yf"
-        },
-        "net_margin": {
-          "value": 0.28048,
-          "color": "green",
-          "label": "淨利率",
-          "source": "yf"
-        },
-        "gross_margin": {
-          "value": 0.89252996,
-          "color": "green",
-          "label": "毛利率",
-          "source": "yf"
-        },
-        "debt_to_equity": {
-          "value": 0.5769299999999999,
-          "color": "yellow",
-          "label": "負債/股東權益",
-          "source": "yf"
-        },
-        "current_ratio": {
-          "value": 0.77,
-          "color": "red",
-          "label": "流動比率",
-          "source": "yf"
-        },
-        "roe": {
-          "value": 0.61902,
-          "color": "green",
-          "label": "ROE",
-          "source": "yf"
-        },
-        "roic": {
-          "value": 0.4148852036156562,
-          "color": "green",
-          "label": "ROIC",
-          "source": "yf"
-        },
-        "fcf_margin": {
-          "value": 0.4078552195689437,
-          "color": "green",
-          "label": "FCF / 營收",
-          "source": "yf"
-        },
-        "income_quality": {
-          "value": 1.4541460735859417,
-          "color": "green",
-          "label": "盈餘品質(FCF/NI)",
-          "source": "yf"
-        },
-        "fcf_yield": {
-          "value": 0.1249474299731487,
-          "color": "green",
-          "label": "FCF 殖利率",
-          "source": "yf"
-        },
-        "forward_peg": {
-          "value": 1.52,
-          "color": "yellow",
-          "label": "Forward PEG",
-          "source": "yf"
-        }
-      },
-      "score": 19,
-      "score_max": 24,
-      "cross_check": [],
-      "price_target": {
-        "consensus": null,
-        "high": null,
-        "low": null,
-        "upside_pct": null
-      },
-      "grades": null,
-      "piotroski": null,
-      "altman_z": null
-    },
-    "AI": {
-      "symbol": "AI",
-      "as_of": "2026-12-03",
-      "name": "AI",
-      "industry": "Software - Infrastructure",
-      "price": 7.190000057220459,
-      "day_pct": -34.45761274199268,
-      "market_cap": 1156007168,
-      "lights": {
-        "revenue_growth_yoy": {
-          "value": -0.291,
-          "color": "red",
-          "label": "營收年增",
-          "source": "yf"
-        },
-        "operating_margin": {
-          "value": -2.08019,
-          "color": "red",
-          "label": "營業利益率",
-          "source": "yf"
-        },
-        "net_margin": {
-          "value": -2.02326,
-          "color": "red",
-          "label": "淨利率",
-          "source": "yf"
-        },
-        "gross_margin": {
-          "value": 0.24685,
-          "color": "red",
-          "label": "毛利率",
-          "source": "yf"
-        },
-        "debt_to_equity": {
-          "value": 0.07641,
-          "color": "green",
-          "label": "負債/股東權益",
-          "source": "yf"
-        },
-        "current_ratio": {
-          "value": 5.796,
-          "color": "green",
-          "label": "流動比率",
-          "source": "yf"
-        },
-        "roe": {
-          "value": -0.59487,
-          "color": "red",
-          "label": "ROE",
-          "source": "yf"
-        },
-        "roic": {
-          "value": -0.6164756446991404,
-          "color": "red",
-          "label": "ROIC",
-          "source": "yf"
-        },
-        "fcf_margin": {
-          "value": -0.7401035727860129,
-          "color": "red",
-          "label": "FCF / 營收",
-          "source": "yf"
-        },
-        "income_quality": {
           "value": null,
           "color": "gray",
-          "label": "盈餘品質(FCF/NI)",
-          "source": null
-        },
-        "fcf_yield": {
-          "value": -0.13475435474116368,
-          "color": "red",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -286,56 +96,246 @@
       "piotroski": null,
       "altman_z": null
     },
-    "AMAT": {
-      "symbol": "AMAT",
-      "as_of": "2026-12-03",
-      "name": "AMAT",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 344.0799865722656,
-      "day_pct": 3.8794720163409124,
-      "market_cap": 273061003264,
+    "ADBE": {
+      "symbol": "ADBE",
+      "as_of": "2026-12-04",
+      "name": "ADBE",
+      "industry": null,
+      "price": 218.60000610351562,
+      "day_pct": 0.3627053642059508,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.531,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.32944,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.29286,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.49988,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.25021,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.344,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.4337,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
+          "source": null
+        },
+        "roic": {
+          "value": 0.4148852036156562,
+          "color": "green",
+          "label": "ROIC",
           "source": "yf"
+        },
+        "fcf_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "FCF / 營收",
+          "source": null
+        },
+        "income_quality": {
+          "value": 1.4541460735859417,
+          "color": "green",
+          "label": "盈餘品質(FCF/NI)",
+          "source": "yf"
+        },
+        "fcf_yield": {
+          "value": null,
+          "color": "gray",
+          "label": "FCF 殖利率",
+          "source": null
+        },
+        "forward_peg": {
+          "value": null,
+          "color": "gray",
+          "label": "Forward PEG",
+          "source": null
+        }
+      },
+      "score": 4,
+      "score_max": 24,
+      "cross_check": [],
+      "price_target": {
+        "consensus": null,
+        "high": null,
+        "low": null,
+        "upside_pct": null
+      },
+      "grades": null,
+      "piotroski": null,
+      "altman_z": null
+    },
+    "AI": {
+      "symbol": "AI",
+      "as_of": "2026-12-04",
+      "name": "AI",
+      "industry": null,
+      "price": 6.730000019073486,
+      "day_pct": -6.397775166705655,
+      "market_cap": null,
+      "lights": {
+        "revenue_growth_yoy": {
+          "value": null,
+          "color": "gray",
+          "label": "營收年增",
+          "source": null
+        },
+        "operating_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "營業利益率",
+          "source": null
+        },
+        "net_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "淨利率",
+          "source": null
+        },
+        "gross_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "毛利率",
+          "source": null
+        },
+        "debt_to_equity": {
+          "value": null,
+          "color": "gray",
+          "label": "負債/股東權益",
+          "source": null
+        },
+        "current_ratio": {
+          "value": null,
+          "color": "gray",
+          "label": "流動比率",
+          "source": null
+        },
+        "roe": {
+          "value": null,
+          "color": "gray",
+          "label": "ROE",
+          "source": null
+        },
+        "roic": {
+          "value": -0.6164756446991404,
+          "color": "red",
+          "label": "ROIC",
+          "source": "yf"
+        },
+        "fcf_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "FCF / 營收",
+          "source": null
+        },
+        "income_quality": {
+          "value": null,
+          "color": "gray",
+          "label": "盈餘品質(FCF/NI)",
+          "source": null
+        },
+        "fcf_yield": {
+          "value": null,
+          "color": "gray",
+          "label": "FCF 殖利率",
+          "source": null
+        },
+        "forward_peg": {
+          "value": null,
+          "color": "gray",
+          "label": "Forward PEG",
+          "source": null
+        }
+      },
+      "score": 0,
+      "score_max": 24,
+      "cross_check": [],
+      "price_target": {
+        "consensus": null,
+        "high": null,
+        "low": null,
+        "upside_pct": null
+      },
+      "grades": null,
+      "piotroski": null,
+      "altman_z": null
+    },
+    "AMAT": {
+      "symbol": "AMAT",
+      "as_of": "2026-12-04",
+      "name": "AMAT",
+      "industry": null,
+      "price": 321.6000061035156,
+      "day_pct": -6.533358912471543,
+      "market_cap": null,
+      "lights": {
+        "revenue_growth_yoy": {
+          "value": null,
+          "color": "gray",
+          "label": "營收年增",
+          "source": null
+        },
+        "operating_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "營業利益率",
+          "source": null
+        },
+        "net_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "淨利率",
+          "source": null
+        },
+        "gross_margin": {
+          "value": null,
+          "color": "gray",
+          "label": "毛利率",
+          "source": null
+        },
+        "debt_to_equity": {
+          "value": null,
+          "color": "gray",
+          "label": "負債/股東權益",
+          "source": null
+        },
+        "current_ratio": {
+          "value": null,
+          "color": "gray",
+          "label": "流動比率",
+          "source": null
+        },
+        "roe": {
+          "value": null,
+          "color": "gray",
+          "label": "ROE",
+          "source": null
         },
         "roic": {
           "value": 0.3311420458941139,
@@ -344,10 +344,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.16324101431530946,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.6067767346498327,
@@ -356,19 +356,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.020592468103413464,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.8,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -383,54 +383,54 @@
     },
     "AMD": {
       "symbol": "AMD",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "AMD",
-      "industry": "Semiconductors",
-      "price": 490.42999267578125,
-      "day_pct": 7.139266559427915,
-      "market_cap": 811693834240,
+      "industry": null,
+      "price": 451.1400146484375,
+      "day_pct": -8.011332629347978,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.447,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.17820999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.16769,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.56,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.13469,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.725,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.1196,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.11285959721485436,
@@ -439,10 +439,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.15529536663195037,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.9261057881611761,
@@ -451,19 +451,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.008692932855165309,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 12.93,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 17,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -478,54 +478,54 @@
     },
     "AMZN": {
       "symbol": "AMZN",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Amazon",
-      "industry": "Internet Retail",
-      "price": 258.7799987792969,
-      "day_pct": -1.405875880765295,
-      "market_cap": 2798223884288,
+      "industry": null,
+      "price": 254.52000427246094,
+      "day_pct": -1.6461838345045776,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.121,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.13087,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.16900998,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.51374,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.49681,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.989,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.27416,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.16520848524522125,
@@ -534,10 +534,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": -0.04720140805578299,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -0.40335837289298,
@@ -546,19 +546,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.013451747092630383,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.57,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -573,36 +573,36 @@
     },
     "ANET": {
       "symbol": "ANET",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ANET",
-      "industry": "Computer Hardware",
-      "price": 201.14999389648438,
-      "day_pct": 1.1413862419248355,
-      "market_cap": 254133370880,
+      "industry": null,
+      "price": 196.0500030517578,
+      "day_pct": -2.5354168528342713,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.585,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.43827,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.39966,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.62881,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
           "value": null,
@@ -611,16 +611,16 @@
           "source": null
         },
         "current_ratio": {
-          "value": 3.293,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.33519,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.29968176048389744,
@@ -629,10 +629,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.42198130423429475,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.0558501683501684,
@@ -641,19 +641,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.019743176516433102,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.23,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 19,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -668,54 +668,54 @@
     },
     "APH": {
       "symbol": "APH",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "APH",
-      "industry": "Electronic Components",
-      "price": 82.08000183105469,
-      "day_pct": 0.2687530162017948,
-      "market_cap": 202676977664,
+      "industry": null,
+      "price": 79.33000183105469,
+      "day_pct": -3.3503897888066847,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.651,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.28728,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.17950001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.39209,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 1.0347,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.941,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.40078,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.2162702881403313,
@@ -724,10 +724,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.15533377973953194,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.9491171304428215,
@@ -736,19 +736,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02532749431713965,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.13,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -763,54 +763,54 @@
     },
     "ASML": {
       "symbol": "ASML",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ASML",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 1368.219970703125,
-      "day_pct": 4.3287980208868815,
-      "market_cap": 527336243200,
+      "industry": null,
+      "price": 1323.3499755859375,
+      "day_pct": -3.2794430777186245,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.552,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.38551998,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.34135,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.54337,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.08897000000000001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.487,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.65636003,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 5.4117136990277155,
@@ -819,10 +819,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.531987280450987,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.5584779914355478,
@@ -831,19 +831,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03982165131031146,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.5,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 21,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -858,54 +858,54 @@
     },
     "AVGO": {
       "symbol": "AVGO",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Broadcom",
-      "industry": "Semiconductors",
-      "price": 344.0799865722656,
-      "day_pct": 1.0929608005655123,
-      "market_cap": 1642510548992,
+      "industry": null,
+      "price": 317.17999267578125,
+      "day_pct": -7.81794784534342,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.855,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.48815,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.42944,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.75515,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.59604,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.504,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.44245,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.2778867392939612,
@@ -914,10 +914,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.44221359818668887,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.0297399712531035,
@@ -926,19 +926,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02398949585083725,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.03,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 22,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -953,54 +953,54 @@
     },
     "AXTI": {
       "symbol": "AXTI",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "AXTI",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 41.369998931884766,
-      "day_pct": 7.510393513587044,
-      "market_cap": 2718933760,
+      "industry": null,
+      "price": 36.70000076293945,
+      "day_pct": -11.288369082712357,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 1.626,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.19555001,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.18531999,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.44024,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.09158,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.796,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.061240003,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.04678658877166945,
@@ -1009,10 +1009,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.4647060199808147,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 2.5075908215762395,
@@ -1021,19 +1021,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.029220277878340074,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 8.19,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 16,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1048,54 +1048,54 @@
     },
     "CDNS": {
       "symbol": "CDNS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "CDNS",
-      "industry": "Software - Application",
-      "price": 306.20001220703125,
-      "day_pct": -0.29306215519285805,
-      "market_cap": 84014858240,
+      "industry": null,
+      "price": 292.6199951171875,
+      "day_pct": -4.43501520197912,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.22,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.29937,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.22514999,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.85678,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.40908,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.36,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.22869,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.17171521375159365,
@@ -1104,10 +1104,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2864699117561108,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.2723720302270214,
@@ -1116,19 +1116,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.020908932500747143,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 4.02,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1143,54 +1143,54 @@
     },
     "CIEN": {
       "symbol": "CIEN",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "CIEN",
-      "industry": "Communication Equipment",
-      "price": 293.3999938964844,
-      "day_pct": 0.707076812139662,
-      "market_cap": 41606623232,
+      "industry": null,
+      "price": 278.010009765625,
+      "day_pct": -5.24539347341949,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.37,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.14125,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.10869,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.44072,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 1.07496,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.797,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.22396,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.13541716113762933,
@@ -1199,10 +1199,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.1352559888725419,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.2444216928225424,
@@ -1211,19 +1211,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.019572893369862985,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 7.52,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 15,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1238,54 +1238,54 @@
     },
     "COHR": {
       "symbol": "COHR",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "COHR",
-      "industry": "Scientific & Technical Instruments",
-      "price": 270.0400085449219,
-      "day_pct": 3.6065045151119524,
-      "market_cap": 53186719744,
+      "industry": null,
+      "price": 244.3000030517578,
+      "day_pct": -9.531922929443304,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.499,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.14109999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.121829994,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.38162997,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.37276000000000004,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.292,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.092709996,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.09096071595156646,
@@ -1294,10 +1294,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": -0.23280340005738298,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -1.9108937613798918,
@@ -1306,19 +1306,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.03461025626058959,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 3.78,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 11,
+      "score": 1,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1333,54 +1333,54 @@
     },
     "CRM": {
       "symbol": "CRM",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "CRM",
-      "industry": "Software - Application",
-      "price": 182.8800048828125,
-      "day_pct": -4.933196691403929,
-      "market_cap": 150510239744,
+      "industry": null,
+      "price": 180.22999572753906,
+      "day_pct": -1.449042587773075,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.108,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.21519,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.2199,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.77282,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 1.10417,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.839,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.19381,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.1337438717952292,
@@ -1389,10 +1389,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.3448950723968778,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.5684123369902712,
@@ -1401,19 +1401,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.10068417953340018,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.39,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 19,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1428,54 +1428,54 @@
     },
     "CRWD": {
       "symbol": "CRWD",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "CRWD",
-      "industry": "Software - Infrastructure",
-      "price": 271.6199951171875,
-      "day_pct": 13.529778523380354,
-      "market_cap": 279930634240,
+      "industry": null,
+      "price": 267.30999755859375,
+      "day_pct": -1.5867747721349579,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.283,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": -0.012560001,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.01682,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.75394,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.13834,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.59,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.02327,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.0201392416352452,
@@ -1484,10 +1484,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.26501622485101584,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 26.045210400273692,
@@ -1496,10 +1496,10 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.005439215340378175,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -1508,7 +1508,7 @@
           "source": null
         }
       },
-      "score": 11,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1523,54 +1523,54 @@
     },
     "CSCO": {
       "symbol": "CSCO",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "CSCO",
-      "industry": "Communication Equipment",
-      "price": 109.05999755859375,
-      "day_pct": 7.511824658707944,
-      "market_cap": 429963378688,
+      "industry": null,
+      "price": 109.45999908447266,
+      "day_pct": 0.3667719923283519,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.244,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.27172002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.22341,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.64074,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.60965,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.961,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.3038,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.2070487047362531,
@@ -1579,10 +1579,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.20509565692263704,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.9180426499097534,
@@ -1591,19 +1591,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03193992949330984,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 3.89,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 18,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1618,54 +1618,54 @@
     },
     "DDOG": {
       "symbol": "DDOG",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "DDOG",
-      "industry": "Software - Application",
-      "price": 190.52999877929688,
-      "day_pct": 1.3457440315408853,
-      "market_cap": 68789436416,
+      "industry": null,
+      "price": 186.5399932861328,
+      "day_pct": -2.0941612967656287,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.352,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.02358,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.061240003,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.79609,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.2772,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.508,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.06426,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.054203207992345626,
@@ -1674,10 +1674,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.25932877007485466,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 4.234303379577505,
@@ -1686,19 +1686,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.01612821761310358,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 5.93,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 12,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1713,36 +1713,36 @@
     },
     "DELL": {
       "symbol": "DELL",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "DELL",
-      "industry": "Computer Hardware",
-      "price": 376.17999267578125,
-      "day_pct": 5.328293183399158,
-      "market_cap": 239180038144,
+      "industry": null,
+      "price": 355.1700134277344,
+      "day_pct": -5.585086835321085,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 1.034,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.11246,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.08655,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.20121,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
           "value": null,
@@ -1751,10 +1751,10 @@
           "source": null
         },
         "current_ratio": {
-          "value": 1.049,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
           "value": null,
@@ -1769,10 +1769,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.047786788356932626,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.7523290560731236,
@@ -1781,19 +1781,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.035788939856454045,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.56,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 11,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1808,87 +1808,87 @@
     },
     "ENTG": {
       "symbol": "ENTG",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ENTG",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 170.77999877929688,
-      "day_pct": 11.134249244631844,
-      "market_cap": 26009794560,
+      "industry": null,
+      "price": 159.35000610351562,
+      "day_pct": -6.692816932592038,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.246,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.18636999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.11144,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.46974,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.77569,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.66,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.09553,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
-          "value": 0.0702913400459241,
+          "value": 0.073207913001908,
           "color": "red",
           "label": "ROIC",
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.19346327873931818,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
-          "value": 1.8444684879632134,
+          "value": 1.5682281059063137,
           "color": "green",
           "label": "盈餘品質(FCF/NI)",
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.026217046752406183,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 19.65,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 15,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1903,87 +1903,87 @@
     },
     "ETN": {
       "symbol": "ETN",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ETN",
-      "industry": "Specialty Industrial Machinery",
-      "price": 356.010009765625,
-      "day_pct": 1.1076153975493108,
-      "market_cap": 138309894144,
+      "industry": null,
+      "price": 342.7799987792969,
+      "day_pct": -3.716190731557789,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.28,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.17721,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.12184,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.35154998,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.9952,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.234,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.19549999,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
-          "value": 0.1258691081268031,
+          "value": 0.1235374888105724,
           "color": "yellow",
           "label": "ROIC",
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.12800149665227825,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
-          "value": 1.0019579050416054,
+          "value": 0.9738260200153964,
           "color": "green",
           "label": "盈餘品質(FCF/NI)",
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.029600196177849515,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 2.47,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -1998,54 +1998,54 @@
     },
     "EXTR": {
       "symbol": "EXTR",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "EXTR",
-      "industry": "Communication Equipment",
-      "price": 28.25,
-      "day_pct": 2.3179984625153915,
-      "market_cap": 3706142720,
+      "industry": null,
+      "price": 28.700000762939453,
+      "day_pct": 1.5929230546529283,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.099,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.06295,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.03993,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.61855,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 2.5937099999999997,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.018,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.67057,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.23584345327403597,
@@ -2054,10 +2054,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.11773665318346983,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 2.94850153371311,
@@ -2066,19 +2066,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.041757161472723854,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 4.95,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 13,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2093,54 +2093,54 @@
     },
     "FN": {
       "symbol": "FN",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "FN",
-      "industry": "Electronic Components",
-      "price": 360.9100036621094,
-      "day_pct": 2.66541357724015,
-      "market_cap": 12890808320,
+      "industry": null,
+      "price": 323.1300048828125,
+      "day_pct": -10.467983263403035,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.507,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.100389995,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.09355,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.119490005,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.03113,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.039,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.21,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.20929663113123761,
@@ -2149,10 +2149,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": -0.03732256708888614,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -0.3989654555366439,
@@ -2161,19 +2161,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.014874319378600457,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.04,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2188,54 +2188,54 @@
     },
     "GFS": {
       "symbol": "GFS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "GFS",
-      "industry": "Semiconductors",
-      "price": 41.119998931884766,
-      "day_pct": 3.2387573224370136,
-      "market_cap": 22922293248,
+      "industry": null,
+      "price": 38.59000015258789,
+      "day_pct": -6.152720926592958,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.125,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.11736,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.027560001,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.28465998,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.14317,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.575,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.01692,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.03415165072325547,
@@ -2244,10 +2244,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.06014827087026605,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 2.182741116751269,
@@ -2256,10 +2256,10 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.01875903057987089,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -2268,7 +2268,7 @@
           "source": null
         }
       },
-      "score": 10,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2283,54 +2283,54 @@
     },
     "GOOGL": {
       "symbol": "GOOGL",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Alphabet",
-      "industry": "Internet Content & Information",
-      "price": 291.7099914550781,
-      "day_pct": 0.027427415192682325,
-      "market_cap": 3586282487808,
+      "industry": null,
+      "price": 285.3900146484375,
+      "day_pct": -2.1665273702542565,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.247,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.33321,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.50031,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.60857,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.22187,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.786,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.44286,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.3993196219036313,
@@ -2339,10 +2339,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.0419169685008785,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.08378236187599175,
@@ -2351,19 +2351,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.005506258937251126,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.51,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 18,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2378,54 +2378,54 @@
     },
     "HPE": {
       "symbol": "HPE",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "HPE",
-      "industry": "Communication Equipment",
-      "price": 48.0099983215332,
-      "day_pct": 4.075432928436262,
-      "market_cap": 63181156352,
+      "industry": null,
+      "price": 46.220001220703125,
+      "day_pct": -3.7283840104348376,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.503,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.10578,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.094849996,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.37962002,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.67503,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.05,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.16928,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.0692732009323616,
@@ -2434,10 +2434,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.0889193153574625,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.4890720171981369,
@@ -2446,19 +2446,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.06577910630260951,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 4.25,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2473,54 +2473,54 @@
     },
     "IBM": {
       "symbol": "IBM",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "IBM",
-      "industry": "Information Technology Services",
-      "price": 274.6700134277344,
-      "day_pct": 8.711315382968055,
-      "market_cap": 259596353536,
+      "industry": null,
+      "price": 270.6099853515625,
+      "day_pct": -1.4781475507664288,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.047,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.18383,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.15989,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.57965,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 1.85439,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.855,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.34769002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.1306263952724885,
@@ -2529,10 +2529,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2006354744988427,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.2549686660698298,
@@ -2541,19 +2541,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.05399921766642238,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.86,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 16,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2568,54 +2568,54 @@
     },
     "INTC": {
       "symbol": "INTC",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "INTC",
-      "industry": "Semiconductors",
-      "price": 63.060001373291016,
-      "day_pct": 4.231407228580197,
-      "market_cap": 335163883520,
+      "industry": null,
+      "price": 58.5099983215332,
+      "day_pct": -7.215355142197888,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.209,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.10317001,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": -0.20089,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.40152,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.38108,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.208,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": -0.0962,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": -0.05819917792796334,
@@ -2624,10 +2624,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.06291324518347949,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": null,
@@ -2636,10 +2636,10 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.011242261428729253,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -2648,7 +2648,7 @@
           "source": null
         }
       },
-      "score": 10,
+      "score": 0,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2663,54 +2663,54 @@
     },
     "KLAC": {
       "symbol": "KLAC",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "KLAC",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 154.2899932861328,
-      "day_pct": 4.987742404324469,
-      "market_cap": 201034072064,
+      "industry": null,
+      "price": 145.64999389648438,
+      "day_pct": -5.599844296853029,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.289,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.4264,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.3625,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.61465,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.91864,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.76,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.91382,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.47583979967767753,
@@ -2719,10 +2719,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.278345318024413,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.7678537570657087,
@@ -2731,19 +2731,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.020084257153755548,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 2.07,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 19,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2758,54 +2758,54 @@
     },
     "LITE": {
       "symbol": "LITE",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "LITE",
-      "industry": "Communication Equipment",
-      "price": 612.6400146484375,
-      "day_pct": 4.3111092774745785,
-      "market_cap": 55557206016,
+      "industry": null,
+      "price": 577.8699951171875,
+      "day_pct": -5.675440503376638,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 1.365,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.23354,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": -1.75777,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.47974998,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.31278,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.611,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": -2.45788,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": -1.3126837382639869,
@@ -2814,10 +2814,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.09519611311988417,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": null,
@@ -2826,10 +2826,10 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.006413209474525927,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -2838,7 +2838,7 @@
           "source": null
         }
       },
-      "score": 10,
+      "score": 0,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2853,54 +2853,54 @@
     },
     "LRCX": {
       "symbol": "LRCX",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "LRCX",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 210.94000244140625,
-      "day_pct": 5.941440306760581,
-      "market_cap": 263500120064,
+      "industry": null,
+      "price": 196.5,
+      "day_pct": -6.845549575366727,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.544,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.36951,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.3234,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.51054,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.26857,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.479,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.7012,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.5310143302724564,
@@ -2909,10 +2909,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2502059147766371,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.7736640806714987,
@@ -2921,19 +2921,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02480971924571487,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.67,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 21,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -2948,54 +2948,54 @@
     },
     "MDB": {
       "symbol": "MDB",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "MDB",
-      "industry": "Software - Infrastructure",
-      "price": 260.0199890136719,
-      "day_pct": -4.009161131637917,
-      "market_cap": 20933937152,
+      "industry": null,
+      "price": 260.0899963378906,
+      "day_pct": 0.026923824004576602,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.244,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.01347,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.04151,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.72901,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.017070000000000002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 4.396,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.04158,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.02051101357726462,
@@ -3004,10 +3004,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.22444938644061796,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 11.189364483759784,
@@ -3016,10 +3016,10 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03148093907108335,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -3028,7 +3028,7 @@
           "source": null
         }
       },
-      "score": 13,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3043,54 +3043,54 @@
     },
     "META": {
       "symbol": "META",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Meta",
-      "industry": "Internet Content & Information",
-      "price": 627.510009765625,
-      "day_pct": -2.9073152378524925,
-      "market_cap": 1604066869248,
+      "industry": null,
+      "price": 625.7000122070312,
+      "day_pct": -0.28844122490887525,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.261,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.37777,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.31145,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.81034,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.42161000000000004,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.903,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.32264,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.26910448833114137,
@@ -3099,10 +3099,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.11857784340476953,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.3807226674108626,
@@ -3111,19 +3111,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.017860227992509373,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.38,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 17,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3138,54 +3138,54 @@
     },
     "MRVL": {
       "symbol": "MRVL",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "MRVL",
-      "industry": "Semiconductors",
-      "price": 161.4499969482422,
-      "day_pct": 4.892151032273162,
-      "market_cap": 145301438464,
+      "industry": null,
+      "price": 151.91000366210938,
+      "day_pct": -5.908946092573264,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.521,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.17999001,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.13595,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.52532,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.2778,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.02,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.08645,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.14591530227607838,
@@ -3194,10 +3194,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.16359319605452258,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.6526004772908065,
@@ -3206,19 +3206,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.011856730519752166,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 17.71,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 1,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3233,54 +3233,54 @@
     },
     "MSFT": {
       "symbol": "MSFT",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Microsoft",
-      "industry": "Software - Infrastructure",
-      "price": 467.1099853515625,
-      "day_pct": -1.978852357465899,
-      "market_cap": 3468849577984,
+      "industry": null,
+      "price": 450.0,
+      "day_pct": -3.6629457489942063,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.188,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.47104,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.41169998,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.67657,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.28465,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.225,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.34221,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.31836839226258695,
@@ -3289,10 +3289,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.17306355122679842,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.4203644369036184,
@@ -3301,19 +3301,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.017284404714615894,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.51,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 18,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3328,54 +3328,54 @@
     },
     "MU": {
       "symbol": "MU",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "MU",
-      "industry": "Semiconductors",
-      "price": 761.0999755859375,
-      "day_pct": 5.7803178907629205,
-      "market_cap": 863798427648,
+      "industry": null,
+      "price": 727.0800170898438,
+      "day_pct": -4.4698409653611275,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 3.793,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.74586,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.63796,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.80716,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.03743,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.314,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.8826,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.8217829890806558,
@@ -3384,10 +3384,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.44270504254641985,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.6939354352763949,
@@ -3396,19 +3396,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.06826013814420552,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.14,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 22,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3423,54 +3423,54 @@
     },
     "NOW": {
       "symbol": "NOW",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "NOW",
-      "industry": "Software - Application",
-      "price": 87.75,
-      "day_pct": -2.543315073570185,
-      "market_cap": 91077214208,
+      "industry": null,
+      "price": 84.45999908447266,
+      "day_pct": -3.7492887926237506,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.205,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.12753999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.09364,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.73080003,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.64256,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.719,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.11846,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.09325469636465065,
@@ -3479,10 +3479,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.3078219156437948,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 3.28719723183391,
@@ -3491,19 +3491,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.05215354950528089,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.44,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 16,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3518,54 +3518,54 @@
     },
     "NVDA": {
       "symbol": "NVDA",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "NVIDIA",
-      "industry": "Semiconductors",
-      "price": 150.57000732421875,
-      "day_pct": -0.7579711885260965,
-      "market_cap": 3635813810176,
+      "industry": null,
+      "price": 138.80999755859375,
+      "day_pct": -7.810326886882891,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 1.032,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.66082,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.62535,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.74921,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.14306,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 4.084,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 1.17364,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 1.042023288826889,
@@ -3574,10 +3574,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.35103148333268275,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.6584750024626839,
@@ -3586,19 +3586,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03493193178499203,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.17,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 21,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3613,54 +3613,54 @@
     },
     "ONTO": {
       "symbol": "ONTO",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ONTO",
-      "industry": "Semiconductor Equipment & Materials",
-      "price": 203.1300048828125,
-      "day_pct": 4.324378757440428,
-      "market_cap": 9970499584,
+      "industry": null,
+      "price": 188.8300018310547,
+      "day_pct": -7.039828045102259,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.878,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.22701,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.11529,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.5639,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.74429,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 6.776,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.07597,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.0648708280279778,
@@ -3669,10 +3669,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.18879660313435526,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.6375581080098132,
@@ -3681,19 +3681,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02483757187026026,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 11.72,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 15,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3708,54 +3708,54 @@
     },
     "ORCL": {
       "symbol": "ORCL",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "ORCL",
-      "industry": "Software - Infrastructure",
-      "price": 107.69000244140625,
-      "day_pct": 0.46646141301593946,
-      "market_cap": 335745974272,
+      "industry": null,
+      "price": 97.5199966430664,
+      "day_pct": -9.443778965343885,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.296,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.34272,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.2636,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.63957,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 2.51716,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.171,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.41192,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.15440389305673327,
@@ -3764,10 +3764,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": -0.4001337380256089,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -1.517970401691332,
@@ -3776,19 +3776,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.08554086184435643,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 2.67,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 13,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3803,54 +3803,54 @@
     },
     "PANW": {
       "symbol": "PANW",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "PANW",
-      "industry": "Software - Infrastructure",
-      "price": 461.9100036621094,
-      "day_pct": 14.170255324679415,
-      "market_cap": 379228127232,
+      "industry": null,
+      "price": 466.6099853515625,
+      "day_pct": 1.0175102622135945,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.392,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.04947,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.03654,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.68958,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.09461,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 0.656,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.02438,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.011207335710646969,
@@ -3859,10 +3859,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.3427837033418372,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 9.38021978021978,
@@ -3871,19 +3871,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.011254439461419406,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 13.55,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 10,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3898,54 +3898,54 @@
     },
     "PATH": {
       "symbol": "PATH",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "PATH",
-      "industry": "Software - Infrastructure",
-      "price": 11.40999984741211,
-      "day_pct": -4.117645267443148,
-      "market_cap": 5946383360,
+      "industry": null,
+      "price": 10.4399995803833,
+      "day_pct": -8.501317090278604,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.122,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.12658,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.14734,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.82491,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.03649,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.452,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.13065,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.08463599957280257,
@@ -3954,10 +3954,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.20492255877717178,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.0028791290772696,
@@ -3966,19 +3966,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.061038277895355875,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.01,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 19,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -3993,54 +3993,54 @@
     },
     "PLTR": {
       "symbol": "PLTR",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "PLTR",
-      "industry": "Software - Infrastructure",
-      "price": 181.77000427246094,
-      "day_pct": -1.12597481868153,
-      "market_cap": 437974401024,
+      "industry": null,
+      "price": 177.9199981689453,
+      "day_pct": -2.118064594279667,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.959,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.45638,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.50343,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.84744,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.01986,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 7.102,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.40907001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.36826437676194246,
@@ -4049,10 +4049,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.5562309723585365,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.104889612044354,
@@ -4061,19 +4061,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.00925614828291723,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.24,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 21,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4088,54 +4088,54 @@
     },
     "QCOM": {
       "symbol": "QCOM",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "QCOM",
-      "industry": "Semiconductors",
-      "price": 169.02999877929688,
-      "day_pct": 1.4585789836474516,
-      "market_cap": 180862091264,
+      "industry": null,
+      "price": 161.97000122070312,
+      "day_pct": -4.1767719396436975,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": -0.084,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.20849001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.31605,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.53103,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.52604,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.859,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.52814996,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.24781062185698516,
@@ -4144,10 +4144,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.20062615479032508,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.6348425919131137,
@@ -4156,19 +4156,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.04783202460803323,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.31,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 17,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4183,54 +4183,54 @@
     },
     "SIMO": {
       "symbol": "SIMO",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "SIMO",
-      "industry": "Semiconductors",
-      "price": 167.83999633789062,
-      "day_pct": -2.1854420887192028,
-      "market_cap": 5691158016,
+      "industry": null,
+      "price": 158.0399932861328,
+      "day_pct": -5.838896130591387,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 1.315,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.21301001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.19363001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.50538,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.99625,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 5.683,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.32167,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": null,
@@ -4239,10 +4239,10 @@
           "source": null
         },
         "fcf_margin": {
-          "value": -0.2489821054348215,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -1.285842237188576,
@@ -4251,19 +4251,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.07138881030148504,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.01,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 15,
+      "score": 0,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4278,54 +4278,54 @@
     },
     "SMCI": {
       "symbol": "SMCI",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "SMCI",
-      "industry": "Computer Hardware",
-      "price": 25.93000030517578,
-      "day_pct": 1.3682579457139354,
-      "market_cap": 17093766144,
+      "industry": null,
+      "price": 24.530000686645508,
+      "day_pct": -5.399150027201605,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 2.975,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.08326,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.067719996,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.11378,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.5711999999999999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.024,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.32368,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.24285448008571087,
@@ -4334,10 +4334,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": -0.12034760305131866,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": -1.777089208349367,
@@ -4346,19 +4346,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.38012108889653473,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.06,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 11,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4373,54 +4373,54 @@
     },
     "SNOW": {
       "symbol": "SNOW",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "SNOW",
-      "industry": "Software - Application",
-      "price": 283.6099853515625,
-      "day_pct": -5.0677873300209235,
-      "market_cap": 100057604096,
+      "industry": null,
+      "price": 293.19000244140625,
+      "day_pct": 3.3778842722932856,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.431,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": -0.18526,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": -0.17216998,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.66635,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 4.86255,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.407,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": -0.58230996,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": -0.23485100315779472,
@@ -4429,10 +4429,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2003460457537293,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": null,
@@ -4441,10 +4441,10 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.011927969001285649,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
           "value": null,
@@ -4453,7 +4453,7 @@
           "source": null
         }
       },
-      "score": 7,
+      "score": 0,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4468,54 +4468,54 @@
     },
     "SNPS": {
       "symbol": "SNPS",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "SNPS",
-      "industry": "Software - Infrastructure",
-      "price": 425.95001220703125,
-      "day_pct": -0.32759889469740067,
-      "market_cap": 81627627520,
+      "industry": null,
+      "price": 406.45001220703125,
+      "day_pct": -4.578001981725988,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.424,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.11031,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.11432999,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.82921,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.34804,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.337,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.03661,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.03831015393378923,
@@ -4524,10 +4524,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.2917980240935857,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 2.552304146823351,
@@ -4536,19 +4536,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.033661470797087305,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 22.53,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 14,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4563,54 +4563,54 @@
     },
     "STX": {
       "symbol": "STX",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "STX",
-      "industry": "Computer Hardware",
-      "price": 581.6900024414062,
-      "day_pct": 0.7464750289488231,
-      "market_cap": 133533401088,
+      "industry": null,
+      "price": 543.1199951171875,
+      "day_pct": -6.6306808028910424,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.61,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.40488,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.31857002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.50351,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.7738200000000001,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.818,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 2.5935102,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.8586742367944973,
@@ -4619,10 +4619,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.30125371264002915,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.9456323930846224,
@@ -4631,19 +4631,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.0311307879985809,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.32,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4660,34 +4660,34 @@
       "symbol": "TOELY",
       "as_of": null,
       "name": "TOELY",
-      "industry": "Semiconductor Equipment & Materials",
+      "industry": null,
       "price": null,
       "day_pct": null,
-      "market_cap": 156414410752,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.333,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.28866,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.23645,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.45562,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
           "value": null,
@@ -4696,16 +4696,16 @@
           "source": null
         },
         "current_ratio": {
-          "value": 2.633,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.30929002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.2970188512425288,
@@ -4714,10 +4714,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.19159741508333833,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.708973634638334,
@@ -4726,19 +4726,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 3.217088486800861,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.4,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4753,54 +4753,54 @@
     },
     "TSLA": {
       "symbol": "TSLA",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "Tesla",
-      "industry": "Auto Manufacturers",
-      "price": 424.760009765625,
-      "day_pct": 0.04004178836072292,
-      "market_cap": 1678973468672,
+      "industry": null,
+      "price": 410.6499938964844,
+      "day_pct": -3.321879542503603,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": -0.002,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.03403,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.031070001,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.19285999,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.18295000000000003,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.739,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.03844,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.03817240937904196,
@@ -4809,10 +4809,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.031823887894648836,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.024238657551274,
@@ -4821,19 +4821,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.001963104278596494,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 41.85,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 5,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4848,54 +4848,54 @@
     },
     "TSM": {
       "symbol": "TSM",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "TSMC",
-      "industry": "Semiconductors",
-      "price": 376.04998779296875,
-      "day_pct": 1.467851017625943,
-      "market_cap": 1950373117952,
+      "industry": null,
+      "price": 358.4100036621094,
+      "day_pct": -4.690861508702115,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.509,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.57961,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.51116,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.65846,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.15188000000000001,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 2.584,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.4186,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.36199712751858215,
@@ -4904,10 +4904,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.29477008347768535,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.5766738141401125,
@@ -4916,19 +4916,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.7473361222956889,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.69,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 22,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -4943,54 +4943,54 @@
     },
     "UMC": {
       "symbol": "UMC",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "UMC",
-      "industry": "Semiconductors",
-      "price": 14.470000267028809,
-      "day_pct": 3.6532967585115594,
-      "market_cap": 36287778816,
+      "industry": null,
+      "price": 13.84000015258789,
+      "day_pct": -4.353836232307673,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.256,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.21452999,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.31947002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.31715,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.16902999999999999,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 3.274,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.20366,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.17520767835981302,
@@ -4999,10 +4999,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.25756704660313956,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.8193237892811871,
@@ -5011,19 +5011,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 1.8867584413794944,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 1.01,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 22,
+      "score": 3,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -5038,54 +5038,54 @@
     },
     "VIAV": {
       "symbol": "VIAV",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "VIAV",
-      "industry": "Communication Equipment",
-      "price": 33.02000045776367,
-      "day_pct": 3.0586751380565547,
-      "market_cap": 8120348672,
+      "industry": null,
+      "price": 30.950000762939453,
+      "day_pct": -6.268926911348727,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.569,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.14883,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.03968,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.61948,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.52601,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.652,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.06542,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.051841086478269904,
@@ -5094,10 +5094,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.09061297180907024,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 2.283582089552239,
@@ -5106,19 +5106,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.018841555477483812,
-          "color": "red",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.63,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 12,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -5133,54 +5133,54 @@
     },
     "VRT": {
       "symbol": "VRT",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "VRT",
-      "industry": "Electrical Equipment & Parts",
-      "price": 205.5399932861328,
-      "day_pct": 1.2661930580742053,
-      "market_cap": 79145312256,
+      "industry": null,
+      "price": 191.5399932861328,
+      "day_pct": -6.811326485016744,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.612,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.21107,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.15995,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.38115,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.61012,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.392,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 0.46567002,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.2862768624878139,
@@ -5189,10 +5189,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.23742432673285876,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 1.4843660629170639,
@@ -5201,19 +5201,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03934787685121443,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.58,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 4,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -5228,54 +5228,54 @@
     },
     "WDC": {
       "symbol": "WDC",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "name": "WDC",
-      "industry": "Computer Hardware",
-      "price": 329.7799987792969,
-      "day_pct": 2.035886857594149,
-      "market_cap": 123444322304,
+      "industry": null,
+      "price": 315.6400146484375,
+      "day_pct": -4.287702159985285,
+      "market_cap": null,
       "lights": {
         "revenue_growth_yoy": {
-          "value": 0.555,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營收年增",
-          "source": "yf"
+          "source": null
         },
         "operating_margin": {
-          "value": 0.40884998,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "營業利益率",
-          "source": "yf"
+          "source": null
         },
         "net_margin": {
-          "value": 0.69196,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "淨利率",
-          "source": "yf"
+          "source": null
         },
         "gross_margin": {
-          "value": 0.52603,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "毛利率",
-          "source": "yf"
+          "source": null
         },
         "debt_to_equity": {
-          "value": 0.09863,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "負債/股東權益",
-          "source": "yf"
+          "source": null
         },
         "current_ratio": {
-          "value": 1.434,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "流動比率",
-          "source": "yf"
+          "source": null
         },
         "roe": {
-          "value": 1.29596,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "ROE",
-          "source": "yf"
+          "source": null
         },
         "roic": {
           "value": 0.9785152189887013,
@@ -5284,10 +5284,10 @@
           "source": "yf"
         },
         "fcf_margin": {
-          "value": 0.29616075389508195,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "FCF / 營收",
-          "source": "yf"
+          "source": null
         },
         "income_quality": {
           "value": 0.4334512379989894,
@@ -5296,19 +5296,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03474440881483151,
-          "color": "yellow",
+          "value": null,
+          "color": "gray",
           "label": "FCF 殖利率",
-          "source": "yf"
+          "source": null
         },
         "forward_peg": {
-          "value": 0.26,
-          "color": "green",
+          "value": null,
+          "color": "gray",
           "label": "Forward PEG",
-          "source": "yf"
+          "source": null
         }
       },
-      "score": 20,
+      "score": 2,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
