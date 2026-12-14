@@ -1,34 +1,29 @@
 {
-  "generated_at": "2026-12-12T05:51:20.315282",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-14T14:46:36.394703",
+  "date": "2026-12-14",
   "indices": [
     {
       "code": "^TWII",
       "zh": "加權指數",
       "en": "TAIEX",
       "status": "ok",
-      "close": 36814.39,
-      "day_pct": -5.31,
-      "day_chg": -2065.73,
+      "close": 37028.17,
+      "day_pct": 0.58,
+      "day_chg": 213.78,
       "volume": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     }
   ],
   "fear_greed": {
-    "score": 24.5,
-    "rating": "extreme fear",
-    "timestamp": "2026-12-11T23:59:50+00:00",
-    "previous_close": 24.1,
-    "previous_1_week": 33.7,
-    "previous_1_month": 35.9,
-    "previous_1_year": 43.7,
+    "score": 27.9,
+    "rating": "fear",
+    "timestamp": "2026-12-14T14:44:03+00:00",
+    "previous_close": 24.5,
+    "previous_1_week": 31.3,
+    "previous_1_month": 37.4,
+    "previous_1_year": 39.3,
     "history": [
-      {
-        "x": 1793664000000.0,
-        "y": 23.5,
-        "r": "extreme fear"
-      },
       {
         "x": 1793750400000.0,
         "y": 34.2,
@@ -166,13 +161,18 @@
       },
       {
         "x": 1796947200000.0,
-        "y": 24.5,
-        "r": "extreme fear"
+        "y": 27.8,
+        "r": "fear"
       },
       {
-        "x": 1797033590000.0,
-        "y": 24.5,
-        "r": "extreme fear"
+        "x": 1797206400000.0,
+        "y": 27.9,
+        "r": "fear"
+      },
+      {
+        "x": 1797259443000.0,
+        "y": 27.9,
+        "r": "fear"
       }
     ]
   },
@@ -182,99 +182,99 @@
       "code": "0050",
       "name": "元大台灣50",
       "sector": "大盤",
-      "close": 86.15,
-      "day_pct": -5.433589462129527,
-      "volume": 388939820.0,
+      "close": 87.05,
+      "day_pct": 1.0446894950667442,
+      "volume": 154196126.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "006208",
       "name": "富邦台50",
       "sector": "大盤",
-      "close": 193.7,
-      "day_pct": -5.810843666423535,
-      "volume": 11953091.0,
+      "close": 195.95,
+      "day_pct": 1.1615900877645846,
+      "volume": 8787142.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00891",
       "name": "中信關鍵半導體",
       "sector": "半導體",
-      "close": 25.95,
-      "day_pct": -6.788793103448275,
-      "volume": 21765409.0,
+      "close": 26.26,
+      "day_pct": 1.1946050096339111,
+      "volume": 14365933.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00892",
       "name": "富邦台灣半導體",
       "sector": "半導體",
-      "close": 27.24,
-      "day_pct": -7.157464212678937,
-      "volume": 7879393.0,
+      "close": 27.77,
+      "day_pct": 1.9456681350954481,
+      "volume": 7006334.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00881",
       "name": "國泰台灣5G+",
       "sector": "通訊",
-      "close": 37.53,
-      "day_pct": -6.4089775561097255,
-      "volume": 23722681.0,
+      "close": 37.88,
+      "day_pct": 0.9325872635225153,
+      "volume": 27271922.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00893",
       "name": "國泰智能電動車",
       "sector": "電動車",
-      "close": 35.58,
-      "day_pct": -3.915743991358358,
-      "volume": 415606.0,
+      "close": 36.42,
+      "day_pct": 2.360876897133221,
+      "volume": 572357.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00895",
       "name": "富邦未來車",
       "sector": "電動車",
-      "close": 40.33,
-      "day_pct": -4.021894336030462,
-      "volume": 864181.0,
+      "close": 41.21,
+      "day_pct": 2.1819985122737418,
+      "volume": 410050.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00900",
       "name": "富邦特選高股息",
       "sector": "高息",
-      "close": 16.33,
-      "day_pct": -3.086053412462909,
-      "volume": 2012349.0,
+      "close": 16.4,
+      "day_pct": 0.42865890998162903,
+      "volume": 2429788.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     },
     {
       "code": "00919",
       "name": "群益台灣精選高息",
       "sector": "高息",
-      "close": 26.49,
-      "day_pct": -3.0025631636763093,
-      "volume": 343799387.0,
+      "close": 26.5,
+      "day_pct": 0.037750094375235944,
+      "volume": 193364897.0,
       "vol_ratio": null,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "TWSE"
     }
   ],
