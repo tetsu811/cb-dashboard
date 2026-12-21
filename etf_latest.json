@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T20:01:36",
-  "date": "2026-12-18",
+  "fetched_at": "2026-12-21T08:06:05",
+  "date": "2026-12-21",
   "etfs": {
     "00980A": {
       "name": "野村臺灣優選主動式ETF",
@@ -9,7 +9,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 47,
-      "aum_billion": 151.05,
+      "aum_billion": 147.79,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -350,7 +350,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 50,
-      "aum_billion": 2565.18,
+      "aum_billion": 2525.27,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -712,7 +712,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 55,
-      "aum_billion": 392.89,
+      "aum_billion": 390.25,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -1109,7 +1109,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 39,
-      "aum_billion": 7.8,
+      "aum_billion": 8.18,
       "data_date": "2026-12-17",
       "holdings": [
         {
@@ -1394,7 +1394,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 87,
-      "aum_billion": 86.22,
+      "aum_billion": 85.35,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -2015,7 +2015,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 50,
-      "aum_billion": 250.59,
+      "aum_billion": 248.12,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -2377,7 +2377,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 31,
-      "aum_billion": 4.47,
+      "aum_billion": 4.68,
       "data_date": "2026-12-17",
       "holdings": [
         {
@@ -2606,7 +2606,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 21,
-      "aum_billion": 17.29,
+      "aum_billion": 16.92,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -2765,7 +2765,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 27,
-      "aum_billion": 348.65,
+      "aum_billion": 365.28,
       "data_date": "2026-12-17",
       "holdings": [
         {
@@ -2965,36 +2965,43 @@
       "kind": "active",
       "status": "ok",
       "method": "http",
-      "holdings_count": 65,
-      "aum_billion": 8.85,
-      "data_date": "2026-12-17",
+      "holdings_count": 67,
+      "aum_billion": 9.28,
+      "data_date": "2026-12-18",
       "holdings": [
         {
           "stock_code": "ANT",
           "stock_name": "Anthropic",
-          "weight_pct": 4.43,
+          "weight_pct": 4.89,
           "shares": 9030,
           "weight_na": false
         },
         {
           "stock_code": "PANW",
           "stock_name": "Palo Alto",
-          "weight_pct": 4.09,
+          "weight_pct": 4.19,
           "shares": 2461,
+          "weight_na": false
+        },
+        {
+          "stock_code": "AVGO",
+          "stock_name": "Broadcom",
+          "weight_pct": 3.82,
+          "shares": 2798,
           "weight_na": false
         },
         {
           "stock_code": "META",
           "stock_name": "Meta",
-          "weight_pct": 3.75,
+          "weight_pct": 3.71,
           "shares": 1492,
           "weight_na": false
         },
         {
-          "stock_code": "SHOP",
-          "stock_name": "Shopify",
-          "weight_pct": 3.33,
-          "shares": 5598,
+          "stock_code": "CRWD",
+          "stock_name": "CrowdStrike Holdings",
+          "weight_pct": 3.31,
+          "shares": 3715,
           "weight_na": false
         },
         {
@@ -3005,185 +3012,178 @@
           "weight_na": false
         },
         {
-          "stock_code": "CRWD",
-          "stock_name": "CrowdStrike Holdings",
-          "weight_pct": 3.2,
-          "shares": 3715,
-          "weight_na": false
-        },
-        {
           "stock_code": "TSLA",
           "stock_name": "Tesla",
-          "weight_pct": 2.96,
+          "weight_pct": 3.03,
           "shares": 2204,
-          "weight_na": false
-        },
-        {
-          "stock_code": "AVGO",
-          "stock_name": "Broadcom",
-          "weight_pct": 2.93,
-          "shares": 2114,
           "weight_na": false
         },
         {
           "stock_code": "NET",
           "stock_name": "Cloudflare",
-          "weight_pct": 2.89,
+          "weight_pct": 2.9,
           "shares": 2216,
           "weight_na": false
         },
         {
           "stock_code": "SNOW",
           "stock_name": "Snowflake",
-          "weight_pct": 2.79,
+          "weight_pct": 2.82,
           "shares": 2741,
+          "weight_na": false
+        },
+        {
+          "stock_code": "SHOP",
+          "stock_name": "Shopify",
+          "weight_pct": 2.75,
+          "shares": 4757,
           "weight_na": false
         },
         {
           "stock_code": "AMD",
           "stock_name": "AMD",
-          "weight_pct": 2.75,
+          "weight_pct": 2.72,
           "shares": 1522,
           "weight_na": false
         },
         {
           "stock_code": "ASML",
           "stock_name": "ASML Holding",
-          "weight_pct": 2.49,
+          "weight_pct": 2.5,
           "shares": 500,
           "weight_na": false
         },
         {
           "stock_code": "GOOG",
           "stock_name": "Alphabet - Class C Capital Stock",
-          "weight_pct": 2.47,
+          "weight_pct": 2.45,
           "shares": 2519,
           "weight_na": false
         },
         {
-          "stock_code": "CRM",
-          "stock_name": "Salesforce",
-          "weight_pct": 2.41,
-          "shares": 4242,
-          "weight_na": false
-        },
-        {
-          "stock_code": "AMZN",
-          "stock_name": "Amazon",
-          "weight_pct": 2.15,
-          "shares": 2318,
+          "stock_code": "TSM",
+          "stock_name": "TSMC(ADR)",
+          "weight_pct": 2.39,
+          "shares": 1932,
           "weight_na": false
         },
         {
           "stock_code": "NVDA",
           "stock_name": "NVIDIA",
-          "weight_pct": 2.09,
-          "shares": 4256,
+          "weight_pct": 2.35,
+          "shares": 4765,
+          "weight_na": false
+        },
+        {
+          "stock_code": "AMZN",
+          "stock_name": "Amazon",
+          "weight_pct": 2.14,
+          "shares": 2318,
           "weight_na": false
         },
         {
           "stock_code": "TXN",
           "stock_name": "Texas Instruments",
-          "weight_pct": 2.08,
+          "weight_pct": 2.1,
           "shares": 2004,
           "weight_na": false
         },
         {
           "stock_code": "MSFT",
           "stock_name": "Microsoft",
-          "weight_pct": 2.02,
+          "weight_pct": 2.03,
           "shares": 1288,
           "weight_na": false
         },
         {
           "stock_code": "IBM",
           "stock_name": "IBM",
-          "weight_pct": 1.96,
+          "weight_pct": 1.95,
           "shares": 2025,
           "weight_na": false
         },
         {
-          "stock_code": "TSM",
-          "stock_name": "TSMC(ADR)",
-          "weight_pct": 1.86,
-          "shares": 1461,
-          "weight_na": false
-        },
-        {
-          "stock_code": "MPWR",
-          "stock_name": "Monolithic Power Systems",
-          "weight_pct": 1.77,
-          "shares": 323,
-          "weight_na": false
-        },
-        {
-          "stock_code": "ZM",
-          "stock_name": "Zoom",
-          "weight_pct": 1.7,
-          "shares": 5394,
-          "weight_na": false
-        },
-        {
-          "stock_code": "ADI",
-          "stock_name": "Analog Devices",
-          "weight_pct": 1.68,
-          "shares": 1301,
-          "weight_na": false
-        },
-        {
-          "stock_code": "LRCX",
-          "stock_name": "Lam Research",
-          "weight_pct": 1.47,
-          "shares": 2065,
+          "stock_code": "CRM",
+          "stock_name": "Salesforce",
+          "weight_pct": 1.85,
+          "shares": 3362,
           "weight_na": false
         },
         {
           "stock_code": "PLTR",
           "stock_name": "Palantir Technologies",
-          "weight_pct": 1.47,
-          "shares": 2110,
+          "weight_pct": 1.81,
+          "shares": 2542,
+          "weight_na": false
+        },
+        {
+          "stock_code": "MPWR",
+          "stock_name": "Monolithic Power Systems",
+          "weight_pct": 1.73,
+          "shares": 323,
+          "weight_na": false
+        },
+        {
+          "stock_code": "ADI",
+          "stock_name": "Analog Devices",
+          "weight_pct": 1.67,
+          "shares": 1301,
           "weight_na": false
         },
         {
           "stock_code": "U",
           "stock_name": "Unity Software",
-          "weight_pct": 1.44,
+          "weight_pct": 1.48,
           "shares": 8502,
           "weight_na": false
         },
         {
           "stock_code": "ACN",
           "stock_name": "Accenture",
-          "weight_pct": 1.42,
+          "weight_pct": 1.44,
           "shares": 1861,
+          "weight_na": false
+        },
+        {
+          "stock_code": "LRCX",
+          "stock_name": "Lam Research",
+          "weight_pct": 1.42,
+          "shares": 2065,
           "weight_na": false
         },
         {
           "stock_code": "TWLO",
           "stock_name": "Twilio",
-          "weight_pct": 1.35,
+          "weight_pct": 1.26,
           "shares": 2137,
           "weight_na": false
         },
         {
           "stock_code": "SPCX",
           "stock_name": "SpaceX",
-          "weight_pct": 1.27,
+          "weight_pct": 1.25,
           "shares": 2330,
           "weight_na": false
         },
         {
           "stock_code": "DDOG",
           "stock_name": "Datadog",
-          "weight_pct": 1.24,
+          "weight_pct": 1.22,
           "shares": 1726,
           "weight_na": false
         },
         {
           "stock_code": "INTC",
           "stock_name": "Intel",
-          "weight_pct": 1.22,
+          "weight_pct": 1.2,
           "shares": 5833,
+          "weight_na": false
+        },
+        {
+          "stock_code": "RIVN",
+          "stock_name": "Rivian",
+          "weight_pct": 1.19,
+          "shares": 27110,
           "weight_na": false
         },
         {
@@ -3194,17 +3194,10 @@
           "weight_na": false
         },
         {
-          "stock_code": "ILMN",
-          "stock_name": "Illumina",
-          "weight_pct": 1.16,
-          "shares": 1404,
-          "weight_na": false
-        },
-        {
-          "stock_code": "RIVN",
-          "stock_name": "Rivian",
-          "weight_pct": 1.14,
-          "shares": 27110,
+          "stock_code": "ZM",
+          "stock_name": "Zoom",
+          "weight_pct": 1.17,
+          "shares": 3809,
           "weight_na": false
         },
         {
@@ -3215,24 +3208,24 @@
           "weight_na": false
         },
         {
+          "stock_code": "ILMN",
+          "stock_name": "Illumina",
+          "weight_pct": 1.14,
+          "shares": 1404,
+          "weight_na": false
+        },
+        {
           "stock_code": "HOOD",
           "stock_name": "Robinhood Markets",
-          "weight_pct": 1.11,
+          "weight_pct": 1.1,
           "shares": 4310,
           "weight_na": false
         },
         {
           "stock_code": "SWKS",
           "stock_name": "Skyworks Solutions",
-          "weight_pct": 1.06,
+          "weight_pct": 1.07,
           "shares": 3786,
-          "weight_na": false
-        },
-        {
-          "stock_code": "HUBS",
-          "stock_name": "HubSpot",
-          "weight_pct": 1.03,
-          "shares": 1776,
           "weight_na": false
         },
         {
@@ -3243,30 +3236,30 @@
           "weight_na": false
         },
         {
-          "stock_code": "CDNS",
-          "stock_name": "Cadence Design Systems",
-          "weight_pct": 0.98,
-          "shares": 851,
-          "weight_na": false
-        },
-        {
-          "stock_code": "TEAM",
-          "stock_name": "Atlassian",
-          "weight_pct": 0.94,
-          "shares": 2033,
+          "stock_code": "HUBS",
+          "stock_name": "HubSpot",
+          "weight_pct": 1.0,
+          "shares": 1776,
           "weight_na": false
         },
         {
           "stock_code": "OKTA",
           "stock_name": "Okta",
-          "weight_pct": 0.93,
+          "weight_pct": 0.96,
           "shares": 1228,
+          "weight_na": false
+        },
+        {
+          "stock_code": "TEAM",
+          "stock_name": "Atlassian",
+          "weight_pct": 0.91,
+          "shares": 2033,
           "weight_na": false
         },
         {
           "stock_code": "TXG",
           "stock_name": "10x Genomics",
-          "weight_pct": 0.82,
+          "weight_pct": 0.81,
           "shares": 3262,
           "weight_na": false
         },
@@ -3278,66 +3271,73 @@
           "weight_na": false
         },
         {
+          "stock_code": "CDNS",
+          "stock_name": "Cadence Design Systems",
+          "weight_pct": 0.81,
+          "shares": 720,
+          "weight_na": false
+        },
+        {
+          "stock_code": "COHR",
+          "stock_name": "Coherent",
+          "weight_pct": 0.78,
+          "shares": 759,
+          "weight_na": false
+        },
+        {
           "stock_code": "LITE",
           "stock_name": "Lumentum",
-          "weight_pct": 0.8,
+          "weight_pct": 0.78,
           "shares": 322,
-          "weight_na": false
-        },
-        {
-          "stock_code": "GWRE",
-          "stock_name": "Guidewire Software",
-          "weight_pct": 0.72,
-          "shares": 1513,
-          "weight_na": false
-        },
-        {
-          "stock_code": "ESTC",
-          "stock_name": "Elastic",
-          "weight_pct": 0.72,
-          "shares": 2633,
           "weight_na": false
         },
         {
           "stock_code": "TWST",
           "stock_name": "Twist Bioscience",
-          "weight_pct": 0.72,
+          "weight_pct": 0.75,
           "shares": 1647,
+          "weight_na": false
+        },
+        {
+          "stock_code": "ESTC",
+          "stock_name": "Elastic",
+          "weight_pct": 0.73,
+          "shares": 2633,
+          "weight_na": false
+        },
+        {
+          "stock_code": "GWRE",
+          "stock_name": "Guidewire Software",
+          "weight_pct": 0.7,
+          "shares": 1513,
+          "weight_na": false
+        },
+        {
+          "stock_code": "LMND",
+          "stock_name": "Lemonade",
+          "weight_pct": 0.63,
+          "shares": 4146,
           "weight_na": false
         },
         {
           "stock_code": "CIEN",
           "stock_name": "Ciena",
-          "weight_pct": 0.66,
+          "weight_pct": 0.63,
           "shares": 620,
           "weight_na": false
         },
         {
           "stock_code": "MDB",
           "stock_name": "MongoDB",
-          "weight_pct": 0.63,
+          "weight_pct": 0.62,
           "shares": 657,
-          "weight_na": false
-        },
-        {
-          "stock_code": "LMND",
-          "stock_name": "Lemonade",
-          "weight_pct": 0.61,
-          "shares": 4146,
           "weight_na": false
         },
         {
           "stock_code": "MTSI",
           "stock_name": "MACOM Technology Solutions",
-          "weight_pct": 0.6,
+          "weight_pct": 0.59,
           "shares": 624,
-          "weight_na": false
-        },
-        {
-          "stock_code": "XYZ",
-          "stock_name": "Block",
-          "weight_pct": 0.56,
-          "shares": 2152,
           "weight_na": false
         },
         {
@@ -3348,20 +3348,6 @@
           "weight_na": false
         },
         {
-          "stock_code": "CRDO",
-          "stock_name": "Credo",
-          "weight_pct": 0.55,
-          "shares": 1432,
-          "weight_na": false
-        },
-        {
-          "stock_code": "COHR",
-          "stock_name": "Coherent",
-          "weight_pct": 0.53,
-          "shares": 515,
-          "weight_na": false
-        },
-        {
           "stock_code": "JBL",
           "stock_name": "Jabil",
           "weight_pct": 0.51,
@@ -3369,10 +3355,31 @@
           "weight_na": false
         },
         {
+          "stock_code": "CRDO",
+          "stock_name": "Credo",
+          "weight_pct": 0.51,
+          "shares": 1432,
+          "weight_na": false
+        },
+        {
           "stock_code": "CBRS",
           "stock_name": "Cerebras",
-          "weight_pct": 0.49,
+          "weight_pct": 0.48,
           "shares": 961,
+          "weight_na": false
+        },
+        {
+          "stock_code": "MRVL",
+          "stock_name": "Marvell",
+          "weight_pct": 0.48,
+          "shares": 793,
+          "weight_na": false
+        },
+        {
+          "stock_code": "CRWV",
+          "stock_name": "CoreWeave",
+          "weight_pct": 0.47,
+          "shares": 2444,
           "weight_na": false
         },
         {
@@ -3385,22 +3392,22 @@
         {
           "stock_code": "SYM",
           "stock_name": "Symbotic",
-          "weight_pct": 0.42,
+          "weight_pct": 0.43,
           "shares": 3600,
+          "weight_na": false
+        },
+        {
+          "stock_code": "ANET",
+          "stock_name": "Arista Networks",
+          "weight_pct": 0.4,
+          "shares": 510,
           "weight_na": false
         },
         {
           "stock_code": "ENTG",
           "stock_name": "Entegris",
-          "weight_pct": 0.38,
-          "shares": 658,
-          "weight_na": false
-        },
-        {
-          "stock_code": "WDAY",
-          "stock_name": "Workday",
           "weight_pct": 0.37,
-          "shares": 630,
+          "shares": 658,
           "weight_na": false
         },
         {
@@ -3411,16 +3418,23 @@
           "weight_na": false
         },
         {
+          "stock_code": "TTMI",
+          "stock_name": "TTM Technologies",
+          "weight_pct": 0.3,
+          "shares": 1135,
+          "weight_na": false
+        },
+        {
           "stock_code": "TER",
           "stock_name": "Teradyne",
-          "weight_pct": 0.31,
+          "weight_pct": 0.29,
           "shares": 337,
           "weight_na": false
         },
         {
           "stock_code": "GENB",
           "stock_name": "Generate Biomedicines",
-          "weight_pct": 0.11,
+          "weight_pct": 0.1,
           "shares": 2245,
           "weight_na": false
         }
@@ -3433,7 +3447,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 30,
-      "aum_billion": 251.79,
+      "aum_billion": 261.22,
       "data_date": "2026-12-17",
       "holdings": [
         {
@@ -3655,7 +3669,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 50,
-      "aum_billion": 544.69,
+      "aum_billion": 531.4,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -4017,7 +4031,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 42,
-      "aum_billion": 393.23,
+      "aum_billion": 391.43,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -4323,7 +4337,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 50,
-      "aum_billion": 72.47,
+      "aum_billion": 71.25,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -4685,7 +4699,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 32,
-      "aum_billion": 26.26,
+      "aum_billion": 25.95,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -4921,7 +4935,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 57,
-      "aum_billion": 35.43,
+      "aum_billion": 34.81,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -5332,7 +5346,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 50,
-      "aum_billion": 45.23,
+      "aum_billion": 44.45,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -5694,7 +5708,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 40,
-      "aum_billion": 87.99,
+      "aum_billion": 92.72,
       "data_date": "2026-12-17",
       "holdings": [
         {
@@ -5986,7 +6000,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 54,
-      "aum_billion": 277.67,
+      "aum_billion": 274.94,
       "data_date": "2026-12-18",
       "holdings": [
         {
@@ -6376,7 +6390,7 @@
       "status": "ok",
       "method": "http",
       "holdings_count": 53,
-      "aum_billion": 42.73,
+      "aum_billion": 42.65,
       "data_date": "2026-12-18",
       "holdings": [
         {
