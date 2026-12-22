@@ -1,14 +1,453 @@
 {
-  "fetched_at": "2026-12-22T03:26:57.041762",
+  "fetched_at": "2026-12-22T04:01:04.798704",
   "trade_date": "2026-12-21",
   "sectors": [
     {
       "code": "XLK",
       "name_zh": "科技",
       "name_en": "Technology",
-      "status": "error",
-      "day_pct": 0,
-      "holdings": []
+      "status": "ok",
+      "as_of": "2026-12-21",
+      "close": 168.58999633789062,
+      "day_pct": 0.19016583901165784,
+      "pct_5d": 10.052871369575644,
+      "pct_20d": 13.14005942746106,
+      "volume": 9859500,
+      "vol_ratio": 0.6525619650921212,
+      "ma20": 160.33799896240234,
+      "ma50": 170.74279968261717,
+      "ma200": 173.30105010986327,
+      "above_ma20": true,
+      "above_ma50": false,
+      "above_ma200": false,
+      "holdings_count": 10,
+      "gainers": [
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "weight": 0.1738327,
+          "day_pct": 1.2582898736144488,
+          "contribution": 0.2187319261130584,
+          "tech": {
+            "close": 342.010009765625,
+            "pct_5d": 2.8075858841781542,
+            "pct_20d": -0.16055225271148776,
+            "vol_vs_yday": 0.26467619020260424,
+            "vol_ratio": 0.7823876497861324,
+            "above_ma20": false,
+            "above_ma50": false,
+            "above_ma200": true,
+            "ma20": 344.8705001831055,
+            "ma50": 345.59980041503906,
+            "ma200": 311.0714501953125,
+            "rsi": 49.384139333372794
+          },
+          "news": [
+            {
+              "symbol": "AAPL",
+              "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/buffett-named-vanguard-90-10-020357171.html",
+              "provider": "24/7 Wall St.",
+              "timestamp": "2026-12-22T02:03:57+00:00",
+              "ts_epoch": 1797905037.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AAPL",
+              "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+              "url": "https://finance.yahoo.com/technology/ai/articles/services-growth-slowing-apple-capping-232002841.html",
+              "provider": "Motley Fool",
+              "timestamp": "2026-12-21T23:20:02+00:00",
+              "ts_epoch": 1797895202.0,
+              "category": "guidance",
+              "category_label": "指引修訂",
+              "sentiment": "positive",
+              "matched_keywords": [
+                "upgrades"
+              ]
+            },
+            {
+              "symbol": "AAPL",
+              "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-more-12-000-215148836.html",
+              "provider": "24/7 Wall St.",
+              "timestamp": "2026-12-21T21:51:48+00:00",
+              "ts_epoch": 1797889908.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 11,
+            "insider_sells": 25,
+            "insider_net_shares": 0.001,
+            "institutional_pct": 66.543996
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          }
+        },
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corp",
+          "weight": 0.121726304,
+          "day_pct": 1.4619077647613388,
+          "contribution": 0.1779526289932992,
+          "tech": {
+            "close": 458.760009765625,
+            "pct_5d": 7.139355694882665,
+            "pct_20d": -5.31659783541355,
+            "vol_vs_yday": 0.45265836879150595,
+            "vol_ratio": 0.9438211265358755,
+            "above_ma20": false,
+            "above_ma50": false,
+            "above_ma200": true,
+            "ma20": 461.2720031738281,
+            "ma50": 500.3056005859375,
+            "ma200": 449.6419493103027,
+            "rsi": 46.01534135753174
+          },
+          "news": [
+            {
+              "symbol": "MSFT",
+              "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+              "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
+              "provider": "Yahoo Finance",
+              "timestamp": "2026-12-21T13:30:11+00:00",
+              "ts_epoch": 1797859811.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "MSFT",
+              "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html",
+              "provider": "Simply Wall St.",
+              "timestamp": "2026-12-22T02:09:10+00:00",
+              "ts_epoch": 1797905350.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "negative",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "MSFT",
+              "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+              "url": "https://finance.yahoo.com/economy/policy/articles/not-transition-value-one-generation-011700727.html",
+              "provider": "24/7 Wall St.",
+              "timestamp": "2026-12-22T01:17:00+00:00",
+              "ts_epoch": 1797902220.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 15,
+            "insider_sells": 8,
+            "insider_net_shares": 0.033,
+            "institutional_pct": 76.98200299999999
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          }
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "weight": 0.0519135,
+          "day_pct": 2.2350136874522253,
+          "contribution": 0.1160273830635511,
+          "tech": {
+            "close": 399.7900085449219,
+            "pct_5d": 14.842587082750214,
+            "pct_20d": 31.33274325264386,
+            "vol_vs_yday": 0.28819214736053433,
+            "vol_ratio": 0.761474304602358,
+            "above_ma20": true,
+            "above_ma50": true,
+            "above_ma200": true,
+            "ma20": 337.3169937133789,
+            "ma50": 335.53999694824216,
+            "ma200": 368.5897998046875,
+            "rsi": 69.35202040409162
+          },
+          "news": [
+            {
+              "symbol": "AVGO",
+              "title": "Oracle stock rises on AI trade optimism, US government data initiative",
+              "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
+              "provider": "Yahoo Finance",
+              "timestamp": "2026-12-21T14:37:18+00:00",
+              "ts_epoch": 1797863838.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AVGO",
+              "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+              "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html",
+              "provider": "Yahoo Finance",
+              "timestamp": "2026-12-21T14:05:44+00:00",
+              "ts_epoch": 1797861944.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AVGO",
+              "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
+              "provider": "Stocktwits",
+              "timestamp": "2026-12-22T02:15:43+00:00",
+              "ts_epoch": 1797905743.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 3,
+            "insider_sells": 8,
+            "insider_net_shares": -0.011,
+            "institutional_pct": 79.56199600000001
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          }
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "weight": 0.042535402,
+          "day_pct": -1.5404461431184124,
+          "contribution": -0.0655234959568912,
+          "tech": {
+            "close": 504.94000244140625,
+            "pct_5d": 23.608323731066406,
+            "pct_20d": 18.98017979044486,
+            "vol_vs_yday": 0.5676024625206635,
+            "vol_ratio": 0.6133974814077874,
+            "above_ma20": true,
+            "above_ma50": true,
+            "above_ma200": true,
+            "ma20": 445.25150299072266,
+            "ma50": 491.9690008544922,
+            "ma200": 453.9098504638672,
+            "rsi": 56.245654457322644
+          },
+          "news": [
+            {
+              "symbol": "AMD",
+              "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
+              "provider": "Reuters",
+              "timestamp": "2026-12-21T21:34:12+00:00",
+              "ts_epoch": 1797888852.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AMD",
+              "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html",
+              "provider": "24/7 Wall St.",
+              "timestamp": "2026-12-21T19:32:01+00:00",
+              "ts_epoch": 1797881521.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "negative",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AMD",
+              "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
+              "url": "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008056.html",
+              "provider": "Benzinga Private Markets",
+              "timestamp": "2026-12-21T19:30:08+00:00",
+              "ts_epoch": 1797881408.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "neutral",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 32,
+            "insider_sells": 18,
+            "insider_net_shares": 0.12,
+            "institutional_pct": 75.319
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          }
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "weight": 0.0348091,
+          "day_pct": -0.789959343199742,
+          "contribution": -0.027497773773374142,
+          "tech": {
+            "close": 800.0,
+            "pct_5d": 8.159260946924963,
+            "pct_20d": 34.56459720760392,
+            "vol_vs_yday": 0.4067755057826125,
+            "vol_ratio": 0.6645068896591605,
+            "above_ma20": true,
+            "above_ma50": true,
+            "above_ma200": false,
+            "ma20": 725.7585052490234,
+            "ma50": 787.2654028320312,
+            "ma200": 804.5683517456055,
+            "rsi": 54.05591150426915
+          },
+          "news": [
+            {
+              "symbol": "MU",
+              "title": "Export controls are the new hottest issue in AI: What to watch this week",
+              "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+              "provider": "Yahoo Finance",
+              "timestamp": "2026-12-20T11:00:00+00:00",
+              "ts_epoch": 1797764400.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "MU",
+              "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-phone-pc-unit-grew-005023312.html",
+              "provider": "TIKR",
+              "timestamp": "2026-12-22T00:50:23+00:00",
+              "ts_epoch": 1797900623.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "MU",
+              "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-memory-stocks-starting-look-003631634.html",
+              "provider": "TIKR",
+              "timestamp": "2026-12-22T00:36:31+00:00",
+              "ts_epoch": 1797899791.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            }
+          ],
+          "chip": {
+            "insider_buys": 2,
+            "insider_sells": 11,
+            "insider_net_shares": -0.063,
+            "institutional_pct": 79.934996
+          },
+          "earnings": {
+            "past": null,
+            "upcoming": null
+          }
+        }
+      ],
+      "surges": [],
+      "news": [
+        {
+          "symbol": "AVGO",
+          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
+          "provider": "Stocktwits",
+          "timestamp": "2026-12-22T02:15:43+00:00",
+          "ts_epoch": 1797905743.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "MSFT",
+          "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html",
+          "provider": "Simply Wall St.",
+          "timestamp": "2026-12-22T02:09:10+00:00",
+          "ts_epoch": 1797905350.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "AAPL",
+          "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buffett-named-vanguard-90-10-020357171.html",
+          "provider": "24/7 Wall St.",
+          "timestamp": "2026-12-22T02:03:57+00:00",
+          "ts_epoch": 1797905037.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "MSFT",
+          "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+          "url": "https://finance.yahoo.com/economy/policy/articles/not-transition-value-one-generation-011700727.html",
+          "provider": "24/7 Wall St.",
+          "timestamp": "2026-12-22T01:17:00+00:00",
+          "ts_epoch": 1797902220.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "MSFT",
+          "title": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-investors-watching-010932218.html",
+          "provider": "Simply Wall St.",
+          "timestamp": "2026-12-22T01:09:32+00:00",
+          "ts_epoch": 1797901772.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "MU",
+          "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-phone-pc-unit-grew-005023312.html",
+          "provider": "TIKR",
+          "timestamp": "2026-12-22T00:50:23+00:00",
+          "ts_epoch": 1797900623.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        }
+      ],
+      "earnings": []
     },
     {
       "code": "XLF",
@@ -469,494 +908,9 @@
       "code": "XLV",
       "name_zh": "醫療",
       "name_en": "Health Care",
-      "status": "ok",
-      "as_of": "2026-12-21",
-      "close": 178.05999755859375,
-      "day_pct": 0.011235830833133953,
-      "pct_5d": -0.19058091340962147,
-      "pct_20d": 0.4626450237056101,
-      "volume": 9250600,
-      "vol_ratio": 0.7568395448784921,
-      "ma20": 181.2864990234375,
-      "ma50": 181.5428009033203,
-      "ma200": 163.3053500366211,
-      "above_ma20": false,
-      "above_ma50": false,
-      "above_ma200": true,
-      "holdings_count": 10,
-      "gainers": [
-        {
-          "symbol": "ABBV",
-          "name": "AbbVie Inc",
-          "weight": 0.0773239,
-          "day_pct": 0.7574334757601164,
-          "contribution": 0.05856771033632767,
-          "tech": {
-            "close": 287.3299865722656,
-            "pct_5d": 0.26170703996835076,
-            "pct_20d": 0.39481981727413906,
-            "vol_vs_yday": 0.47370772461242905,
-            "vol_ratio": 0.8199922509456243,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 288.8500015258789,
-            "ma50": 288.4192010498047,
-            "ma200": 248.4952998352051,
-            "rsi": 49.54603225851163
-          },
-          "news": [
-            {
-              "symbol": "ABBV",
-              "title": "Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug",
-              "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-21T19:42:39+00:00",
-              "ts_epoch": 1797882159.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal",
-                "signs"
-              ]
-            },
-            {
-              "symbol": "ABBV",
-              "title": "Viking Therapeutics (VKTX) Stock May Be 20% Undervalued As Takeover Hopes Fade",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/viking-therapeutics-vktx-stock-may-010856764.html",
-              "provider": "Simply Wall St.",
-              "timestamp": "2026-12-22T01:08:56+00:00",
-              "ts_epoch": 1797901736.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
-            },
-            {
-              "symbol": "ABBV",
-              "title": "Viking Therapeutics M&A premium debate after AbbVie’s Raynovent deal",
-              "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-m-premium-debate-212112424.html",
-              "provider": "Investing.com",
-              "timestamp": "2026-12-21T21:21:12+00:00",
-              "ts_epoch": 1797888072.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
-            }
-          ],
-          "chip": {
-            "insider_buys": 4,
-            "insider_sells": 2,
-            "insider_net_shares": 0.008,
-            "institutional_pct": 77.57599400000001
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "TMO",
-          "name": "Thermo Fisher Scientific Inc",
-          "weight": 0.0382335,
-          "day_pct": 1.2886189428569672,
-          "contribution": 0.04926841235172185,
-          "tech": {
-            "close": 721.5700073242188,
-            "pct_5d": 7.314206279743063,
-            "pct_20d": 7.771011590699972,
-            "vol_vs_yday": 0.4998515488404315,
-            "vol_ratio": 0.7782009239595183,
-            "above_ma20": true,
-            "above_ma50": true,
-            "above_ma200": true,
-            "ma20": 693.2340087890625,
-            "ma50": 691.884404296875,
-            "ma200": 575.9054515075684,
-            "rsi": 59.841141307990696
-          },
-          "news": [],
-          "chip": {
-            "insider_buys": 14,
-            "insider_sells": 15,
-            "insider_net_shares": -0.019,
-            "institutional_pct": 96.166
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "PFE",
-          "name": "Pfizer Inc",
-          "weight": 0.0244946,
-          "day_pct": 1.2407897769075138,
-          "contribution": 0.030392649269438785,
-          "tech": {
-            "close": 26.110000610351562,
-            "pct_5d": -6.6165898951995095,
-            "pct_20d": -4.7080256428408855,
-            "vol_vs_yday": 0.42346849568869,
-            "vol_ratio": 1.0685799599846275,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": false,
-            "ma20": 27.767000007629395,
-            "ma50": 28.73040008544922,
-            "ma200": 27.087199993133545,
-            "rsi": 34.27122448323671
-          },
-          "news": [
-            {
-              "symbol": "PFE",
-              "title": "Pfizer Pays 6.6% but Hasn’t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pays-6-6-hasn-201711436.html",
-              "provider": "24/7 Wall St.",
-              "timestamp": "2026-12-21T20:17:11+00:00",
-              "ts_epoch": 1797884231.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "PFE",
-              "title": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?",
-              "url": "https://finance.yahoo.com/markets/options/articles/pfizer-huge-unusual-call-options-183003721.html",
-              "provider": "Barchart",
-              "timestamp": "2026-12-21T18:30:03+00:00",
-              "ts_epoch": 1797877803.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "PFE",
-              "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
-              "url": "https://finance.yahoo.com/healthcare/articles/corcepts-lifyorli-create-long-term-135100348.html",
-              "provider": "Zacks",
-              "timestamp": "2026-12-21T13:51:00+00:00",
-              "ts_epoch": 1797861060.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 3,
-            "insider_sells": 1,
-            "insider_net_shares": 0.016,
-            "institutional_pct": 69.99500400000001
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "AMGN",
-          "name": "Amgen Inc",
-          "weight": 0.0379127,
-          "day_pct": -1.1376547850649121,
-          "contribution": -0.043131564569730496,
-          "tech": {
-            "close": 470.1300048828125,
-            "pct_5d": -0.9898241101792382,
-            "pct_20d": 7.9170849955572775,
-            "vol_vs_yday": 0.2488764108543806,
-            "vol_ratio": 0.6824266749859147,
-            "above_ma20": false,
-            "above_ma50": true,
-            "above_ma200": true,
-            "ma20": 472.82250061035154,
-            "ma50": 458.70380249023435,
-            "ma200": 393.0706011962891,
-            "rsi": 51.83006033474216
-          },
-          "news": [
-            {
-              "symbol": "AMGN",
-              "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
-              "url": "https://finance.yahoo.com/healthcare/articles/amgen-wagers-more-500m-startup-180500748.html",
-              "provider": "BioPharma Dive",
-              "timestamp": "2026-12-21T18:05:00+00:00",
-              "ts_epoch": 1797876300.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal"
-              ]
-            },
-            {
-              "symbol": "AMGN",
-              "title": "Amgen Stock Is Up 45% and Has Passed Wall Street’s Average Target. Time to Take Profits?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/amgen-stock-45-passed-wall-180206685.html",
-              "provider": "24/7 Wall St.",
-              "timestamp": "2026-12-21T18:02:06+00:00",
-              "ts_epoch": 1797876126.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMGN",
-              "title": "Which Of These 3 ETFs Softens Amgen Specific Risk Best?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-softens-amgen-specific-171053782.html",
-              "provider": "Simply Wall St.",
-              "timestamp": "2026-12-21T17:10:53+00:00",
-              "ts_epoch": 1797873053.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 11,
-            "insider_sells": 3,
-            "insider_net_shares": -0.0,
-            "institutional_pct": 85.134006
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "GILD",
-          "name": "Gilead Sciences Inc",
-          "weight": 0.0326285,
-          "day_pct": -0.5748555892430618,
-          "contribution": -0.01875667559361724,
-          "tech": {
-            "close": 155.66000366210938,
-            "pct_5d": -2.480886841382768,
-            "pct_20d": -6.471182772117679,
-            "vol_vs_yday": 0.2795557475644268,
-            "vol_ratio": 0.6913664724895784,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 168.06500015258788,
-            "ma50": 164.97719940185547,
-            "ma200": 144.12429988861084,
-            "rsi": 34.333069543764466
-          },
-          "news": [
-            {
-              "symbol": "GILD",
-              "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
-              "url": "https://finance.yahoo.com/healthcare/articles/meet-3-healthcare-stocks-crushing-184302858.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-21T18:43:02+00:00",
-              "ts_epoch": 1797878582.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "GILD",
-              "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
-              "url": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-mineralys-eyes-115600395.html",
-              "provider": "Stocktwits",
-              "timestamp": "2026-12-21T11:56:00+00:00",
-              "ts_epoch": 1797854160.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "GILD",
-              "title": "Gilead Sciences or WEC Energy: Only One Gets My Dividend Dollars for the Next 10 Years",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/gilead-sciences-wec-energy-only-110716200.html",
-              "provider": "TIKR",
-              "timestamp": "2026-12-21T11:07:16+00:00",
-              "ts_epoch": 1797851236.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 15,
-            "insider_sells": 20,
-            "insider_net_shares": -0.046,
-            "institutional_pct": 91.779
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        },
-        {
-          "symbol": "LLY",
-          "name": "Eli Lilly and Co",
-          "weight": 0.1677038,
-          "day_pct": -0.04030641040874139,
-          "contribution": -0.0067595381899054835,
-          "tech": {
-            "close": 1314.469970703125,
-            "pct_5d": -3.5852866657957727,
-            "pct_20d": -2.4229658308055124,
-            "vol_vs_yday": 0.5716178983712901,
-            "vol_ratio": 1.0347891830121583,
-            "above_ma20": false,
-            "above_ma50": false,
-            "above_ma200": true,
-            "ma20": 1377.7599792480469,
-            "ma50": 1353.4959936523437,
-            "ma200": 1153.0921994018554,
-            "rsi": 37.90067844655793
-          },
-          "news": [
-            {
-              "symbol": "LLY",
-              "title": "Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug",
-              "url": "https://finance.yahoo.com/markets/stocks/article/viking-therapeutics-stock-plummets-as-abbvie-signs-deal-for-chinese-obesity-drug-194239554.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-21T19:42:39+00:00",
-              "ts_epoch": 1797882159.0,
-              "category": "order",
-              "category_label": "訂單 / 合約",
-              "sentiment": "positive",
-              "matched_keywords": [
-                "deal",
-                "signs"
-              ]
-            },
-            {
-              "symbol": "LLY",
-              "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html",
-              "provider": "24/7 Wall St.",
-              "timestamp": "2026-12-21T21:53:27+00:00",
-              "ts_epoch": 1797890007.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "LLY",
-              "title": "Insulet crowns new medical chief as competitors close in",
-              "url": "https://finance.yahoo.com/healthcare/articles/insulet-crowns-medical-chief-competitors-203110978.html",
-              "provider": "MedTech Dive",
-              "timestamp": "2026-12-21T20:31:10+00:00",
-              "ts_epoch": 1797885070.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
-            }
-          ],
-          "chip": {
-            "insider_buys": 40,
-            "insider_sells": 7,
-            "insider_net_shares": -0.128,
-            "institutional_pct": 85.747004
-          },
-          "earnings": {
-            "past": null,
-            "upcoming": null
-          }
-        }
-      ],
-      "surges": [],
-      "news": [
-        {
-          "symbol": "ABBV",
-          "title": "Viking Therapeutics (VKTX) Stock May Be 20% Undervalued As Takeover Hopes Fade",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/viking-therapeutics-vktx-stock-may-010856764.html",
-          "provider": "Simply Wall St.",
-          "timestamp": "2026-12-22T01:08:56+00:00",
-          "ts_epoch": 1797901736.0,
-          "category": "order",
-          "category_label": "訂單 / 合約",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "deal"
-          ]
-        },
-        {
-          "symbol": "LLY",
-          "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-21T21:53:27+00:00",
-          "ts_epoch": 1797890007.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "ABBV",
-          "title": "Viking Therapeutics M&A premium debate after AbbVie’s Raynovent deal",
-          "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-m-premium-debate-212112424.html",
-          "provider": "Investing.com",
-          "timestamp": "2026-12-21T21:21:12+00:00",
-          "ts_epoch": 1797888072.0,
-          "category": "order",
-          "category_label": "訂單 / 合約",
-          "sentiment": "positive",
-          "matched_keywords": [
-            "deal"
-          ]
-        },
-        {
-          "symbol": "ABBV",
-          "title": "Here’s What $300,000 in 3 Big Pharma Dividend Stocks Pays Retirees Each Month in 2027",
-          "url": "https://finance.yahoo.com/healthcare/articles/300-000-3-big-pharma-204751752.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-21T20:47:51+00:00",
-          "ts_epoch": 1797886071.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "LLY",
-          "title": "Insulet crowns new medical chief as competitors close in",
-          "url": "https://finance.yahoo.com/healthcare/articles/insulet-crowns-medical-chief-competitors-203110978.html",
-          "provider": "MedTech Dive",
-          "timestamp": "2026-12-21T20:31:10+00:00",
-          "ts_epoch": 1797885070.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "PFE",
-          "title": "Pfizer Pays 6.6% but Hasn’t Raised Its Dividend Since Early 2025. Retirees Are Being Paid to Wait or Set Up for a Cut",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pays-6-6-hasn-201711436.html",
-          "provider": "24/7 Wall St.",
-          "timestamp": "2026-12-21T20:17:11+00:00",
-          "ts_epoch": 1797884231.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        }
-      ],
-      "earnings": []
+      "status": "error",
+      "day_pct": 0,
+      "holdings": []
     },
     {
       "code": "XLY",
@@ -1493,6 +1447,18 @@
           "news": [
             {
               "symbol": "GOOGL",
+              "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
+              "provider": "Stocktwits",
+              "timestamp": "2026-12-22T03:39:42+00:00",
+              "ts_epoch": 1797910782.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "GOOGL",
               "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
               "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-buy-googles-gemini-014302340.html",
               "provider": "Motley Fool",
@@ -1510,18 +1476,6 @@
               "provider": "Simply Wall St.",
               "timestamp": "2026-12-22T00:13:03+00:00",
               "ts_epoch": 1797898383.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "GOOGL",
-              "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-21T22:20:15+00:00",
-              "ts_epoch": 1797891615.0,
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "positive",
@@ -1574,6 +1528,18 @@
             },
             {
               "symbol": "GOOG",
+              "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
+              "provider": "Stocktwits",
+              "timestamp": "2026-12-22T03:39:42+00:00",
+              "ts_epoch": 1797910782.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "GOOG",
               "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
               "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-buy-googles-gemini-014302340.html",
               "provider": "Motley Fool",
@@ -1582,18 +1548,6 @@
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "neutral",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "GOOG",
-              "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html",
-              "provider": "Simply Wall St.",
-              "timestamp": "2026-12-22T00:13:03+00:00",
-              "ts_epoch": 1797898383.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
               "matched_keywords": []
             }
           ],
@@ -1811,6 +1765,18 @@
       "surges": [],
       "news": [
         {
+          "symbol": "GOOGL",
+          "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
+          "provider": "Stocktwits",
+          "timestamp": "2026-12-22T03:39:42+00:00",
+          "ts_epoch": 1797910782.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
           "symbol": "T",
           "title": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
           "url": "https://finance.yahoo.com/markets/stocks/articles/asts-stock-faces-worst-ever-025415109.html",
@@ -1865,18 +1831,6 @@
           "provider": "Motley Fool",
           "timestamp": "2026-12-21T22:05:09+00:00",
           "ts_epoch": 1797890709.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-          "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
-          "provider": "Yahoo Finance",
-          "timestamp": "2026-12-21T21:48:47+00:00",
-          "ts_epoch": 1797889727.0,
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "positive",
