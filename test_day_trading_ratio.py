@@ -3,6 +3,11 @@ import unittest
 
 from generate_day_trading_ratio import asset_type, market_stats
 
+# Published ratios are rounded to 2 decimals, so a correct value can differ from
+# the exact ratio by up to 0.005. The epsilon absorbs floating-point error when a
+# ratio lands exactly on the rounding boundary (e.g. 12.625 -> 12.62).
+ROUNDING_TOLERANCE = 0.005 + 1e-9
+
 
 class FormulaTests(unittest.TestCase):
     def test_market_stats_uses_average_of_buy_and_sell(self):
@@ -28,12 +33,12 @@ class DatasetTests(unittest.TestCase):
         expected = (
             markets["twse"]["daytrade_value"] + markets["tpex"]["daytrade_value"]
         ) / (markets["twse"]["turnover"] + markets["tpex"]["turnover"]) * 100
-        self.assertAlmostEqual(markets["combined"]["ratio"], expected, places=2)
+        self.assertAlmostEqual(markets["combined"]["ratio"], expected, delta=ROUNDING_TOLERANCE)
 
     def test_stock_ratios_match_amounts(self):
         for stock in self.data["stocks"]:
             expected = stock["daytrade_value"] / stock["turnover"] * 100
-            self.assertAlmostEqual(stock["ratio"], expected, places=2, msg=stock["code"])
+            self.assertAlmostEqual(stock["ratio"], expected, delta=ROUNDING_TOLERANCE, msg=stock["code"])
 
     def test_latest_series_matches_cards(self):
         latest = self.data["series"][-1]
