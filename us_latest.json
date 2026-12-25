@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T02:42:15.528249",
+  "fetched_at": "2026-12-25T03:16:36.591490",
   "trade_date": "2026-12-24",
   "sectors": [
     {
@@ -697,18 +697,6 @@
           "news": [
             {
               "symbol": "JPM",
-              "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-              "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-24T11:00:00+00:00",
-              "ts_epoch": 1798110000.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "JPM",
               "title": "Bank Stocks Just Entered a Bear Market—Here’s Why Hedge Funds Are Betting on These 5 Stocks",
               "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-just-entered-bear-021652793.html",
               "provider": "Insider Monkey",
@@ -726,6 +714,20 @@
               "provider": "MarketBeat",
               "timestamp": "2026-12-24T14:55:00+00:00",
               "ts_epoch": 1798124100.0,
+              "category": "order",
+              "category_label": "訂單 / 合約",
+              "sentiment": "positive",
+              "matched_keywords": [
+                "deal"
+              ]
+            },
+            {
+              "symbol": "JPM",
+              "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html",
+              "provider": "Zacks",
+              "timestamp": "2026-12-24T14:29:00+00:00",
+              "ts_epoch": 1798122540.0,
               "category": "order",
               "category_label": "訂單 / 合約",
               "sentiment": "positive",
@@ -1435,6 +1437,18 @@
       "news": [
         {
           "symbol": "TSLA",
+          "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-25T03:05:01+00:00",
+          "ts_epoch": 1798167901.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "TSLA",
           "title": "Uber founder sends Elon Musk a rare message",
           "url": "https://finance.yahoo.com/technology/articles/uber-founder-sends-elon-musk-023700088.html",
           "provider": "TheStreet",
@@ -1488,18 +1502,6 @@
           "provider": "TheStreet",
           "timestamp": "2026-12-25T00:00:00+00:00",
           "ts_epoch": 1798156800.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "TSLA",
-          "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-thinks-cybercab-could-hit-214520351.html",
-          "provider": "TIKR",
-          "timestamp": "2026-12-24T21:45:20+00:00",
-          "ts_epoch": 1798148720.0,
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "negative",
