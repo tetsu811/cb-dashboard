@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T03:16:36.591490",
+  "fetched_at": "2026-12-25T06:44:52.886237",
   "trade_date": "2026-12-24",
   "sectors": [
     {
@@ -57,6 +57,20 @@
             },
             {
               "symbol": "MSFT",
+              "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+              "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
+              "provider": "Benzinga",
+              "timestamp": "2026-12-25T04:42:40+00:00",
+              "ts_epoch": 1798173760.0,
+              "category": "order",
+              "category_label": "訂單 / 合約",
+              "sentiment": "positive",
+              "matched_keywords": [
+                "contract"
+              ]
+            },
+            {
+              "symbol": "MSFT",
               "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
               "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-calls-chip-selloff-232717806.html",
               "provider": "Stocktwits",
@@ -65,18 +79,6 @@
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "MSFT",
-              "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-24T22:08:42+00:00",
-              "ts_epoch": 1798150122.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
               "matched_keywords": []
             }
           ],
@@ -335,15 +337,18 @@
             },
             {
               "symbol": "MU",
-              "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-              "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-              "provider": "Yahoo Finance",
-              "timestamp": "2026-12-24T13:00:00+00:00",
-              "ts_epoch": 1798117200.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "neutral",
-              "matched_keywords": []
+              "title": "Do Longer Contracts Make Micron Stock a Buy?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/longer-contracts-micron-stock-buy-053701026.html",
+              "provider": "Motley Fool",
+              "timestamp": "2026-12-25T05:37:01+00:00",
+              "ts_epoch": 1798177021.0,
+              "category": "order",
+              "category_label": "訂單 / 合約",
+              "sentiment": "positive",
+              "matched_keywords": [
+                "contract",
+                "supply agreement"
+              ]
             },
             {
               "symbol": "MU",
@@ -442,6 +447,35 @@
       "surges": [],
       "news": [
         {
+          "symbol": "MU",
+          "title": "Do Longer Contracts Make Micron Stock a Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/longer-contracts-micron-stock-buy-053701026.html",
+          "provider": "Motley Fool",
+          "timestamp": "2026-12-25T05:37:01+00:00",
+          "ts_epoch": 1798177021.0,
+          "category": "order",
+          "category_label": "訂單 / 合約",
+          "sentiment": "positive",
+          "matched_keywords": [
+            "contract",
+            "supply agreement"
+          ]
+        },
+        {
+          "symbol": "MSFT",
+          "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html",
+          "provider": "Benzinga",
+          "timestamp": "2026-12-25T04:42:40+00:00",
+          "ts_epoch": 1798173760.0,
+          "category": "order",
+          "category_label": "訂單 / 合約",
+          "sentiment": "positive",
+          "matched_keywords": [
+            "contract"
+          ]
+        },
+        {
           "symbol": "MSFT",
           "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
           "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-calls-chip-selloff-232717806.html",
@@ -487,30 +521,6 @@
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "negative",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "MSFT",
-          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-24T22:08:42+00:00",
-          "ts_epoch": 1798150122.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "MSFT",
-          "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-dragging-market-lower-215702996.html",
-          "provider": "Motley Fool",
-          "timestamp": "2026-12-24T21:57:02+00:00",
-          "ts_epoch": 1798149422.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "neutral",
           "matched_keywords": []
         }
       ],
@@ -1177,18 +1187,6 @@
           "news": [
             {
               "symbol": "AMZN",
-              "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
-              "url": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html",
-              "provider": "Yahoo Finance Video",
-              "timestamp": "2026-12-24T14:27:56+00:00",
-              "ts_epoch": 1798122476.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "AMZN",
               "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
               "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
               "provider": "Insider Monkey",
@@ -1209,6 +1207,18 @@
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "negative",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "AMZN",
+              "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/beloved-toy-retailers-comeback-draws-200000808.html",
+              "provider": "TheStreet",
+              "timestamp": "2026-12-24T20:00:00+00:00",
+              "ts_epoch": 1798142400.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "positive",
               "matched_keywords": []
             }
           ],
@@ -1634,26 +1644,26 @@
             },
             {
               "symbol": "GOOGL",
-              "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-24T22:08:42+00:00",
-              "ts_epoch": 1798150122.0,
+              "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html",
+              "provider": "BeInCrypto",
+              "timestamp": "2026-12-25T03:45:03+00:00",
+              "ts_epoch": 1798170303.0,
               "category": "general",
               "category_label": "一般新聞",
-              "sentiment": "positive",
+              "sentiment": "neutral",
               "matched_keywords": []
             },
             {
               "symbol": "GOOGL",
-              "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-dragging-market-lower-215702996.html",
-              "provider": "Motley Fool",
-              "timestamp": "2026-12-24T21:57:02+00:00",
-              "ts_epoch": 1798149422.0,
+              "title": "Why Alphabet Ranked Seventh Despite English Capital’s $12.1 Million Stake",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-ranked-seventh-despite-034317922.html",
+              "provider": "Insider Monkey",
+              "timestamp": "2026-12-25T03:43:17+00:00",
+              "ts_epoch": 1798170197.0,
               "category": "general",
               "category_label": "一般新聞",
-              "sentiment": "neutral",
+              "sentiment": "positive",
               "matched_keywords": []
             }
           ],
@@ -1691,6 +1701,18 @@
           "news": [
             {
               "symbol": "APP",
+              "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html",
+              "provider": "Insider Monkey",
+              "timestamp": "2026-12-25T03:47:22+00:00",
+              "ts_epoch": 1798170442.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "negative",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "APP",
               "title": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter",
               "url": "https://finance.yahoo.com/media-advertising/articles/applovin-app-could-big-winner-021212425.html",
               "provider": "Insider Monkey",
@@ -1708,18 +1730,6 @@
               "provider": "Zacks",
               "timestamp": "2026-12-24T21:45:04+00:00",
               "ts_epoch": 1798148704.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "positive",
-              "matched_keywords": []
-            },
-            {
-              "symbol": "APP",
-              "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html",
-              "provider": "GuruFocus.com",
-              "timestamp": "2026-12-24T17:11:25+00:00",
-              "ts_epoch": 1798132285.0,
               "category": "general",
               "category_label": "一般新聞",
               "sentiment": "positive",
@@ -1815,6 +1825,42 @@
       "news": [
         {
           "symbol": "APP",
+          "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html",
+          "provider": "Insider Monkey",
+          "timestamp": "2026-12-25T03:47:22+00:00",
+          "ts_epoch": 1798170442.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "GOOGL",
+          "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html",
+          "provider": "BeInCrypto",
+          "timestamp": "2026-12-25T03:45:03+00:00",
+          "ts_epoch": 1798170303.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "neutral",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "GOOGL",
+          "title": "Why Alphabet Ranked Seventh Despite English Capital’s $12.1 Million Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-ranked-seventh-despite-034317922.html",
+          "provider": "Insider Monkey",
+          "timestamp": "2026-12-25T03:43:17+00:00",
+          "ts_epoch": 1798170197.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "positive",
+          "matched_keywords": []
+        },
+        {
+          "symbol": "APP",
           "title": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter",
           "url": "https://finance.yahoo.com/media-advertising/articles/applovin-app-could-big-winner-021212425.html",
           "provider": "Insider Monkey",
@@ -1847,42 +1893,6 @@
           "category": "general",
           "category_label": "一般新聞",
           "sentiment": "neutral",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html",
-          "provider": "Zacks",
-          "timestamp": "2026-12-24T21:45:05+00:00",
-          "ts_epoch": 1798148705.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "GOOGL",
-          "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
-          "provider": "Zacks",
-          "timestamp": "2026-12-24T21:45:05+00:00",
-          "ts_epoch": 1798148705.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
-          "matched_keywords": []
-        },
-        {
-          "symbol": "APP",
-          "title": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-outpaces-stock-market-214504153.html",
-          "provider": "Zacks",
-          "timestamp": "2026-12-24T21:45:04+00:00",
-          "ts_epoch": 1798148704.0,
-          "category": "general",
-          "category_label": "一般新聞",
-          "sentiment": "positive",
           "matched_keywords": []
         }
       ],
@@ -3876,6 +3886,18 @@
           "news": [
             {
               "symbol": "NEM",
+              "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+              "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+              "provider": "Simply Wall St.",
+              "timestamp": "2026-12-25T05:11:40+00:00",
+              "ts_epoch": 1798175500.0,
+              "category": "general",
+              "category_label": "一般新聞",
+              "sentiment": "negative",
+              "matched_keywords": []
+            },
+            {
+              "symbol": "NEM",
               "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
               "url": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html",
               "provider": "Simply Wall St.",
@@ -3897,18 +3919,6 @@
               "category_label": "一般新聞",
               "sentiment": "neutral",
               "matched_keywords": []
-            },
-            {
-              "symbol": "NEM",
-              "title": "Is Southern Copper Stock Paying You Enough For The Swings?",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-stock-paying-enough-142011245.html",
-              "provider": "Trefis",
-              "timestamp": "2026-12-23T14:20:11+00:00",
-              "ts_epoch": 1798035611.0,
-              "category": "general",
-              "category_label": "一般新聞",
-              "sentiment": "negative",
-              "matched_keywords": []
             }
           ],
           "chip": {
@@ -3926,6 +3936,18 @@
       "losers": [],
       "surges": [],
       "news": [
+        {
+          "symbol": "NEM",
+          "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+          "provider": "Simply Wall St.",
+          "timestamp": "2026-12-25T05:11:40+00:00",
+          "ts_epoch": 1798175500.0,
+          "category": "general",
+          "category_label": "一般新聞",
+          "sentiment": "negative",
+          "matched_keywords": []
+        },
         {
           "symbol": "NEM",
           "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
