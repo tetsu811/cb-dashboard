@@ -55,7 +55,7 @@ jobs:
 
           if current.get("failed") or current.get("updated") != current.get("total"):
               raise SystemExit(f"incomplete quote refresh: {current}")
-          if len(tickers) != 18 or len(dates) != 1 or current.get("trade_date") not in dates:
+          if len(tickers) != 17 or len(dates) != 1 or current.get("trade_date") not in dates:
               raise SystemExit(f"inconsistent trade dates: {current}")
 
           old_date = previous.get("trade_date")
