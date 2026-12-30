@@ -253,7 +253,7 @@ def main() -> None:
         group_by="ticker",
         # yfinance shares a local SQLite cookie cache. Parallel downloads can
         # collide on fresh GitHub runners ("database is locked") and silently
-        # drop an otherwise valid ticker, so keep this small 18-name universe
+        # drop an otherwise valid ticker, so keep this small universe
         # sequential for deterministic daily coverage.
         threads=False,
     )
@@ -290,6 +290,11 @@ def main() -> None:
                     print(f"  [{ticker}] FinMind 分鐘收盤查核失敗：{exc}")
     else:
         print("  未設定 FinMind token；本次使用已完成收盤備援資料")
+
+    # Exclude the still-forming daily candle during intraday manual runs.
+    now_ny = datetime.now(ZoneInfo("America/New_York"))
+    if now_ny.hour < 16:
+        bars = bars[bars.index.date < now_ny.date()]
 
     updated_dates: dict[str, str] = {}
     failed: list[str] = []
