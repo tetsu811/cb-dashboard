@@ -6,13 +6,16 @@ from __future__ import annotations
 import json
 import math
 import sys
+import time as clock
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, time, timedelta
 from pathlib import Path
 from statistics import mean
 from zoneinfo import ZoneInfo
 
 import requests
+
+from taiwan_market_calendar import is_trading_day
 
 
 ROOT = Path(__file__).resolve().parent
@@ -38,12 +41,46 @@ def normalise_exchange_time(trade_date, hhmmss: str, *, overnight: bool) -> date
     )
 
 
-def fetch_rows() -> list[dict]:
+def exchange_json(action: str, payload: dict, headers: dict) -> dict:
+    for attempt in range(3):
+        try:
+            response = requests.post(f"{API}/{action}", json=payload, headers=headers, timeout=20)
+            response.raise_for_status()
+            data = response.json()
+            if not isinstance(data, dict):
+                raise ValueError("response is not a JSON object")
+            return data
+        except (requests.RequestException, ValueError) as exc:
+            status = exc.response.status_code if isinstance(exc, requests.HTTPError) else None
+            if attempt == 2 or status in {401, 403}:
+                raise RuntimeError(f"TAIFEX {action} failed: {exc}") from exc
+            clock.sleep(2 ** attempt)
+    raise AssertionError("unreachable")
+
+
+def scheduled_market(now: datetime) -> str | None:
+    current = now.time()
+    if current <= time(5, 15):
+        return "1" if is_trading_day(now.date() - timedelta(days=1)) else None
+    if time(8, 45) <= current <= time(14, 5):
+        return "0" if is_trading_day(now.date()) else None
+    if current >= time(15):
+        return "1" if is_trading_day(now.date()) else None
+    return None
+
+
+def fetch_rows(active_market: str) -> list[dict]:
     rows: list[dict] = []
     month_codes = "ABCDEFGHIJKL"
     headers = {"Referer": "https://mis.taifex.com.tw/futures/", "User-Agent": "Mozilla/5.0"}
     for market, suffix in (("0", "F"), ("1", "M")):
-        quote = requests.post(f"{API}/getQuoteList", json={"MarketType": market, "SymbolType": "F", "KindID": "1"}, headers=headers, timeout=45).json()
+        try:
+            quote = exchange_json("getQuoteList", {"MarketType": market, "SymbolType": "F", "KindID": "1"}, headers)
+        except RuntimeError as exc:
+            if market == active_market:
+                raise
+            print(f"Optional other session unavailable: {exc}")
+            continue
         candidates = [q for q in (quote.get("RtData") or {}).get("QuoteList", []) if q.get("SymbolID", "").startswith("TXF") and q.get("SymbolID", "").endswith(f"-{suffix}")]
         candidates.sort(key=lambda q: float(q.get("CTotalVolume") or 0), reverse=True)
         if not candidates:
@@ -57,9 +94,15 @@ def fetch_rows() -> list[dict]:
         year = min(y for y in range(now_year, now_year + 10) if y % 10 == year_digit)
         contract = f"{year}{month:02d}"
         trade_date = datetime.strptime(q["CDate"], "%Y%m%d").date()
-        chart = requests.post(f"{API}/getChartData1M", json={"SymbolID": symbol}, headers=headers, timeout=45).json()
+        try:
+            chart = exchange_json("getChartData1M", {"SymbolID": symbol}, headers)
+        except RuntimeError as exc:
+            if market == active_market:
+                raise
+            print(f"Optional other session unavailable: {exc}")
+            continue
         data = chart.get("RtData") or {}
-        if chart.get("RtCode") != "0":
+        if str(chart.get("RtCode")) != "0":
             continue
         for tick in data.get("Ticks", []):
             hhmmss, o, h, low, c, volume = tick[:6]
@@ -75,8 +118,6 @@ def fetch_rows() -> list[dict]:
                 "volume": volume,
                 "contract_date": contract,
             })
-    if not rows:
-        raise RuntimeError("TAIFEX returned no TX futures minute data")
     return rows
 
 
@@ -330,9 +371,23 @@ async function pollForUpdate(){{try{{const r=await fetch(`txf_hourly_latest.json
 
 
 def main() -> None:
-    rows = fetch_rows()
-    contract, selected = select_contract(rows)
     now = datetime.now(TZ)
+    market = scheduled_market(now)
+    if market is None:
+        print(f"TAIFEX closed at {now.isoformat(timespec='minutes')}; preserving the last completed snapshot.")
+        return
+    rows = fetch_rows(market)
+    active_session = "day" if market == "0" else "night"
+    session_date = now.date() - timedelta(days=now.time() <= time(5, 15))
+    active_rows = [
+        row for row in rows
+        if row["session"] == active_session and row["trade_date"] == session_date.isoformat()
+    ]
+    if not active_rows:
+        print("TAIFEX has not published minute rows for the active session yet.")
+        return
+    contract, _ = select_contract(active_rows)
+    selected = [row for row in rows if row["contract_date"] == contract]
     previous = load_json(LATEST, {})
     seed_bars = previous.get("bars", [])
     existing_history = load_json(HISTORY, [])
@@ -343,6 +398,9 @@ def main() -> None:
         if snapshot_id in known_ids:
             continue
         additions.append(build_snapshot(contract, selected, slot, seed_bars, now))
+    if not additions:
+        print("No new completed TAIFEX checkpoint.")
+        return
     history = merge_history(existing_history, additions)
     if not history:
         raise RuntimeError("No scheduled TXF snapshot is available yet")

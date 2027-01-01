@@ -8,14 +8,16 @@ import statistics
 import re
 import sys
 import time
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time as wall_time, timedelta
 
 import requests
 from bs4 import BeautifulSoup
 
+from taiwan_market_calendar import TAIPEI, is_trading_day, report_date
+
 # ── Section 1: Constants ─────────────────────────────────────────────────────
 
-TODAY = datetime.now().date()
+TODAY = datetime.now(TAIPEI).date()
 OUTPUT_HTML = 'etf_index.html'
 DATA_DIR = 'etf_data'
 LATEST_CACHE = 'etf_latest.json'
@@ -399,9 +401,9 @@ def save_daily_snapshot(data, fetched_at_utc=None):
     print(f"Saved snapshot to {path}")
 
 
-def save_latest_cache(data):
+def save_latest_cache(data, fetched_at=None):
     payload = {
-        "fetched_at": datetime.now().isoformat(timespec='seconds'),
+        "fetched_at": fetched_at or datetime.now(TAIPEI).isoformat(timespec='seconds'),
         "date": TODAY.isoformat(),
         "etfs": data,
     }
@@ -441,12 +443,12 @@ def cleanup_old_snapshots(keep_days=MAX_HISTORY_DAYS):
 
 
 def trading_days_back(d, n):
-    """Return date that is N trading days (Mon–Fri) before d."""
+    """Return the exchange session N trading days before d."""
     out = d
     count = 0
     while count < n:
         out = out - timedelta(days=1)
-        if out.weekday() < 5:
+        if is_trading_day(out):
             count += 1
     return out
 
@@ -458,7 +460,7 @@ def find_snapshot_n_trading_days_back(n):
     # Try exact target then walk back a few days for resilience
     for offset in range(0, 8):
         d = target - timedelta(days=offset)
-        snap = load_snapshot(d.isoformat())
+        snap = load_snapshot(d.isoformat()) if is_trading_day(d) else None
         if snap:
             return snap, d.isoformat()
     return None, None
@@ -472,20 +474,20 @@ def find_oldest_available_snapshot():
         return None, None
     for fname in files:
         date_str = fname[:-5]  # strip .json
-        snap = load_snapshot(date_str)
+        snap = load_snapshot(date_str) if is_trading_day(date.fromisoformat(date_str)) else None
         if snap:
             return snap, date_str
     return None, None
 
 
 def count_trading_days_between(d1_str, d2):
-    """Count trading weekdays strictly after d1_str up to and including d2.
+    """Count exchange sessions strictly after d1_str up to and including d2.
     d1_str: ISO date string, d2: date object."""
     d1 = datetime.strptime(d1_str, '%Y-%m-%d').date()
     count = 0
     cur = d1 + timedelta(days=1)
     while cur <= d2:
-        if cur.weekday() < 5:
+        if is_trading_day(cur):
             count += 1
         cur += timedelta(days=1)
     return count
@@ -1599,8 +1601,11 @@ def build_stock_flow_series(etf_meta, days=FLOW_SERIES_DAYS):
     Reads the on-disk snapshot archive so the chart survives restarts, and keeps
     only stocks that actually traded — a stock nobody touched has nothing to plot.
     """
-    files = sorted(f for f in os.listdir(DATA_DIR) if f.endswith('.json'))
-    dates = [f[:-5] for f in files][-(days + 1):]
+    dates = sorted(
+        f[:-5] for f in os.listdir(DATA_DIR)
+        if re.fullmatch(r'\d{4}-\d{2}-\d{2}\.json', f)
+        and date.fromisoformat(f[:-5]) <= TODAY and is_trading_day(date.fromisoformat(f[:-5]))
+    )[-(days + 1):]
     if len(dates) < 2:
         return {'dates': [], 'base': [], 'hd': None, 'etfs': {}, 'stocks': {}}
 
@@ -2812,7 +2817,7 @@ def _gen_flow_series_tab(series):
     payload = json.dumps(series, ensure_ascii=False, separators=(',', ':'))
 
     return f"""<div class="fl-note">
-  一列 = 一檔股票，直接給結論：<b>今天 ({today}) 被 ETF 買了多少、賣了多少</b>，對比前一交易日 {base}。<br/>
+  一列 = 一檔股票，顯示 <b>{today} 的 ETF 揭露持股增減</b>，對比 {base} 的快照。<br/>
   金額 = 張數變化 × 該股均價，只反映真正的持股增減，不受基金規模或股價漲跌影響。
   正數（紅色）= 買進，負數（綠色）= 賣出。<br/>
   想找連續被買的股票，<b>點「近 {min(5, len(series['dates']))} 日累計」或「近 {min(20, len(series['dates']))} 日累計」的表頭排序</b>即可；
@@ -2871,13 +2876,13 @@ def _gen_etf_today_table(stock_view, today_data, snap_1d_date):
     rows.sort(key=lambda r: -(today_data.get(r[0], {}).get('aum_billion') or 0))
 
     html = ('<div class="ov-card" style="margin-bottom:20px">'
-            '<h4 style="color:#0f172a">▣ 各檔 ETF 今天在買什麼、賣什麼'
-            f'<span class="ov-date">籌碼日 {TODAY.isoformat()}'
+            '<h4 style="color:#0f172a">▣ 各檔 ETF 揭露持股增減'
+            f'<span class="ov-date">資料日 {TODAY.isoformat()}'
             f'<span class="ov-date-b">對比 {snap_1d_date}</span></span></h4>'
             '<div class="ov-sub">依基金規模排序，預設顯示前 3 大動作，點「+N 檔」看其餘；'
             '金額為該 ETF 當日持倉市值變化</div>'
             '<table class="etf-today"><tr><th>ETF</th><th class="num">規模<br/>(億)</th>'
-            '<th class="num">今日淨額</th><th>買最多</th><th>賣最多</th></tr>')
+            '<th class="num">變動淨額</th><th>增加最多</th><th>減少最多</th></tr>')
     for code, e, net in rows:
         etf = today_data.get(code, {})
         aum = etf.get('aum_billion')
@@ -3369,23 +3374,23 @@ def generate_etf_html(today_data_tw, stock_view, fund_view, collective, snap_1d_
 <style>{CSS}</style></head><body>
 <div class="hdr">
   <h1>主動式 ETF 資金流向監測</h1>
-  <div class="sub">更新：{TODAY.isoformat()}｜1 日比較基準：{snap_1d_str}｜{snap_5d_label}比較基準：{snap_5d_str}<a class="nav-link" href="index.html">→ 可轉債儀表板</a></div>
+  <div class="sub">最近持股資料日：{TODAY.isoformat()}｜1 日比較基準：{snap_1d_str}｜{snap_5d_label}比較基準：{snap_5d_str}<a class="nav-link" href="index.html">→ 可轉債儀表板</a></div>
 </div>
 {stats}
 <div class="tabs">
   <div class="tab active" onclick="showTab('tf',this)">個股資金流</div>
-  <div class="tab" onclick="showTab('t0',this)">今日重點</div>
+  <div class="tab" onclick="showTab('t0',this)">本期重點</div>
   <div class="tab" onclick="showTab('t2',this)">看 ETF</div>
   <div class="tab" onclick="showTab('t3',this)">多家同步</div>
   <div class="tab" onclick="showTab('t4',this)">完整持股</div>
 </div>
 <div id="tf" class="pane active">
-  <div class="ttl">個股資金流：今天 ETF 買了誰、賣了誰</div>
+  <div class="ttl">個股資金流：最新揭露持股增減</div>
   {tab_flow}
 </div>
 <div id="t0" class="pane">
-  <div class="ttl">今日重點</div>
-  <div class="desc">一分鐘看完今天主動式 ETF 的動向。</div>
+  <div class="ttl">本期重點</div>
+  <div class="desc">截至 {TODAY.isoformat()} 的持股快照。休市日沿用最近交易日，個別基金資料依揭露進度更新。</div>
   {tab_overview}
 </div>
 <div id="t2" class="pane">
@@ -3394,7 +3399,7 @@ def generate_etf_html(today_data_tw, stock_view, fund_view, collective, snap_1d_
   {tab_fund}
 </div>
 <div id="t3" class="pane">
-  <div class="ttl">多家同步：≥ 2 檔大型 ETF 今天做了同一件事</div>
+  <div class="ttl">多家同步：至少 2 檔大型 ETF 持股同方向變動</div>
   <div class="desc">只看規模 ≥ {BIG_ETF_AUM_THRESHOLD} 億的大型 ETF。多家機構同一天同方向動作，是相對強烈的共識訊號。</div>
   {tab_collective}
 </div>
@@ -3412,6 +3417,10 @@ def generate_etf_html(today_data_tw, stock_view, fund_view, collective, snap_1d_
 # ── Section 7: Main ──────────────────────────────────────────────────────────
 
 def main():
+    global TODAY
+    now = datetime.now(TAIPEI)
+    TODAY = report_date(wall_time(20), now)
+    can_fetch_today = TODAY == now.date()
     config = load_config()
     etf_list = config['etfs']
     print(f"=== 主動式 ETF 資金流向監測 ({TODAY.isoformat()}) ===")
@@ -3425,10 +3434,13 @@ def main():
     # snapshot, reuse it instead of re-hammering upstream. Retries still kick
     # in if coverage is partial.
     cached_today = load_snapshot(TODAY.isoformat())
-    force = os.environ.get('FORCE_REFETCH') == 'true'
+    force = can_fetch_today and os.environ.get('FORCE_REFETCH') == 'true'
     if force:
         print("↻ FORCE_REFETCH — 忽略既有快照，重新抓取")
-    reused = not force and snapshot_is_complete(cached_today, etf_list)
+    if not can_fetch_today and not cached_today:
+        print(f"Latest report date {TODAY} has no local snapshot; preserving the published dashboard.")
+        return
+    reused = bool(cached_today) and (not can_fetch_today or (not force and snapshot_is_complete(cached_today, etf_list)))
     if reused:
         print(f"✓ Today's snapshot already complete ({len(cached_today['etfs'])} ETFs) — reusing, skipping fetch")
         today_data = cached_today['etfs']
@@ -3439,6 +3451,15 @@ def main():
         retry_failed_etfs(today_data, etf_list)
         refetch_stale_etfs(today_data, etf_list)
 
+    if not reused and not any(
+        is_tw_only_ok(fund) and fund.get('data_date') == TODAY.isoformat()
+        for fund in today_data.values()
+    ):
+        if all(fund.get('status') == 'error' for fund in today_data.values()):
+            raise RuntimeError("All ETF data requests failed; preserved the last verified snapshot.")
+        print(f"ETF disclosures for {TODAY} are not available yet; preserved the last verified snapshot.")
+        return
+
     stale = stale_etfs(today_data)
     tw_n = sum(1 for e in today_data.values() if is_tw_only_ok(e))
     print(f"\n資料日期檢查：純台股 {tw_n} 檔中有 {len(stale)} 檔落後於 {TODAY.isoformat()}")
@@ -3446,14 +3467,17 @@ def main():
         print(f"::warning::這些 ETF 仍是舊資料: {stale}")
 
     # Persist all 20 ETFs (data collection unaffected by analysis universe)
-    save_daily_snapshot(today_data,
-                        cached_today.get('fetched_at_utc') if reused else None)
-    save_latest_cache(today_data)
-    cleanup_old_snapshots()
+    if not reused:
+        save_daily_snapshot(today_data)
+        cleanup_old_snapshots()
+    latest_cache = load_latest_cache()
+    if not reused or not latest_cache or latest_cache.get('date') != TODAY.isoformat():
+        save_latest_cache(today_data, cached_today.get('fetched_at') if reused else None)
 
     # Update historical first-seen registry (also from full data)
-    first_seen = update_first_seen(today_data, first_seen)
-    save_first_seen(first_seen, baseline_date)
+    if not reused:
+        first_seen = update_first_seen(today_data, first_seen)
+        save_first_seen(first_seen, baseline_date)
 
     # Health (from full data)
     health = build_health_report(today_data, None)
@@ -3475,10 +3499,9 @@ def main():
     snap_5d_label = '5 日'
     if snap_5d_full is None:
         snap_5d_full, snap_5d_date = find_oldest_available_snapshot()
-        if snap_5d_date:
-            actual_days = count_trading_days_between(snap_5d_date, TODAY)
-            snap_5d_label = f'{actual_days} 日'
-            print(f"  ↳ 未找到 T-5 快照，改用最舊快照 {snap_5d_date}（實際 {actual_days} 個交易日）")
+    if snap_5d_date:
+        actual_days = count_trading_days_between(snap_5d_date, TODAY)
+        snap_5d_label = f'{actual_days} 日'
 
     snap_1d = filter_universe_snapshot(snap_1d_full, universe_codes)
     snap_5d = filter_universe_snapshot(snap_5d_full, universe_codes)

@@ -14,6 +14,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
       - name: Confirm a scheduled update was triggered
         env:
           GH_TOKEN: ${{ github.token }}
@@ -32,25 +36,22 @@ jobs:
       - name: Confirm public data advanced
         run: |
           curl --fail --silent --show-error --location \
-            https://tetsu811.github.io/cb-dashboard/margin_strategy_latest.json \
+            https://tetsu811.com/investment-tools/dashboard/margin_strategy_latest.json \
             --output margin.json
           curl --fail --silent --show-error --location \
-            https://tetsu811.github.io/cb-dashboard/market_breadth_latest.json \
+            https://tetsu811.com/investment-tools/dashboard/market_breadth_latest.json \
             --output breadth.json
           python - <<'PY'
           import json
-          from datetime import datetime, timedelta
-          from zoneinfo import ZoneInfo
+          from datetime import time
+          from taiwan_market_calendar import report_date
 
-          now = datetime.now(ZoneInfo('Asia/Taipei'))
-          expected = now.date() - timedelta(days=1)
-          while expected.weekday() >= 5:
-              expected -= timedelta(days=1)
+          expected = report_date(time(18)).isoformat()
           dates = {
               'margin': json.load(open('margin.json'))['as_of'],
               'breadth': json.load(open('breadth.json'))['as_of'],
           }
           print(f'expected={expected} public={dates}')
-          if any(value != expected.isoformat() for value in dates.values()):
+          if len(set(dates.values())) != 1 or any(value < expected for value in dates.values()):
               raise SystemExit('Public margin data did not advance to the expected trading date')
           PY

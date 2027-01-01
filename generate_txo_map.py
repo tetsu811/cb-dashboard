@@ -14,6 +14,8 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
+from taiwan_market_calendar import report_date
+
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "txo_map.html"
@@ -185,20 +187,38 @@ def download_rows(dataset: str, data_id: str, trade_date: date) -> list[dict]:
 def fallback_rows(dataset: str, data_id: str, trade_date: date) -> list[dict]:
     for fetcher in (download_rows, report_rows):
         try:
-            rows = fetcher(dataset, data_id, trade_date)
+            rows = [
+                row for row in fetcher(dataset, data_id, trade_date)
+                if row["date"] == trade_date.isoformat() and row["trading_session"] == "position"
+            ]
             if rows:
                 return rows
-        except requests.RequestException as exc:
+        except (requests.RequestException, ValueError) as exc:
             print(f"  [{fetcher.__name__}] {data_id} {trade_date}: {exc}")
     return []
 
 
 def expected_report_date() -> date:
-    now = datetime.now(TZ)
-    candidate = now.date() if now.time() >= time(16, 30) else now.date() - timedelta(days=1)
-    while candidate.weekday() >= 5:
-        candidate -= timedelta(days=1)
-    return candidate
+    return report_date(time(16, 30))
+
+
+def official_session_rows(dataset: str, product: str, expected: date) -> list[dict]:
+    def select_session(rows):
+        return [
+            row for row in rows
+            if row["date"] == expected.isoformat() and row["trading_session"] == "position"
+        ]
+
+    try:
+        rows = select_session(api_rows(dataset, product, expected, expected))
+        if rows:
+            return rows
+    except (requests.RequestException, ValueError) as exc:
+        print(f"  [OpenAPI] {product} {expected}: {exc}")
+    rows = select_session(fallback_rows(dataset, product, expected))
+    if rows:
+        return rows
+    raise RuntimeError(f"TAIFEX has no verified regular-session {product} data for {expected}.")
 
 
 def snapshot_rows() -> list[dict]:
@@ -425,25 +445,10 @@ def make_contract(rows: list[dict], contract: str, spot: float, option_day: date
     }
 
 
-def build() -> dict:
-    today = datetime.now(TZ).date()
-    start = today - timedelta(days=10)
-    options = api_rows("TaiwanOptionDaily", "TXO", start, today + timedelta(days=1))
-    expected = expected_report_date()
-    if not options or max(str(r["date"]) for r in options) < expected.isoformat():
-        fallback = fallback_rows("TaiwanOptionDaily", "TXO", expected)
-        if fallback:
-            options = fallback
-    if not options:
-        raise RuntimeError("TAIFEX returned no TXO daily rows")
-    option_date = max(str(r["date"]) for r in options)
-    option_day = date.fromisoformat(option_date)
-    options = [r for r in options if r.get("date") == option_date]
-    futures = api_rows("TaiwanFuturesDaily", "TX", start, today + timedelta(days=1))
-    if not futures or max(str(r["date"]) for r in futures) < option_date:
-        fallback = fallback_rows("TaiwanFuturesDaily", "TX", option_day)
-        if fallback:
-            futures = fallback
+def build(option_day: date) -> dict:
+    option_date = option_day.isoformat()
+    options = official_session_rows("TaiwanOptionDaily", "TXO", option_day)
+    futures = official_session_rows("TaiwanFuturesDaily", "TX", option_day)
     spot, futures_contract = current_price(futures, option_date)
     snapshots = snapshot_rows()
     _, quote_time = live_price(snapshots)
@@ -503,6 +508,11 @@ setInterval(pollForUpdate,60000);pollForUpdate();</script></body></html>'''.repl
 
 
 if __name__ == "__main__":
-    result = build()
-    render(result)
-    print(f"wrote {OUTPUT.name}: {result['as_of']} / {len(result['contracts'])} contracts")
+    expected = expected_report_date()
+    previous = json.loads(LATEST.read_text(encoding="utf-8")) if LATEST.exists() else {}
+    if OUTPUT.exists() and previous.get("as_of", "") >= expected.isoformat():
+        print(f"Latest completed TAIFEX session already published: {previous['as_of']}")
+    else:
+        result = build(expected)
+        render(result)
+        print(f"wrote {OUTPUT.name}: {result['as_of']} / {len(result['contracts'])} contracts")

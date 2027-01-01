@@ -43,14 +43,22 @@ jobs:
         run: pip install requests beautifulsoup4 lxml
 
       - name: Generate ETF dashboard
+        id: dashboard
         env:
           FORCE_REFETCH: ${{ inputs.force_refetch }}
-        run: python generate_etf.py
+        run: |
+          python generate_etf.py
+          if test -s etf_card.png && git diff --quiet -- etf_card.html; then
+            echo "render_card=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "render_card=true" >> "$GITHUB_OUTPUT"
+          fi
 
       # Card is rendered here rather than in Python so the PNG comes from a real
       # browser — same engine that renders the dashboard, so no second layout
       # engine to keep in sync. Noto CJK is required or every glyph is a box.
       - name: Render daily card to PNG
+        if: steps.dashboard.outputs.render_card == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-noto-cjk

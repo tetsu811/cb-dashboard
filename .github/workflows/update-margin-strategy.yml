@@ -21,34 +21,70 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install requests
+      - name: Check official margin publication
+        id: source
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from datetime import time
+
+          import requests
+          from taiwan_market_calendar import report_date
+
+          target = report_date(time(18))
+          expected = target.isoformat()
+          dates = {
+              name: json.load(open(name))['as_of']
+              for name in ('margin_strategy_latest.json', 'market_breadth_latest.json')
+          }
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'expected={expected}', file=output)
+              if all(value >= expected for value in dates.values()) and len(set(dates.values())) == 1:
+                  print(f'Already current for the last expected session {expected}: {dates}')
+                  print('generate=false\nverify=true', file=output)
+              else:
+                  response = requests.get(
+                      'https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN',
+                      params={'date': target.strftime('%Y%m%d'), 'selectType': 'STOCK', 'response': 'json'},
+                      timeout=35,
+                  )
+                  response.raise_for_status()
+                  official = response.json()
+                  ready = (official.get('stat') == 'OK' and str(official.get('date')) == target.strftime('%Y%m%d')
+                           and any(table.get('data') for table in official.get('tables', [])))
+                  print(f'Target {expected}; official margin report available: {ready}; repository dates: {dates}')
+                  print(f'generate={str(ready).lower()}\nverify={str(ready).lower()}', file=output)
+          PY
       - name: Generate latest margin data
+        if: steps.source.outputs.generate == 'true'
         run: python generate_margin_strategy.py
       - name: Generate latest legacy market breadth data
+        if: steps.source.outputs.generate == 'true'
         run: |
           test -f generate_market_breadth.py
           python generate_market_breadth.py
       - name: Check expected Taiwan trading date
+        if: steps.source.outputs.generate == 'true'
+        env:
+          EXPECTED_DATE: ${{ steps.source.outputs.expected }}
         run: |
           python - <<'PY'
           import json
-          from datetime import datetime, timedelta
-          from zoneinfo import ZoneInfo
+          import os
 
-          now = datetime.now(ZoneInfo('Asia/Taipei'))
-          expected = now.date() if now.hour >= 18 else now.date() - timedelta(days=1)
-          while expected.weekday() >= 5:
-              expected -= timedelta(days=1)
+          expected = os.environ['EXPECTED_DATE']
           dates = {
               'margin_strategy_latest.json': json.load(open('margin_strategy_latest.json'))['as_of'],
               'market_breadth_latest.json': json.load(open('market_breadth_latest.json'))['as_of'],
           }
-          print(f'Taipei time={now.isoformat(timespec="seconds")} expected={expected} actual={dates}')
-          stale = [name for name, value in dates.items() if value != expected.isoformat()]
-          if stale:
-              raise SystemExit(f'Official data has not advanced to {expected}: {stale}')
+          print(f'Expected at least {expected}; generated {dates}')
+          if len(set(dates.values())) != 1 or any(value < expected for value in dates.values()):
+              raise SystemExit(f'Margin and market breadth must share a current trading date: {dates}')
           PY
       - name: Check whether official data advanced
         id: changes
+        if: steps.source.outputs.generate == 'true'
         run: |
           if git diff --quiet -- margin_strategy_latest.json margin_history_*.json market_breadth_latest.json; then
             echo "updated=false" >> "$GITHUB_OUTPUT"
@@ -66,6 +102,7 @@ jobs:
           git pull --rebase --autostash origin main
           git push
       - name: Verify public data date
+        if: steps.source.outputs.verify == 'true'
         run: |
-          python verify_margin_publish.py --url https://tetsu811.github.io/cb-dashboard/margin_strategy_latest.json
-          python verify_margin_publish.py --url https://tetsu811.github.io/cb-dashboard/market_breadth_latest.json
+          python verify_margin_publish.py --url https://tetsu811.com/investment-tools/dashboard/margin_strategy_latest.json
+          python verify_margin_publish.py --local market_breadth_latest.json --url https://tetsu811.com/investment-tools/dashboard/market_breadth_latest.json
