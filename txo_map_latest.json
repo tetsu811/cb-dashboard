@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-31",
-  "generated_at": "2027-01-01T05:27+08:00",
+  "generated_at": "2027-01-02T01:01+08:00",
   "quote_time": null,
   "spot": 38870,
   "futures_contract": "202701",
@@ -8,20 +8,20 @@
     {
       "contract": "202701F1",
       "label": "週五選 1",
-      "expiry": "2027-01-01",
-      "days": 1,
+      "expiry": "2027-01-04",
+      "days": 4,
       "call_wall": 37900,
       "put_wall": 38000,
-      "gamma_flip": 38354,
+      "gamma_flip": 38353,
       "oi_pcr": 0.478,
       "volume_pcr": 1.276,
       "expected_move": 801,
-      "net_dex": 2679664304,
-      "gross_dex": 16613388540,
-      "delta_bias": 16.1,
-      "net_gex": 1855302546,
-      "gross_gex": 6708836104,
-      "gamma_bias": 27.7,
+      "net_dex": 2655671389,
+      "gross_dex": 16550516252,
+      "delta_bias": 16.0,
+      "net_gex": 1884077252,
+      "gross_gex": 6716263513,
+      "gamma_bias": 28.1,
       "structure_state": "站上 Call Wall",
       "structure_copy": "價格高於最大 Call 未平倉履約價，觀察牆位能否轉為支撐。",
       "volatility_state": "較偏震盪收斂",
@@ -38,11 +38,11 @@
           "call_vol": 0,
           "put_vol": 554,
           "call_gamma": 0.0,
-          "put_gamma": 10529874.29,
+          "put_gamma": 10493607.78,
           "call_delta": 0.0,
-          "put_delta": -16483180.04,
-          "net_gamma": -10529874.29,
-          "net_delta": -16483180.04
+          "put_delta": -16453881.6,
+          "net_gamma": -10493607.78,
+          "net_delta": -16453881.6
         },
         {
           "strike": 37150.0,
@@ -51,11 +51,11 @@
           "call_vol": 0,
           "put_vol": 503,
           "call_gamma": 0.0,
-          "put_gamma": 5024339.43,
+          "put_gamma": 5006587.04,
           "call_delta": 0.0,
-          "put_delta": -7720732.85,
-          "net_gamma": -5024339.43,
-          "net_delta": -7720732.85
+          "put_delta": -7706651.44,
+          "net_gamma": -5006587.04,
+          "net_delta": -7706651.44
         },
         {
           "strike": 37200.0,
@@ -64,11 +64,11 @@
           "call_vol": 1,
           "put_vol": 998,
           "call_gamma": 0.0,
-          "put_gamma": 16459797.41,
+          "put_gamma": 16401575.78,
           "call_delta": 0.0,
-          "put_delta": -26839828.54,
-          "net_gamma": -16459797.41,
-          "net_delta": -26839828.54
+          "put_delta": -26790680.43,
+          "net_gamma": -16401575.78,
+          "net_delta": -26790680.43
         },
         {
           "strike": 37250.0,
@@ -77,11 +77,11 @@
           "call_vol": 0,
           "put_vol": 842,
           "call_gamma": 0.0,
-          "put_gamma": 14560596.64,
+          "put_gamma": 14507955.64,
           "call_delta": 0.0,
-          "put_delta": -23635778.58,
-          "net_gamma": -14560596.64,
-          "net_delta": -23635778.58
+          "put_delta": -23591507.51,
+          "net_gamma": -14507955.64,
+          "net_delta": -23591507.51
         },
         {
           "strike": 37300.0,
@@ -90,11 +90,11 @@
           "call_vol": 5,
           "put_vol": 1296,
           "call_gamma": 0.0,
-          "put_gamma": 42699068.86,
+          "put_gamma": 42543788.29,
           "call_delta": 0.0,
-          "put_delta": -72390179.93,
-          "net_gamma": -42699068.86,
-          "net_delta": -72390179.93
+          "put_delta": -72253433.56,
+          "net_gamma": -42543788.29,
+          "net_delta": -72253433.56
         },
         {
           "strike": 37350.0,
@@ -103,11 +103,11 @@
           "call_vol": 0,
           "put_vol": 701,
           "call_gamma": 0.0,
-          "put_gamma": 8400414.36,
+          "put_gamma": 8369098.11,
           "call_delta": 0.0,
-          "put_delta": -14087614.35,
-          "net_gamma": -8400414.36,
-          "net_delta": -14087614.35
+          "put_delta": -14060316.28,
+          "net_gamma": -8369098.11,
+          "net_delta": -14060316.28
         },
         {
           "strike": 37400.0,
@@ -116,11 +116,11 @@
           "call_vol": 0,
           "put_vol": 1233,
           "call_gamma": 0.0,
-          "put_gamma": 34064257.54,
+          "put_gamma": 33935114.26,
           "call_delta": 0.0,
-          "put_delta": -57875010.1,
-          "net_gamma": -34064257.54,
-          "net_delta": -57875010.1
+          "put_delta": -57760773.57,
+          "net_gamma": -33935114.26,
+          "net_delta": -57760773.57
         },
         {
           "strike": 37450.0,
@@ -129,11 +129,11 @@
           "call_vol": 5,
           "put_vol": 825,
           "call_gamma": 0.0,
-          "put_gamma": 11734203.12,
+          "put_gamma": 11689045.44,
           "call_delta": 0.0,
-          "put_delta": -20313125.02,
-          "net_gamma": -11734203.12,
-          "net_delta": -20313125.02
+          "put_delta": -20272344.42,
+          "net_gamma": -11689045.44,
+          "net_delta": -20272344.42
         },
         {
           "strike": 37500.0,
@@ -142,11 +142,11 @@
           "call_vol": 2,
           "put_vol": 2895,
           "call_gamma": 0.0,
-          "put_gamma": 108726103.46,
+          "put_gamma": 108303193.6,
           "call_delta": 0.0,
-          "put_delta": -194023160.95,
-          "net_gamma": -108726103.46,
-          "net_delta": -194023160.95
+          "put_delta": -193628440.05,
+          "net_gamma": -108303193.6,
+          "net_delta": -193628440.05
         },
         {
           "strike": 37550.0,
@@ -155,11 +155,11 @@
           "call_vol": 6,
           "put_vol": 778,
           "call_gamma": 0.0,
-          "put_gamma": 14900115.17,
+          "put_gamma": 14841151.99,
           "call_delta": 0.0,
-          "put_delta": -26953318.59,
-          "net_gamma": -14900115.17,
-          "net_delta": -26953318.59
+          "put_delta": -26897420.2,
+          "net_gamma": -14841151.99,
+          "net_delta": -26897420.2
         },
         {
           "strike": 37600.0,
@@ -168,11 +168,11 @@
           "call_vol": 10,
           "put_vol": 1280,
           "call_gamma": 0.0,
-          "put_gamma": 31911269.4,
+          "put_gamma": 31783320.72,
           "call_delta": 0.0,
-          "put_delta": -59149446.55,
-          "net_gamma": -31911269.4,
-          "net_delta": -59149446.55
+          "put_delta": -59024829.71,
+          "net_gamma": -31783320.72,
+          "net_delta": -59024829.71
         },
         {
           "strike": 37650.0,
@@ -181,11 +181,11 @@
           "call_vol": 0,
           "put_vol": 952,
           "call_gamma": 0.0,
-          "put_gamma": 13000430.93,
+          "put_gamma": 12947682.83,
           "call_delta": 0.0,
-          "put_delta": -24767397.51,
-          "net_gamma": -13000430.93,
-          "net_delta": -24767397.51
+          "put_delta": -24714438.88,
+          "net_gamma": -12947682.83,
+          "net_delta": -24714438.88
         },
         {
           "strike": 37700.0,
@@ -194,11 +194,11 @@
           "call_vol": 26,
           "put_vol": 1401,
           "call_gamma": 0.0,
-          "put_gamma": 47650692.86,
+          "put_gamma": 47454323.72,
           "call_delta": 0.0,
-          "put_delta": -92510844.29,
-          "net_gamma": -47650692.86,
-          "net_delta": -92510844.29
+          "put_delta": -92309389.94,
+          "net_gamma": -47454323.72,
+          "net_delta": -92309389.94
         },
         {
           "strike": 37750.0,
@@ -207,11 +207,11 @@
           "call_vol": 23,
           "put_vol": 1151,
           "call_gamma": 0.0,
-          "put_gamma": 15650743.18,
+          "put_gamma": 15585622.43,
           "call_delta": 0.0,
-          "put_delta": -31389048.1,
-          "net_gamma": -15650743.18,
-          "net_delta": -31389048.1
+          "put_delta": -31319787.03,
+          "net_gamma": -15585622.43,
+          "net_delta": -31319787.03
         },
         {
           "strike": 37800.0,
@@ -220,11 +220,11 @@
           "call_vol": 27,
           "put_vol": 1848,
           "call_gamma": 0.0,
-          "put_gamma": 64049798.58,
+          "put_gamma": 63777860.05,
           "call_delta": 0.0,
-          "put_delta": -129659796.1,
-          "net_gamma": -64049798.58,
-          "net_delta": -129659796.1
+          "put_delta": -129367107.69,
+          "net_gamma": -63777860.05,
+          "net_delta": -129367107.69
         },
         {
           "strike": 37850.0,
@@ -233,11 +233,11 @@
           "call_vol": 37,
           "put_vol": 1243,
           "call_gamma": 0.0,
-          "put_gamma": 23664846.66,
+          "put_gamma": 23563833.25,
           "call_delta": 0.0,
-          "put_delta": -49927823.93,
-          "net_gamma": -23664846.66,
-          "net_delta": -49927823.93
+          "put_delta": -49814006.2,
+          "net_gamma": -23563833.25,
+          "net_delta": -49814006.2
         },
         {
           "strike": 37900.0,
@@ -246,11 +246,11 @@
           "call_vol": 145,
           "put_vol": 1762,
           "call_gamma": 0.0,
-          "put_gamma": 68579165.57,
+          "put_gamma": 68280480.77,
           "call_delta": 0.0,
-          "put_delta": -146212016.37,
-          "net_gamma": -68579165.57,
-          "net_delta": -146212016.37
+          "put_delta": -145870884.54,
+          "net_gamma": -68280480.77,
+          "net_delta": -145870884.54
         },
         {
           "strike": 37950.0,
@@ -259,11 +259,11 @@
           "call_vol": 56,
           "put_vol": 1261,
           "call_gamma": 0.0,
-          "put_gamma": 41152115.97,
+          "put_gamma": 40971828.99,
           "call_delta": 0.0,
-          "put_delta": -91253497.5,
-          "net_gamma": -41152115.97,
-          "net_delta": -91253497.5
+          "put_delta": -91038280.48,
+          "net_gamma": -40971828.99,
+          "net_delta": -91038280.48
         },
         {
           "strike": 38000.0,
@@ -272,11 +272,11 @@
           "call_vol": 207,
           "put_vol": 5339,
           "call_gamma": 0.0,
-          "put_gamma": 229359607.55,
+          "put_gamma": 228340881.52,
           "call_delta": 0.0,
-          "put_delta": -520719372.32,
-          "net_gamma": -229359607.55,
-          "net_delta": -520719372.32
+          "put_delta": -519468900.4,
+          "net_gamma": -228340881.52,
+          "net_delta": -519468900.4
         },
         {
           "strike": 38050.0,
@@ -285,11 +285,11 @@
           "call_vol": 57,
           "put_vol": 1338,
           "call_gamma": 0.0,
-          "put_gamma": 21324767.57,
+          "put_gamma": 21228626.1,
           "call_delta": 0.0,
-          "put_delta": -49466038.99,
-          "net_gamma": -21324767.57,
-          "net_delta": -49466038.99
+          "put_delta": -49344919.54,
+          "net_gamma": -21228626.1,
+          "net_delta": -49344919.54
         },
         {
           "strike": 38100.0,
@@ -298,11 +298,11 @@
           "call_vol": 78,
           "put_vol": 1530,
           "call_gamma": 0.0,
-          "put_gamma": 35785512.74,
+          "put_gamma": 35623602.42,
           "call_delta": 0.0,
-          "put_delta": -86551395.88,
-          "net_gamma": -35785512.74,
-          "net_delta": -86551395.88
+          "put_delta": -86337421.78,
+          "net_gamma": -35623602.42,
+          "net_delta": -86337421.78
         },
         {
           "strike": 38150.0,
@@ -310,12 +310,12 @@
           "put_oi": 133,
           "call_vol": 80,
           "put_vol": 1153,
-          "call_gamma": 5615727.29,
-          "put_gamma": 27977458.59,
-          "call_delta": 91004003.46,
-          "put_delta": -67633011.83,
-          "net_gamma": -22361731.29,
-          "net_delta": 23370991.63
+          "call_gamma": 0.0,
+          "put_gamma": 27847313.88,
+          "call_delta": 0.0,
+          "put_delta": -67460451.19,
+          "net_gamma": -27847313.88,
+          "net_delta": -67460451.19
         },
         {
           "strike": 38200.0,
@@ -323,12 +323,12 @@
           "put_oi": 328,
           "call_vol": 137,
           "put_vol": 1516,
-          "call_gamma": 22641027.68,
-          "put_gamma": 70388401.11,
-          "call_delta": 161737716.21,
-          "put_delta": -177192215.13,
-          "net_gamma": -47747373.43,
-          "net_delta": -15454498.92
+          "call_gamma": 21439079.93,
+          "put_gamma": 70059698.32,
+          "call_delta": 164020830.64,
+          "put_delta": -176735278.23,
+          "net_gamma": -48620618.4,
+          "net_delta": -12714447.58
         },
         {
           "strike": 38250.0,
@@ -336,12 +336,12 @@
           "put_oi": 93,
           "call_vol": 142,
           "put_vol": 857,
-          "call_gamma": 20335367.7,
-          "put_gamma": 20407242.54,
-          "call_delta": 119579180.64,
-          "put_delta": -52979402.97,
-          "net_gamma": -71874.84,
-          "net_delta": 66599777.67
+          "call_gamma": 19948899.84,
+          "put_gamma": 20311052.36,
+          "call_delta": 120960843.58,
+          "put_delta": -52840589.34,
+          "net_gamma": -362152.52,
+          "net_delta": 68120254.24
         },
         {
           "strike": 38300.0,
@@ -349,12 +349,12 @@
           "put_oi": 453,
           "call_vol": 136,
           "put_vol": 1604,
-          "call_gamma": 16673810.17,
-          "put_gamma": 101389025.15,
-          "call_delta": 85857405.27,
-          "put_delta": -271696978.08,
-          "net_gamma": -84715214.98,
-          "net_delta": -185839572.81
+          "call_gamma": 16561007.38,
+          "put_gamma": 100907067.58,
+          "call_delta": 86727415.52,
+          "put_delta": -270973898.01,
+          "net_gamma": -84346060.2,
+          "net_delta": -184246482.49
         },
         {
           "strike": 38350.0,
@@ -362,12 +362,12 @@
           "put_oi": 100,
           "call_vol": 96,
           "put_vol": 1007,
-          "call_gamma": 13368145.18,
-          "put_gamma": 23208519.62,
-          "call_delta": 61936156.41,
-          "put_delta": -62332758.66,
-          "net_gamma": -9840374.44,
-          "net_delta": -396602.25
+          "call_gamma": 13369179.99,
+          "put_gamma": 23095062.82,
+          "call_delta": 62483031.24,
+          "put_delta": -62161182.82,
+          "net_gamma": -9725882.83,
+          "net_delta": 321848.43
         },
         {
           "strike": 38400.0,
@@ -375,12 +375,12 @@
           "put_oi": 333,
           "call_vol": 155,
           "put_vol": 1428,
-          "call_gamma": 44056738.61,
-          "put_gamma": 76677214.82,
-          "call_delta": 186831519.71,
-          "put_delta": -220692124.05,
-          "net_gamma": -32620476.22,
-          "net_delta": -33860604.35
+          "call_gamma": 44186605.99,
+          "put_gamma": 76308975.51,
+          "call_delta": 188371352.17,
+          "put_delta": -220088891.45,
+          "net_gamma": -32122369.52,
+          "net_delta": -31717539.28
         },
         {
           "strike": 38450.0,
@@ -388,12 +388,12 @@
           "put_oi": 179,
           "call_vol": 139,
           "put_vol": 830,
-          "call_gamma": 13469401.35,
-          "put_gamma": 41733837.32,
-          "call_delta": 53827300.93,
-          "put_delta": -124230956.83,
-          "net_gamma": -28264435.97,
-          "net_delta": -70403655.89
+          "call_gamma": 13539022.01,
+          "put_gamma": 41532259.35,
+          "call_delta": 54210847.73,
+          "put_delta": -123886347.37,
+          "net_gamma": -27993237.35,
+          "net_delta": -69675499.64
         },
         {
           "strike": 38500.0,
@@ -401,12 +401,12 @@
           "put_oi": 1129,
           "call_vol": 472,
           "put_vol": 3502,
-          "call_gamma": 610789652.41,
-          "put_gamma": 267493220.96,
-          "call_delta": 2289077545.48,
-          "put_delta": -817573061.63,
-          "net_gamma": 343296431.45,
-          "net_delta": 1471504483.85
+          "call_gamma": 614527846.11,
+          "put_gamma": 266187322.08,
+          "call_delta": 2304378573.02,
+          "put_delta": -815259604.91,
+          "net_gamma": 348340524.03,
+          "net_delta": 1489118968.1
         },
         {
           "strike": 38550.0,
@@ -414,12 +414,12 @@
           "put_oi": 121,
           "call_vol": 157,
           "put_vol": 840,
-          "call_gamma": 23074244.71,
-          "put_gamma": 28897161.28,
-          "call_delta": 80276624.9,
-          "put_delta": -91484308.73,
-          "net_gamma": -5822916.58,
-          "net_delta": -11207683.83
+          "call_gamma": 23231470.27,
+          "put_gamma": 28755571.14,
+          "call_delta": 80800182.33,
+          "put_delta": -91221746.9,
+          "net_gamma": -5524100.88,
+          "net_delta": -10421564.58
         },
         {
           "strike": 38600.0,
@@ -427,12 +427,12 @@
           "put_oi": 236,
           "call_vol": 468,
           "put_vol": 1399,
-          "call_gamma": 51412828.19,
-          "put_gamma": 56798628.26,
-          "call_delta": 169028003.87,
-          "put_delta": -185900295.07,
-          "net_gamma": -5385800.06,
-          "net_delta": -16872291.2
+          "call_gamma": 51785009.79,
+          "put_gamma": 56519076.19,
+          "call_delta": 170070401.0,
+          "put_delta": -185358318.88,
+          "net_gamma": -4734066.4,
+          "net_delta": -15287917.88
         },
         {
           "strike": 38650.0,
@@ -440,12 +440,12 @@
           "put_oi": 201,
           "call_vol": 263,
           "put_vol": 905,
-          "call_gamma": 18048034.7,
-          "put_gamma": 48644957.23,
-          "call_delta": 58613223.11,
-          "put_delta": -164713759.66,
-          "net_gamma": -30596922.54,
-          "net_delta": -106100536.55
+          "call_gamma": 18176948.44,
+          "put_gamma": 48404755.98,
+          "call_delta": 58935101.48,
+          "put_delta": -164226101.41,
+          "net_gamma": -30227807.54,
+          "net_delta": -105290999.92
         },
         {
           "strike": 38700.0,
@@ -453,12 +453,12 @@
           "put_oi": 223,
           "call_vol": 576,
           "put_vol": 1107,
-          "call_gamma": 63434384.55,
-          "put_gamma": 54709953.2,
-          "call_delta": 190170883.2,
-          "put_delta": -189607075.95,
-          "net_gamma": 8724431.34,
-          "net_delta": 563807.25
+          "call_gamma": 63912302.56,
+          "put_gamma": 54436582.48,
+          "call_delta": 191216281.23,
+          "put_delta": -189031821.4,
+          "net_gamma": 9475720.08,
+          "net_delta": 2184459.83
         },
         {
           "strike": 38750.0,
@@ -466,12 +466,12 @@
           "put_oi": 145,
           "call_vol": 397,
           "put_vol": 691,
-          "call_gamma": 31613892.01,
-          "put_gamma": 36065051.93,
-          "call_delta": 93266328.74,
-          "put_delta": -127816376.45,
-          "net_gamma": -4451159.91,
-          "net_delta": -34550047.71
+          "call_gamma": 31845521.8,
+          "put_gamma": 35882579.22,
+          "call_delta": 93738083.87,
+          "put_delta": -127418248.6,
+          "net_gamma": -4037057.42,
+          "net_delta": -33680164.72
         },
         {
           "strike": 38800.0,
@@ -479,12 +479,12 @@
           "put_oi": 351,
           "call_vol": 1667,
           "put_vol": 1219,
-          "call_gamma": 138877991.49,
-          "put_gamma": 86340404.71,
-          "call_delta": 377321440.29,
-          "put_delta": -320863956.96,
-          "net_gamma": 52537586.78,
-          "net_delta": 56457483.33
+          "call_gamma": 139939331.46,
+          "put_gamma": 85908397.58,
+          "call_delta": 379238948.3,
+          "put_delta": -319859589.86,
+          "net_gamma": 54030933.88,
+          "net_delta": 59379358.44
         },
         {
           "strike": 38850.0,
@@ -492,12 +492,12 @@
           "put_oi": 136,
           "call_vol": 440,
           "put_vol": 519,
-          "call_gamma": 34861587.21,
-          "put_gamma": 33292101.34,
-          "call_delta": 90093627.76,
-          "put_delta": -128638377.16,
-          "net_gamma": 1569485.87,
-          "net_delta": -38544749.4
+          "call_gamma": 35128497.9,
+          "put_gamma": 33126318.5,
+          "call_delta": 90536638.56,
+          "put_delta": -128230785.2,
+          "net_gamma": 2002179.39,
+          "net_delta": -37694146.64
         },
         {
           "strike": 38900.0,
@@ -505,12 +505,12 @@
           "put_oi": 195,
           "call_vol": 1496,
           "put_vol": 852,
-          "call_gamma": 237465396.48,
-          "put_gamma": 47314169.99,
-          "call_delta": 601851367.27,
-          "put_delta": -190531586.6,
-          "net_gamma": 190151226.49,
-          "net_delta": 411319780.68
+          "call_gamma": 239227757.43,
+          "put_gamma": 47080574.25,
+          "call_delta": 604637459.84,
+          "put_delta": -189921983.56,
+          "net_gamma": 192147183.18,
+          "net_delta": 414715476.28
         },
         {
           "strike": 38950.0,
@@ -518,12 +518,12 @@
           "put_oi": 139,
           "call_vol": 692,
           "put_vol": 402,
-          "call_gamma": 78644516.74,
-          "put_gamma": 33101867.96,
-          "call_delta": 190846056.6,
-          "put_delta": -139995701.85,
-          "net_gamma": 45542648.79,
-          "net_delta": 50850354.74
+          "call_gamma": 79223616.22,
+          "put_gamma": 32941389.78,
+          "call_delta": 191701310.99,
+          "put_delta": -139547218.04,
+          "net_gamma": 46282226.45,
+          "net_delta": 52154092.95
         },
         {
           "strike": 39000.0,
@@ -531,12 +531,12 @@
           "put_oi": 417,
           "call_vol": 4230,
           "put_vol": 1179,
-          "call_gamma": 395248684.63,
-          "put_gamma": 99431544.09,
-          "call_delta": 916054715.6,
-          "put_delta": -432859510.97,
-          "net_gamma": 295817140.54,
-          "net_delta": 483195204.63
+          "call_gamma": 398139234.86,
+          "put_gamma": 98949114.29,
+          "call_delta": 920045654.56,
+          "put_delta": -431441337.39,
+          "net_gamma": 299190120.57,
+          "net_delta": 488604317.17
         },
         {
           "strike": 39050.0,
@@ -544,12 +544,12 @@
           "put_oi": 73,
           "call_vol": 548,
           "put_vol": 248,
-          "call_gamma": 65192208.43,
-          "put_gamma": 16925938.26,
-          "call_delta": 147073982.53,
-          "put_delta": -77789243.82,
-          "net_gamma": 48266270.17,
-          "net_delta": 69284738.72
+          "call_gamma": 65657598.3,
+          "put_gamma": 16846084.53,
+          "call_delta": 147688435.69,
+          "put_delta": -77535967.68,
+          "net_gamma": 48811513.78,
+          "net_delta": 70152468.01
         },
         {
           "strike": 39100.0,
@@ -557,12 +557,12 @@
           "put_oi": 105,
           "call_vol": 1470,
           "put_vol": 487,
-          "call_gamma": 175628326.65,
-          "put_gamma": 24374198.6,
-          "call_delta": 380635478.2,
-          "put_delta": -115101796.0,
-          "net_gamma": 151254128.05,
-          "net_delta": 265533682.21
+          "call_gamma": 176865941.18,
+          "put_gamma": 24259285.55,
+          "call_delta": 382180237.62,
+          "put_delta": -114717390.18,
+          "net_gamma": 152606655.63,
+          "net_delta": 267462847.44
         },
         {
           "strike": 39150.0,
@@ -570,12 +570,12 @@
           "put_oi": 63,
           "call_vol": 329,
           "put_vol": 200,
-          "call_gamma": 51507717.1,
-          "put_gamma": 14230795.46,
-          "call_delta": 106908173.67,
-          "put_delta": -70688639.94,
-          "net_gamma": 37276921.64,
-          "net_delta": 36219533.72
+          "call_gamma": 51866705.86,
+          "put_gamma": 14165620.16,
+          "call_delta": 107331183.28,
+          "put_delta": -70453512.38,
+          "net_gamma": 37701085.7,
+          "net_delta": 36877670.91
         },
         {
           "strike": 39200.0,
@@ -583,12 +583,12 @@
           "put_oi": 110,
           "call_vol": 1323,
           "put_vol": 238,
-          "call_gamma": 152318490.05,
-          "put_gamma": 24641668.31,
-          "call_delta": 304190946.62,
-          "put_delta": -126578679.06,
-          "net_gamma": 127676821.74,
-          "net_delta": 177612267.56
+          "call_gamma": 153364279.36,
+          "put_gamma": 24530190.3,
+          "call_delta": 305361920.15,
+          "put_delta": -126150029.19,
+          "net_gamma": 128834089.06,
+          "net_delta": 179211890.96
         },
         {
           "strike": 39250.0,
@@ -596,12 +596,12 @@
           "put_oi": 36,
           "call_vol": 528,
           "put_vol": 77,
-          "call_gamma": 41495671.98,
-          "put_gamma": 7924765.17,
-          "call_delta": 82607330.61,
-          "put_delta": -42378257.65,
-          "net_gamma": 33570906.81,
-          "net_delta": 40229072.96
+          "call_gamma": 41769429.94,
+          "put_gamma": 7889714.44,
+          "call_delta": 82910135.05,
+          "put_delta": -42233486.24,
+          "net_gamma": 33879715.5,
+          "net_delta": 40676648.81
         },
         {
           "strike": 39300.0,
@@ -609,12 +609,12 @@
           "put_oi": 66,
           "call_vol": 1228,
           "put_vol": 132,
-          "call_gamma": 92579696.24,
-          "put_gamma": 14278997.04,
-          "call_delta": 174799178.0,
-          "put_delta": -79411899.44,
-          "net_gamma": 78300699.2,
-          "net_delta": 95387278.55
+          "call_gamma": 93187698.95,
+          "put_gamma": 14217368.6,
+          "call_delta": 175430168.98,
+          "put_delta": -79137900.59,
+          "net_gamma": 78970330.35,
+          "net_delta": 96292268.39
         },
         {
           "strike": 39350.0,
@@ -622,12 +622,12 @@
           "put_oi": 22,
           "call_vol": 449,
           "put_vol": 46,
-          "call_gamma": 23206763.76,
-          "put_gamma": 4638078.68,
-          "call_delta": 41918167.1,
-          "put_delta": -26976861.99,
-          "net_gamma": 18568685.08,
-          "net_delta": 14941305.11
+          "call_gamma": 23357484.44,
+          "put_gamma": 4618731.73,
+          "call_delta": 42066429.88,
+          "put_delta": -26883773.14,
+          "net_gamma": 18738752.71,
+          "net_delta": 15182656.74
         },
         {
           "strike": 39400.0,
@@ -635,12 +635,12 @@
           "put_oi": 67,
           "call_vol": 1077,
           "put_vol": 179,
-          "call_gamma": 88351053.8,
-          "put_gamma": 13886636.89,
-          "call_delta": 156596583.5,
-          "put_delta": -83843350.58,
-          "net_gamma": 74464416.91,
-          "net_delta": 72753232.92
+          "call_gamma": 88909590.38,
+          "put_gamma": 13830387.84,
+          "call_delta": 157131971.49,
+          "put_delta": -83550477.32,
+          "net_gamma": 75079202.55,
+          "net_delta": 73581494.16
         },
         {
           "strike": 39450.0,
@@ -648,12 +648,12 @@
           "put_oi": 20,
           "call_vol": 791,
           "put_vol": 26,
-          "call_gamma": 33383201.68,
-          "put_gamma": 4042005.85,
-          "call_delta": 58519925.83,
-          "put_delta": -25465091.42,
-          "net_gamma": 29341195.83,
-          "net_delta": 33054834.41
+          "call_gamma": 33587863.4,
+          "put_gamma": 4026257.89,
+          "call_delta": 58712822.65,
+          "put_delta": -25375957.55,
+          "net_gamma": 29561605.51,
+          "net_delta": 33336865.1
         },
         {
           "strike": 39500.0,
@@ -661,12 +661,12 @@
           "put_oi": 266,
           "call_vol": 3626,
           "put_vol": 143,
-          "call_gamma": 334101049.37,
-          "put_gamma": 52438950.4,
-          "call_delta": 559791382.24,
-          "put_delta": -344350309.13,
-          "net_gamma": 281662098.97,
-          "net_delta": 215441073.11
+          "call_gamma": 336128418.68,
+          "put_gamma": 52243007.7,
+          "call_delta": 561605024.94,
+          "put_delta": -343141452.5,
+          "net_gamma": 283885410.98,
+          "net_delta": 218463572.44
         },
         {
           "strike": 39550.0,
@@ -674,12 +674,12 @@
           "put_oi": 22,
           "call_vol": 341,
           "put_vol": 30,
-          "call_gamma": 22826832.31,
-          "put_gamma": 4264433.1,
-          "call_delta": 38061424.01,
-          "put_delta": -29013238.61,
-          "net_gamma": 18562399.21,
-          "net_delta": 9048185.39
+          "call_gamma": 22960927.85,
+          "put_gamma": 4249153.1,
+          "call_delta": 38180280.36,
+          "put_delta": -28909785.43,
+          "net_gamma": 18711774.75,
+          "net_delta": 9270494.93
         },
         {
           "strike": 39600.0,
@@ -687,12 +687,12 @@
           "put_oi": 31,
           "call_vol": 1074,
           "put_vol": 56,
-          "call_gamma": 64695337.43,
-          "put_gamma": 5951303.57,
-          "call_delta": 102824810.71,
-          "put_delta": -41748686.4,
-          "net_gamma": 58744033.86,
-          "net_delta": 61076124.31
+          "call_gamma": 65072092.7,
+          "put_gamma": 5930982.18,
+          "call_delta": 103141215.67,
+          "put_delta": -41595388.74,
+          "net_gamma": 59141110.52,
+          "net_delta": 61545826.93
         },
         {
           "strike": 39650.0,
@@ -700,12 +700,12 @@
           "put_oi": 16,
           "call_vol": 481,
           "put_vol": 16,
-          "call_gamma": 27496219.33,
-          "put_gamma": 2974601.84,
-          "call_delta": 42194696.16,
-          "put_delta": -21812027.2,
-          "net_gamma": 24521617.49,
-          "net_delta": 20382668.96
+          "call_gamma": 27653863.75,
+          "put_gamma": 2965042.23,
+          "call_delta": 42321898.59,
+          "put_delta": -21732438.41,
+          "net_gamma": 24688821.52,
+          "net_delta": 20589460.18
         },
         {
           "strike": 39700.0,
@@ -713,12 +713,12 @@
           "put_oi": 11,
           "call_vol": 642,
           "put_vol": 10,
-          "call_gamma": 39334923.84,
-          "put_gamma": 1968364.08,
-          "call_delta": 59207123.5,
-          "put_delta": -15127173.64,
-          "net_gamma": 37366559.76,
-          "net_delta": 44079949.87
+          "call_gamma": 39555298.67,
+          "put_gamma": 1962420.55,
+          "call_delta": 59380880.43,
+          "put_delta": -15072962.65,
+          "net_gamma": 37592878.12,
+          "net_delta": 44307917.78
         },
         {
           "strike": 39750.0,
@@ -726,12 +726,12 @@
           "put_oi": 5,
           "call_vol": 317,
           "put_vol": 5,
-          "call_gamma": 18935994.61,
-          "put_gamma": 862285.98,
-          "call_delta": 28474183.88,
-          "put_delta": -6932360.98,
-          "net_gamma": 18073708.63,
-          "net_delta": 21541822.9
+          "call_gamma": 19038851.5,
+          "put_gamma": 859841.57,
+          "call_delta": 28554982.16,
+          "put_delta": -6907943.49,
+          "net_gamma": 18179009.93,
+          "net_delta": 21647038.66
         },
         {
           "strike": 39800.0,
@@ -739,12 +739,12 @@
           "put_oi": 1,
           "call_vol": 1453,
           "put_vol": 0,
-          "call_gamma": 100352651.95,
-          "put_gamma": 168492.61,
-          "call_delta": 145052785.92,
-          "put_delta": -1405143.12,
-          "net_gamma": 100184159.34,
-          "net_delta": 143647642.8
+          "call_gamma": 100890956.1,
+          "put_gamma": 168049.89,
+          "call_delta": 145457629.56,
+          "put_delta": -1400155.14,
+          "net_gamma": 100722906.22,
+          "net_delta": 144057474.42
         },
         {
           "strike": 39850.0,
@@ -752,12 +752,12 @@
           "put_oi": 2,
           "call_vol": 314,
           "put_vol": 2,
-          "call_gamma": 18246071.2,
-          "put_gamma": 329234.25,
-          "call_delta": 26235134.99,
-          "put_delta": -2847151.76,
-          "net_gamma": 17916836.95,
-          "net_delta": 23387983.23
+          "call_gamma": 18341297.66,
+          "put_gamma": 328442.79,
+          "call_delta": 26306206.29,
+          "put_delta": -2836956.7,
+          "net_gamma": 18012854.86,
+          "net_delta": 23469249.58
         },
         {
           "strike": 39900.0,
@@ -765,12 +765,12 @@
           "put_oi": 0,
           "call_vol": 758,
           "put_vol": 0,
-          "call_gamma": 47276524.13,
+          "call_gamma": 47520383.66,
           "put_gamma": 0.0,
-          "call_delta": 65266855.33,
+          "call_delta": 65440995.3,
           "put_delta": 0.0,
-          "net_gamma": 47276524.13,
-          "net_delta": 65266855.33
+          "net_gamma": 47520383.66,
+          "net_delta": 65440995.3
         },
         {
           "strike": 39950.0,
@@ -778,12 +778,12 @@
           "put_oi": 0,
           "call_vol": 441,
           "put_vol": 0,
-          "call_gamma": 67862210.06,
+          "call_gamma": 68206480.03,
           "put_gamma": 0.0,
-          "call_delta": 91021358.4,
+          "call_delta": 91259542.91,
           "put_delta": 0.0,
-          "net_gamma": 67862210.06,
-          "net_delta": 91021358.4
+          "net_gamma": 68206480.03,
+          "net_delta": 91259542.91
         },
         {
           "strike": 40000.0,
@@ -791,12 +791,12 @@
           "put_oi": 7,
           "call_vol": 4531,
           "put_vol": 27,
-          "call_gamma": 346587834.52,
-          "put_gamma": 1052461.88,
-          "call_delta": 462994337.74,
-          "put_delta": -10216853.25,
-          "net_gamma": 345535372.64,
-          "net_delta": 452777484.49
+          "call_gamma": 348300908.37,
+          "put_gamma": 1050550.79,
+          "call_delta": 464172668.99,
+          "put_delta": -10181030.25,
+          "net_gamma": 347250357.58,
+          "net_delta": 453991638.74
         },
         {
           "strike": 40050.0,
@@ -804,12 +804,12 @@
           "put_oi": 2,
           "call_vol": 377,
           "put_vol": 0,
-          "call_gamma": 16130425.36,
-          "put_gamma": 293979.31,
-          "call_delta": 20877291.91,
-          "put_delta": -2953399.4,
-          "net_gamma": 15836446.05,
-          "net_delta": 17923892.51
+          "call_gamma": 16208977.59,
+          "put_gamma": 293524.12,
+          "call_delta": 20929511.26,
+          "put_delta": -2942927.8,
+          "net_gamma": 15915453.47,
+          "net_delta": 17986583.45
         },
         {
           "strike": 40100.0,
@@ -817,12 +817,12 @@
           "put_oi": 0,
           "call_vol": 865,
           "put_vol": 0,
-          "call_gamma": 60779797.23,
+          "call_gamma": 61069645.28,
           "put_gamma": 0.0,
-          "call_delta": 77532405.31,
+          "call_delta": 77721969.07,
           "put_delta": 0.0,
-          "net_gamma": 60779797.23,
-          "net_delta": 77532405.31
+          "net_gamma": 61069645.28,
+          "net_delta": 77721969.07
         },
         {
           "strike": 40150.0,
@@ -830,12 +830,12 @@
           "put_oi": 3,
           "call_vol": 790,
           "put_vol": 0,
-          "call_gamma": 72935564.26,
-          "put_gamma": 414155.21,
-          "call_delta": 90875532.78,
-          "put_delta": -4476028.49,
-          "net_gamma": 72521409.05,
-          "net_delta": 86399504.28
+          "call_gamma": 73277422.24,
+          "put_gamma": 413646.88,
+          "call_delta": 91093493.25,
+          "put_delta": -4460598.62,
+          "net_gamma": 72863775.35,
+          "net_delta": 86632894.63
         },
         {
           "strike": 40200.0,
@@ -843,12 +843,12 @@
           "put_oi": 0,
           "call_vol": 1567,
           "put_vol": 0,
-          "call_gamma": 92165842.05,
+          "call_gamma": 92587447.03,
           "put_gamma": 0.0,
-          "call_delta": 114597677.66,
+          "call_delta": 114865599.16,
           "put_delta": 0.0,
-          "net_gamma": 92165842.05,
-          "net_delta": 114597677.66
+          "net_gamma": 92587447.03,
+          "net_delta": 114865599.16
         },
         {
           "strike": 40250.0,
@@ -856,12 +856,12 @@
           "put_oi": 0,
           "call_vol": 252,
           "put_vol": 0,
-          "call_gamma": 14490285.82,
+          "call_gamma": 14555345.62,
           "put_gamma": 0.0,
-          "call_delta": 17712311.34,
+          "call_delta": 17752894.6,
           "put_delta": 0.0,
-          "net_gamma": 14490285.82,
-          "net_delta": 17712311.34
+          "net_gamma": 14555345.62,
+          "net_delta": 17752894.6
         },
         {
           "strike": 40300.0,
@@ -869,12 +869,12 @@
           "put_oi": 0,
           "call_vol": 680,
           "put_vol": 0,
-          "call_gamma": 32704685.35,
+          "call_gamma": 32849029.35,
           "put_gamma": 0.0,
-          "call_delta": 39164629.46,
+          "call_delta": 39252707.45,
           "put_delta": 0.0,
-          "net_gamma": 32704685.35,
-          "net_delta": 39164629.46
+          "net_gamma": 32849029.35,
+          "net_delta": 39252707.45
         },
         {
           "strike": 40350.0,
@@ -882,12 +882,12 @@
           "put_oi": 0,
           "call_vol": 271,
           "put_vol": 0,
-          "call_gamma": 17680884.61,
+          "call_gamma": 17757523.7,
           "put_gamma": 0.0,
-          "call_delta": 20822737.21,
+          "call_delta": 20868667.69,
           "put_delta": 0.0,
-          "net_gamma": 17680884.61,
-          "net_delta": 20822737.21
+          "net_gamma": 17757523.7,
+          "net_delta": 20868667.69
         },
         {
           "strike": 40400.0,
@@ -895,12 +895,12 @@
           "put_oi": 0,
           "call_vol": 454,
           "put_vol": 0,
-          "call_gamma": 27258544.69,
+          "call_gamma": 27374447.24,
           "put_gamma": 0.0,
-          "call_delta": 31729330.81,
+          "call_delta": 31797909.0,
           "put_delta": 0.0,
-          "net_gamma": 27258544.69,
-          "net_delta": 31729330.81
+          "net_gamma": 27374447.24,
+          "net_delta": 31797909.0
         },
         {
           "strike": 40450.0,
@@ -908,12 +908,12 @@
           "put_oi": 0,
           "call_vol": 279,
           "put_vol": 0,
-          "call_gamma": 12689780.27,
+          "call_gamma": 12742920.29,
           "put_gamma": 0.0,
-          "call_delta": 14425483.79,
+          "call_delta": 14456150.87,
           "put_delta": 0.0,
-          "net_gamma": 12689780.27,
-          "net_delta": 14425483.79
+          "net_gamma": 12742920.29,
+          "net_delta": 14456150.87
         },
         {
           "strike": 40500.0,
@@ -921,12 +921,12 @@
           "put_oi": 1,
           "call_vol": 1025,
           "put_vol": 1,
-          "call_gamma": 50218126.15,
-          "put_gamma": 114707.32,
-          "call_delta": 57163182.56,
-          "put_delta": -1554410.14,
-          "net_gamma": 50103418.83,
-          "net_delta": 55608772.42
+          "call_gamma": 50423782.64,
+          "put_gamma": 114722.62,
+          "call_delta": 57281941.87,
+          "put_delta": -1549237.85,
+          "net_gamma": 50309060.02,
+          "net_delta": 55732704.02
         },
         {
           "strike": 40550.0,
@@ -934,12 +934,12 @@
           "put_oi": 0,
           "call_vol": 320,
           "put_vol": 0,
-          "call_gamma": 10489968.92,
+          "call_gamma": 10532141.4,
           "put_gamma": 0.0,
-          "call_delta": 11820355.2,
+          "call_delta": 11844441.51,
           "put_delta": 0.0,
-          "net_gamma": 10489968.92,
-          "net_delta": 11820355.2
+          "net_gamma": 10532141.4,
+          "net_delta": 11844441.51
         },
         {
           "strike": 40600.0,
@@ -947,12 +947,12 @@
           "put_oi": 0,
           "call_vol": 885,
           "put_vol": 0,
-          "call_gamma": 38215235.4,
+          "call_gamma": 38366223.29,
           "put_gamma": 0.0,
-          "call_delta": 42518382.63,
+          "call_delta": 42603454.39,
           "put_delta": 0.0,
-          "net_gamma": 38215235.4,
-          "net_delta": 42518382.63
+          "net_gamma": 38366223.29,
+          "net_delta": 42603454.39
         },
         {
           "strike": 40650.0,
@@ -960,12 +960,12 @@
           "put_oi": 0,
           "call_vol": 268,
           "put_vol": 0,
-          "call_gamma": 10097152.24,
+          "call_gamma": 10136534.83,
           "put_gamma": 0.0,
-          "call_delta": 10923068.97,
+          "call_delta": 10944620.49,
           "put_delta": 0.0,
-          "net_gamma": 10097152.24,
-          "net_delta": 10923068.97
+          "net_gamma": 10136534.83,
+          "net_delta": 10944620.49
         }
       ]
     },

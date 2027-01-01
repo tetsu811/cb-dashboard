@@ -7,6 +7,7 @@ import json
 import math
 import csv
 from datetime import date, datetime, time, timedelta
+from functools import lru_cache
 from io import StringIO
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -14,7 +15,7 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
-from taiwan_market_calendar import report_date
+from taiwan_market_calendar import is_trading_day, report_date
 
 
 ROOT = Path(__file__).resolve().parent
@@ -231,14 +232,20 @@ def nth_weekday(year: int, month: int, weekday: int, nth: int) -> date:
     return first + timedelta(days=shift + 7 * (nth - 1))
 
 
+@lru_cache
 def expiry_of(contract: str) -> date:
     year, month = int(contract[:4]), int(contract[4:6])
     suffix = contract[6:]
     if suffix.startswith("W"):
-        return nth_weekday(year, month, 2, int(suffix[1:]))
-    if suffix.startswith("F"):
-        return nth_weekday(year, month, 4, int(suffix[1:]))
-    return nth_weekday(year, month, 2, 3)
+        expiry = nth_weekday(year, month, 2, int(suffix[1:]))
+    elif suffix.startswith("F"):
+        expiry = nth_weekday(year, month, 4, int(suffix[1:]))
+    else:
+        expiry = nth_weekday(year, month, 2, 3)
+    # TAIFEX TXO contract specifications roll a closed expiry to the next session.
+    while not is_trading_day(expiry):
+        expiry += timedelta(days=1)
+    return expiry
 
 
 def contract_label(contract: str) -> str:
@@ -510,7 +517,9 @@ setInterval(pollForUpdate,60000);pollForUpdate();</script></body></html>'''.repl
 if __name__ == "__main__":
     expected = expected_report_date()
     previous = json.loads(LATEST.read_text(encoding="utf-8")) if LATEST.exists() else {}
-    if OUTPUT.exists() and previous.get("as_of", "") >= expected.isoformat():
+    prior_contracts = previous.get("contracts", [])
+    matches_expiry = all(c["expiry"] == expiry_of(c["contract"]).isoformat() for c in prior_contracts)
+    if OUTPUT.exists() and previous.get("as_of", "") >= expected.isoformat() and matches_expiry:
         print(f"Latest completed TAIFEX session already published: {previous['as_of']}")
     else:
         result = build(expected)
