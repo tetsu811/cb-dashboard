@@ -3,19 +3,22 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import math
 import sys
 import time as clock
 from collections import defaultdict
-from datetime import datetime, time, timedelta
+from datetime import date, datetime, time, timedelta
+from io import BytesIO, TextIOWrapper
 from pathlib import Path
 from statistics import mean
 from zoneinfo import ZoneInfo
+from zipfile import BadZipFile, ZipFile
 
 import requests
 
-from taiwan_market_calendar import is_trading_day
+from taiwan_market_calendar import is_trading_day, report_date, trading_day_on_or_before
 
 
 ROOT = Path(__file__).resolve().parent
@@ -23,7 +26,12 @@ OUTPUT = ROOT / "txf_hourly.html"
 LATEST = ROOT / "txf_hourly_latest.json"
 HISTORY = ROOT / "txf_hourly_history.json"
 API = "https://mis.taifex.com.tw/futures/api"
+ARCHIVES = "https://www.taifex.com.tw/file/taifex/Dailydownload/DailydownloadCSV"
 TZ = ZoneInfo("Asia/Taipei")
+
+
+class InsufficientHourlyBars(RuntimeError):
+    pass
 
 
 def normalise_exchange_time(trade_date, hhmmss: str, *, overnight: bool) -> datetime:
@@ -121,6 +129,70 @@ def fetch_rows(active_market: str) -> list[dict]:
     return rows
 
 
+def archive_bars(content: bytes) -> list[dict]:
+    """Aggregate TAIFEX's publicly released trades into one-minute TX bars."""
+    bars = {}
+    with ZipFile(BytesIO(content)) as archive:
+        member = next((item for item in archive.infolist() if item.filename.endswith(".csv")), None)
+        if member is None or member.file_size > 250_000_000:
+            raise ValueError("unexpected TAIFEX trade archive")
+        with TextIOWrapper(archive.open(member), encoding="cp950") as stream:
+            rows = csv.reader(stream)
+            columns = [field.strip() for field in next(rows, [])]
+            if columns[:6] != ["成交日期", "商品代號", "到期月份(週別)", "成交時間", "成交價格", "成交數量(B+S)"]:
+                raise ValueError("unexpected TAIFEX trade archive columns")
+            for row in rows:
+                if len(row) < 6 or row[1].strip() != "TX":
+                    continue
+                day, _, contract, timestamp, price, quantity = (value.strip() for value in row[:6])
+                if len(contract) != 6 or not contract.isdigit():
+                    continue
+                event = datetime.strptime(day + timestamp.zfill(6), "%Y%m%d%H%M%S").replace(tzinfo=TZ)
+                night = event.time() >= time(15) or event.time() <= time(5)
+                day_session = time(8, 45) <= event.time() <= time(13, 45)
+                if not (night or day_session):
+                    continue
+                origin = event.date() - timedelta(days=night and event.time() <= time(5))
+                slot = event.replace(second=0, microsecond=0)
+                if event.time() in (time(5), time(13, 45)):
+                    slot -= timedelta(minutes=1)
+                price_value = float(price)
+                volume = int(quantity) / 2  # archive counts both buyer and seller
+                key = (contract, slot)
+                if key not in bars:
+                    bars[key] = {
+                        "timestamp": slot.isoformat(), "trade_date": origin.isoformat(), "session": "night" if night else "day",
+                        "open": price_value, "high": price_value, "low": price_value, "close": price_value,
+                        "volume": volume, "contract_date": contract,
+                    }
+                else:
+                    bar = bars[key]
+                    bar["high"] = max(bar["high"], price_value)
+                    bar["low"] = min(bar["low"], price_value)
+                    bar["close"] = price_value
+                    bar["volume"] += volume
+    return list(bars.values())
+
+
+def published_archive(day: date) -> list[dict]:
+    url = f"{ARCHIVES}/Daily_{day:%Y_%m_%d}.zip"
+    response = requests.get(url, timeout=35)
+    response.raise_for_status()
+    return archive_bars(response.content)
+
+
+def archive_sessions(now: datetime):
+    last_day = report_date(time(16, 45), now)
+    last_night = trading_day_on_or_before(now.date() - timedelta(days=1 if now.time() >= time(5, 15) else 2))
+    night_archive = last_night + timedelta(days=1)
+    while not is_trading_day(night_archive):
+        night_archive += timedelta(days=1)
+    return (
+        (last_day, "day", "13:45", last_day),
+        (last_night, "night", "05:00", night_archive),
+    )
+
+
 def parse_time(row: dict) -> datetime:
     if row.get("timestamp"):
         dt = datetime.fromisoformat(str(row["timestamp"]))
@@ -170,7 +242,7 @@ def hourly_bars(rows: list[dict], cutoff: datetime, seed_bars: list[dict] | None
             bar["v"] += v
     bars = sorted(buckets.values(), key=lambda b: b["t"])[-72:]
     if len(bars) < 6:
-        raise RuntimeError(f"Only {len(bars)} completed hourly bars are available")
+        raise InsufficientHourlyBars(f"Only {len(bars)} completed hourly bars are available")
     return bars
 
 
@@ -323,7 +395,7 @@ def scheduled_cutoffs(rows: list[dict], now: datetime) -> list[dict]:
     return sorted(due, key=lambda item: item["cutoff"])
 
 
-def build_snapshot(contract: str, rows: list[dict], slot: dict, seed_bars: list[dict], now: datetime) -> dict:
+def build_snapshot(contract: str, rows: list[dict], slot: dict, seed_bars: list[dict], now: datetime, source: str) -> dict:
     bars = hourly_bars(rows, slot["analysis_cutoff"], seed_bars)
     result = calculate_levels(bars)
     last = bars[-1]
@@ -332,6 +404,7 @@ def build_snapshot(contract: str, rows: list[dict], slot: dict, seed_bars: list[
         "contract": contract,
         "trade_date": slot["trade_date"],
         "session": slot["session"],
+        "source": source,
         "session_name": "日盤" if slot["session"] == "day" else "夜盤",
         "label": slot["label"],
         "snapshot_time": slot["cutoff"].strftime("%Y-%m-%d %H:%M"),
@@ -364,7 +437,7 @@ def render(data: dict, history: list[dict]) -> str:
 </style></head><body><main><header><div><div class="eyebrow">TXF · HOURLY SNAPSHOT</div><h1>台指期 60 分 K 壓力支撐</h1></div><div class="status"><b>開盤＋每個交易整點自動更新</b><span id="snapshotTime"></span><br><span id="updatedAt"></span></div></header><div class="grid"><section class="panel market"><div class="meta" id="contractMeta"></div><div class="price" id="price"></div><div class="meta">成交量加權：密集成交帶、放量轉折、影線拒絕、Pivot／ATR</div><svg id="chart" viewBox="0 0 760 330" role="img" aria-label="最近 60 分 K 走勢"></svg><div class="stats"><div class="stat"><span>60 分高</span><b id="barHigh"></b></div><div class="stat"><span>60 分低</span><b id="barLow"></b></div><div class="stat"><span>60 分量</span><b id="barVolume"></b></div><div class="stat"><span>ATR（14）</span><b id="atr"></b></div></div></section><aside class="panel levels" id="levels"></aside></div><section class="panel history"><h2>最近整點計算</h2><div class="table-wrap"><table><thead><tr><th>盤別</th><th>資料截至</th><th>價格</th><th>短壓</th><th>短撐</th><th>60 分量</th></tr></thead><tbody id="historyRows"></tbody></table></div></section><div class="note"><span>08:45 與 15:00 保存開盤快照；其後每個交易整點重新計算。每個價位是區域估算，不是精確反轉點。</span><span>僅供研究，不構成投資建議。</span></div></main><script>
 const snapshots={snapshots_json},groups=[['壓力','pressure','#ff9ca0','STRUCTURE'],['短壓','short_pressure','#f2bd5a','SHORT'],['短撐','short_support','#77a8ff','SHORT'],['支撐','support','#4fe0b5','STRUCTURE']],fmt=n=>Number(n).toLocaleString('zh-TW');
 function drawChart(b){{const s=document.querySelector('#chart'),W=760,H=330,p={{l:8,r:58,t:14,b:24}},lo=Math.min(...b.map(x=>x.l)),hi=Math.max(...b.map(x=>x.h)),span=Math.max(1,hi-lo),x=i=>p.l+i*(W-p.l-p.r)/Math.max(1,b.length-1),y=v=>p.t+(hi-v)/span*(H-p.t-p.b);let z='';for(let i=0;i<5;i++){{const yy=p.t+i*(H-p.t-p.b)/4,val=Math.round(hi-i*span/4);z+=`<line x1="0" y1="${{yy}}" x2="${{W}}" y2="${{yy}}" stroke="#202a36"/><text x="${{W-4}}" y="${{yy-5}}" fill="#687572" font-size="11" text-anchor="end">${{fmt(val)}}</text>`}}b.forEach((q,i)=>{{const c=q.c>=q.o?'#4fe0b5':'#ff6b72',xx=x(i),bw=Math.max(4,(W-p.l-p.r)/b.length*.5);z+=`<line x1="${{xx}}" y1="${{y(q.h)}}" x2="${{xx}}" y2="${{y(q.l)}}" stroke="${{c}}"/><rect x="${{xx-bw/2}}" y="${{y(Math.max(q.o,q.c))}}" width="${{bw}}" height="${{Math.max(2,Math.abs(y(q.o)-y(q.c)))}}" rx="1" fill="${{c}}"/>`}});s.innerHTML=z}}
-function show(i){{const d=snapshots[i];document.querySelector('#snapshotTime').textContent=`資料截至 ${{d.snapshot_time}}`;document.querySelector('#updatedAt').textContent=`產製時間 ${{d.updated_at}}`;document.querySelector('#contractMeta').textContent=`TX ${{d.contract}} 近月 · ${{d.session_name}} · 最近 K 棒 ${{d.market_time}}`;document.querySelector('#price').textContent=fmt(d.price);document.querySelector('#barHigh').textContent=fmt(d.high);document.querySelector('#barLow').textContent=fmt(d.low);document.querySelector('#barVolume').textContent=fmt(d.volume);document.querySelector('#atr').textContent=fmt(d.atr);document.querySelector('#levels').innerHTML=groups.map(([title,key,color,tag])=>`<section class="group"><div class="head"><h2>${{title}}</h2><span>${{tag}}</span></div>${{d[key].map((v,j)=>`<div class="level" style="--c:${{color}}"><b>${{fmt(v)}}</b><small>${{String(j+1).padStart(2,'0')}}</small></div>`).join('')}}</section>`).join('');drawChart(d.bars)}}
+function show(i){{const d=snapshots[i];document.querySelector('#snapshotTime').textContent=`資料截至 ${{d.snapshot_time}}`;document.querySelector('#updatedAt').textContent=`產製時間 ${{d.updated_at}}`;document.querySelector('#contractMeta').textContent=`TX ${{d.contract}} 近月 · ${{d.session_name}} · 最近 K 棒 ${{d.market_time}} · ${{d.source || '期交所行情'}}`;document.querySelector('#price').textContent=fmt(d.price);document.querySelector('#barHigh').textContent=fmt(d.high);document.querySelector('#barLow').textContent=fmt(d.low);document.querySelector('#barVolume').textContent=fmt(d.volume);document.querySelector('#atr').textContent=fmt(d.atr);document.querySelector('#levels').innerHTML=groups.map(([title,key,color,tag])=>`<section class="group"><div class="head"><h2>${{title}}</h2><span>${{tag}}</span></div>${{d[key].map((v,j)=>`<div class="level" style="--c:${{color}}"><b>${{fmt(v)}}</b><small>${{String(j+1).padStart(2,'0')}}</small></div>`).join('')}}</section>`).join('');drawChart(d.bars)}}
 document.querySelector('#historyRows').innerHTML=[...snapshots].reverse().slice(0,30).map((d,j)=>`<tr data-i="${{snapshots.length-1-j}}"><td>${{d.session_name}}</td><td>${{d.snapshot_time}}</td><td>${{fmt(d.price)}}</td><td>${{fmt(d.short_pressure[0])}}</td><td>${{fmt(d.short_support[0])}}</td><td>${{fmt(d.volume)}}</td></tr>`).join('');document.addEventListener('click',e=>{{const target=e.target.closest('[data-i]');if(target)show(Number(target.dataset.i))}});show(snapshots.length-1);
 async function pollForUpdate(){{try{{const r=await fetch(`txf_hourly_latest.json?t=${{Date.now()}}`,{{cache:'no-store'}}),latest=await r.json();if(latest.snapshot_time>snapshots[snapshots.length-1].snapshot_time)location.replace(`${{location.pathname}}?v=${{Date.now()}}`)}}catch(e){{}}}}setInterval(pollForUpdate,300000);
 </script></body></html>'''
@@ -373,32 +446,56 @@ async function pollForUpdate(){{try{{const r=await fetch(`txf_hourly_latest.json
 def main() -> None:
     now = datetime.now(TZ)
     market = scheduled_market(now)
-    if market is None:
-        print(f"TAIFEX closed at {now.isoformat(timespec='minutes')}; preserving the last completed snapshot.")
-        return
-    rows = fetch_rows(market)
-    active_session = "day" if market == "0" else "night"
-    session_date = now.date() - timedelta(days=now.time() <= time(5, 15))
-    active_rows = [
-        row for row in rows
-        if row["session"] == active_session and row["trade_date"] == session_date.isoformat()
-    ]
-    if not active_rows:
-        print("TAIFEX has not published minute rows for the active session yet.")
-        return
-    contract, _ = select_contract(active_rows)
-    selected = [row for row in rows if row["contract_date"] == contract]
     previous = load_json(LATEST, {})
-    seed_bars = previous.get("bars", [])
     existing_history = load_json(HISTORY, [])
     known_ids = {item.get("id") for item in existing_history}
     additions = []
-    for slot in scheduled_cutoffs(selected, now):
-        snapshot_id = f"{slot['trade_date']}|{slot['session']}|{slot['cutoff'].strftime('%H:%M')}"
-        if snapshot_id in known_ids:
+
+    def append_snapshots(rows, session_date, session, source):
+        active = [row for row in rows if row["session"] == session and row["trade_date"] == session_date.isoformat()]
+        if not active:
+            return
+        contract, _ = select_contract(active)
+        selected = [row for row in rows if row["contract_date"] == contract]
+        seed_bars = previous.get("bars", []) if previous.get("contract") == contract else []
+        for slot in scheduled_cutoffs(selected, now):
+            if slot["trade_date"] != session_date.isoformat() or slot["session"] != session:
+                continue
+            snapshot_id = f"{slot['trade_date']}|{slot['session']}|{slot['cutoff'].strftime('%H:%M')}"
+            if snapshot_id not in known_ids:
+                try:
+                    snapshot = build_snapshot(contract, selected, slot, seed_bars, now, source)
+                except InsufficientHourlyBars as exc:
+                    print(f"Checkpoint {snapshot_id} pending: {exc}")
+                    continue
+                additions.append(snapshot)
+                known_ids.add(snapshot_id)
+
+    live_error = None
+    if market is not None:
+        active_session = "day" if market == "0" else "night"
+        session_date = now.date() - timedelta(days=now.time() <= time(5, 15))
+        try:
+            append_snapshots(fetch_rows(market), session_date, active_session, "期交所即時行情")
+        except RuntimeError as exc:
+            live_error = str(exc)
+            print(f"::warning::{live_error}")
+
+    downloaded = {}
+    for session_date, session, last_slot, archive_date in archive_sessions(now):
+        if f"{session_date}|{session}|{last_slot}" in known_ids:
             continue
-        additions.append(build_snapshot(contract, selected, slot, seed_bars, now))
+        if archive_date not in downloaded:
+            try:
+                downloaded[archive_date] = published_archive(archive_date)
+            except (requests.RequestException, ValueError, BadZipFile) as exc:
+                print(f"TAIFEX archive {archive_date} unavailable: {exc}")
+                downloaded[archive_date] = []
+        append_snapshots(downloaded[archive_date], session_date, session, "期交所盤後逐筆成交補算")
+
     if not additions:
+        if live_error:
+            raise RuntimeError(f"{live_error}; no newer completed trade archive to publish.")
         print("No new completed TAIFEX checkpoint.")
         return
     history = merge_history(existing_history, additions)
@@ -408,7 +505,7 @@ def main() -> None:
     LATEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HISTORY.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUTPUT.write_text(render(data, history), encoding="utf-8")
-    print(f"Generated {OUTPUT.name}: TX {contract}, snapshot {data['snapshot_time']}; added {len(additions)}")
+    print(f"Generated {OUTPUT.name}: TX {data['contract']}, snapshot {data['snapshot_time']}; added {len(additions)}")
 
 
 if __name__ == "__main__":
