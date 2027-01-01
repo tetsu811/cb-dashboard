@@ -1,14 +1,14 @@
 {
-  "trade_date": "2026-12-30",
+  "trade_date": "2026-12-31",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Apple",
       "industry": "Consumer Electronics",
-      "price": 339.9800109863281,
-      "day_pct": -0.9959181627671176,
-      "market_cap": 4940651560960,
+      "price": 337.3299865722656,
+      "day_pct": -0.7794647709947422,
+      "market_cap": 4902140510208,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.117,
@@ -71,13 +71,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.027538068273238733,
+          "value": 0.027754406410155526,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 3.88,
+          "value": 3.84,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -98,12 +98,12 @@
     },
     "ADBE": {
       "symbol": "ADBE",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ADBE",
       "industry": "Software - Application",
-      "price": 201.7899932861328,
-      "day_pct": -1.5706557275166233,
-      "market_cap": 78536663040,
+      "price": 202.1999969482422,
+      "day_pct": 0.203183346920488,
+      "market_cap": 78696235008,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.108,
@@ -166,13 +166,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.13486694735941762,
+          "value": 0.13459347831472818,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 0.88,
+          "value": 0.87,
           "color": "green",
           "label": "Forward PEG",
           "source": "yf"
@@ -193,12 +193,12 @@
     },
     "AI": {
       "symbol": "AI",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "AI",
       "industry": "Software - Infrastructure",
-      "price": 4.769999980926514,
-      "day_pct": -1.4462844928620266,
-      "market_cap": 779231104,
+      "price": 4.650000095367432,
+      "day_pct": -2.515720881319028,
+      "market_cap": 759627840,
       "lights": {
         "revenue_growth_yoy": {
           "value": -0.291,
@@ -261,7 +261,7 @@
           "source": null
         },
         "fcf_yield": {
-          "value": -0.19991116781703827,
+          "value": -0.20507015645977378,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -288,12 +288,12 @@
     },
     "AMAT": {
       "symbol": "AMAT",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "AMAT",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 291.1300048828125,
-      "day_pct": -2.318481903099212,
-      "market_cap": 229156454400,
+      "price": 286.239990234375,
+      "day_pct": -1.6796670100719613,
+      "market_cap": 225307377664,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.531,
@@ -356,7 +356,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.024537820742264023,
+          "value": 0.024957016757727116,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -383,12 +383,12 @@
     },
     "AMD": {
       "symbol": "AMD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "AMD",
       "industry": "Semiconductors",
-      "price": 473.04998779296875,
-      "day_pct": -0.8177008730989588,
-      "market_cap": 782928773120,
+      "price": 466.3699951171875,
+      "day_pct": -1.4121113726156098,
+      "market_cap": 771872915456,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.447,
@@ -451,7 +451,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.009012314072813521,
+          "value": 0.009141401205704338,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -478,12 +478,12 @@
     },
     "AMZN": {
       "symbol": "AMZN",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Amazon",
       "industry": "Internet Retail",
-      "price": 271.8399963378906,
-      "day_pct": -0.7846979718657776,
-      "market_cap": 2939443478528,
+      "price": 270.0199890136719,
+      "day_pct": -0.6695141806713822,
+      "market_cap": 2919763279872,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.121,
@@ -546,13 +546,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.012805485213428794,
+          "value": -0.01289179854390461,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 0.6,
+          "value": 0.59,
           "color": "green",
           "label": "Forward PEG",
           "source": "yf"
@@ -573,12 +573,12 @@
     },
     "ANET": {
       "symbol": "ANET",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ANET",
       "industry": "Computer Hardware",
-      "price": 233.24000549316406,
-      "day_pct": 0.22344631734845244,
-      "market_cap": 294675972096,
+      "price": 228.02000427246094,
+      "day_pct": -2.2380385430303518,
+      "market_cap": 288081018880,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.585,
@@ -641,7 +641,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.017026837866391847,
+          "value": 0.017416628209337162,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -668,12 +668,12 @@
     },
     "APH": {
       "symbol": "APH",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "APH",
       "industry": "Electronic Components",
-      "price": 77.75,
-      "day_pct": -0.8037729975685859,
-      "market_cap": 191985074176,
+      "price": 76.04000091552734,
+      "day_pct": -2.19935573565615,
+      "market_cap": 187762638848,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.651,
@@ -736,7 +736,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.026738016077719192,
+          "value": 0.02733930472800595,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -763,12 +763,12 @@
     },
     "ASML": {
       "symbol": "ASML",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ASML",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 1367.6700439453125,
-      "day_pct": -0.5533407880177865,
-      "market_cap": 527124267008,
+      "price": 1354.2900390625,
+      "day_pct": -0.9783064959305032,
+      "market_cap": 521967403008,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.552,
@@ -831,19 +831,19 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.039837665071263545,
-          "color": "yellow",
+          "value": 0.040231247926564774,
+          "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 1.57,
+          "value": 1.56,
           "color": "yellow",
           "label": "Forward PEG",
           "source": "yf"
         }
       },
-      "score": 21,
+      "score": 22,
       "score_max": 24,
       "cross_check": [],
       "price_target": {
@@ -858,12 +858,12 @@
     },
     "AVGO": {
       "symbol": "AVGO",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Broadcom",
       "industry": "Semiconductors",
-      "price": 393.69000244140625,
-      "day_pct": -1.0779457325733044,
-      "market_cap": 1883403714560,
+      "price": 386.8500061035156,
+      "day_pct": -1.7374066639928576,
+      "market_cap": 1850681327616,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.967,
@@ -926,13 +926,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02092116506694122,
+          "value": 0.02129107773014489,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 0.97,
+          "value": 0.96,
           "color": "green",
           "label": "Forward PEG",
           "source": "yf"
@@ -953,12 +953,12 @@
     },
     "AXTI": {
       "symbol": "AXTI",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "AXTI",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 32.310001373291016,
-      "day_pct": -1.5539254304552275,
-      "market_cap": 2123489280,
+      "price": 30.649999618530273,
+      "day_pct": -5.137733470147666,
+      "market_cap": 2014390016,
       "lights": {
         "revenue_growth_yoy": {
           "value": 1.626,
@@ -1021,13 +1021,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03741389266631946,
+          "value": 0.03944022724941861,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 6.99,
+          "value": 6.88,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -1048,12 +1048,12 @@
     },
     "CDNS": {
       "symbol": "CDNS",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "CDNS",
       "industry": "Software - Application",
-      "price": 272.1499938964844,
-      "day_pct": -2.462187437349117,
-      "market_cap": 74672242688,
+      "price": 268.19000244140625,
+      "day_pct": -1.45507681201138,
+      "market_cap": 73585704960,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.22,
@@ -1116,7 +1116,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02352495300482383,
+          "value": 0.02387231325642518,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1143,12 +1143,12 @@
     },
     "CIEN": {
       "symbol": "CIEN",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "CIEN",
       "industry": "Communication Equipment",
-      "price": 261.1099853515625,
-      "day_pct": -1.4642080930607038,
-      "market_cap": 37012631552,
+      "price": 254.39999389648438,
+      "day_pct": -2.5697950409838577,
+      "market_cap": 36061483008,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.33,
@@ -1211,7 +1211,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.022002272355476315,
+          "value": 0.02258259871950744,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1238,12 +1238,12 @@
     },
     "COHR": {
       "symbol": "COHR",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "COHR",
       "industry": "Scientific & Technical Instruments",
-      "price": 244.52000427246094,
-      "day_pct": -1.4826723291816335,
-      "market_cap": 48160333824,
+      "price": 239.4600067138672,
+      "day_pct": -2.069359344912969,
+      "market_cap": 47163723776,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.499,
@@ -1306,7 +1306,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.03822245100557549,
+          "value": -0.03903012426971941,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1333,12 +1333,12 @@
     },
     "CRM": {
       "symbol": "CRM",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "CRM",
       "industry": "Software - Application",
-      "price": 152.9499969482422,
-      "day_pct": -2.1370506631066433,
-      "market_cap": 121748201472,
+      "price": 152.52999877929688,
+      "day_pct": -0.274598350654065,
+      "market_cap": 121413877760,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.134,
@@ -1401,13 +1401,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.12447001119343155,
+          "value": 0.12481275023564489,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 0.32,
+          "value": 0.31,
           "color": "green",
           "label": "Forward PEG",
           "source": "yf"
@@ -1428,12 +1428,12 @@
     },
     "CRWD": {
       "symbol": "CRWD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "CRWD",
       "industry": "Software - Infrastructure",
-      "price": 272.1000061035156,
-      "day_pct": 3.408961750560535,
-      "market_cap": 280425332736,
+      "price": 269.57000732421875,
+      "day_pct": -0.9298047491900441,
+      "market_cap": 277817917440,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.283,
@@ -1496,7 +1496,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.005429620017366333,
+          "value": 0.005480578841099529,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1523,12 +1523,12 @@
     },
     "CSCO": {
       "symbol": "CSCO",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "CSCO",
       "industry": "Communication Equipment",
-      "price": 137.3800048828125,
-      "day_pct": 1.800672834029271,
-      "market_cap": 541613555712,
+      "price": 134.30999755859375,
+      "day_pct": -2.234682788690767,
+      "market_cap": 529510203392,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.244,
@@ -1591,13 +1591,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.025355716922459096,
+          "value": 0.025935288710259973,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 5.18,
+          "value": 5.27,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -1618,12 +1618,12 @@
     },
     "DDOG": {
       "symbol": "DDOG",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "DDOG",
       "industry": "Software - Application",
-      "price": 202.44000244140625,
-      "day_pct": 3.7940983439315845,
-      "market_cap": 73089458176,
+      "price": 200.72999572753906,
+      "day_pct": -0.8446980306484275,
+      "market_cap": 72472068096,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.352,
@@ -1686,7 +1686,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.015179357292927704,
+          "value": 0.015308670349111158,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1713,12 +1713,12 @@
     },
     "DELL": {
       "symbol": "DELL",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "DELL",
       "industry": "Computer Hardware",
-      "price": 359.3599853515625,
-      "day_pct": 0.6103344869487382,
-      "market_cap": 224072515584,
+      "price": 357.6000061035156,
+      "day_pct": -0.4897538178395333,
+      "market_cap": 222975098880,
       "lights": {
         "revenue_growth_yoy": {
           "value": 1.034,
@@ -1781,7 +1781,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03820191859626371,
+          "value": 0.03838993700640443,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1808,12 +1808,12 @@
     },
     "ENTG": {
       "symbol": "ENTG",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ENTG",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 141.5399932861328,
-      "day_pct": -1.4757137142797694,
-      "market_cap": 21627310080,
+      "price": 139.4499969482422,
+      "day_pct": -1.476611867336719,
+      "market_cap": 21307959296,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.246,
@@ -1876,7 +1876,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.028482506503185068,
+          "value": 0.02890938505385814,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -1903,12 +1903,12 @@
     },
     "ETN": {
       "symbol": "ETN",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ETN",
       "industry": "Specialty Industrial Machinery",
-      "price": 331.1400146484375,
-      "day_pct": -0.6063119796698491,
-      "market_cap": 128647897088,
+      "price": 324.489990234375,
+      "day_pct": -2.008221332333593,
+      "market_cap": 126064361472,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.28,
@@ -1971,13 +1971,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.029499121912611424,
+          "value": 0.03010367050360147,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 2.34,
+          "value": 2.33,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -1998,12 +1998,12 @@
     },
     "EXTR": {
       "symbol": "EXTR",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "EXTR",
       "industry": "Communication Equipment",
-      "price": 35.47999954223633,
-      "day_pct": 2.484115068991266,
-      "market_cap": 4654652928,
+      "price": 34.4900016784668,
+      "day_pct": -2.790298411901082,
+      "market_cap": 4524774400,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.099,
@@ -2066,7 +2066,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.033248021365686664,
+          "value": 0.03420236818878749,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2093,12 +2093,12 @@
     },
     "FN": {
       "symbol": "FN",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "FN",
       "industry": "Electronic Components",
-      "price": 335.3900146484375,
-      "day_pct": -1.4862674040724388,
-      "market_cap": 11979297792,
+      "price": 330.7200012207031,
+      "day_pct": -1.3924127802759978,
+      "market_cap": 11812497408,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.507,
@@ -2161,7 +2161,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.01600611349089668,
+          "value": -0.016232130545920202,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2188,12 +2188,12 @@
     },
     "GFS": {
       "symbol": "GFS",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "GFS",
       "industry": "Semiconductors",
-      "price": 38.0,
-      "day_pct": 0.02631829716099876,
-      "market_cap": 21183053824,
+      "price": 37.540000915527344,
+      "day_pct": -1.2105239065069884,
+      "market_cap": 20926627840,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.125,
@@ -2256,7 +2256,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.0202992450273066,
+          "value": 0.020547983329549192,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2283,12 +2283,12 @@
     },
     "GOOGL": {
       "symbol": "GOOGL",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Alphabet",
       "industry": "Internet Content & Information",
-      "price": 282.04998779296875,
-      "day_pct": -1.2257048326465347,
-      "market_cap": 3467522342912,
+      "price": 281.25,
+      "day_pct": -0.2836333372068678,
+      "market_cap": 3457687486464,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.247,
@@ -2351,7 +2351,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.005694844343358034,
+          "value": 0.00571104244594246,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2378,12 +2378,12 @@
     },
     "HPE": {
       "symbol": "HPE",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "HPE",
       "industry": "Communication Equipment",
-      "price": 49.439998626708984,
-      "day_pct": 0.6924646907414678,
-      "market_cap": 64943235072,
+      "price": 48.689998626708984,
+      "day_pct": -1.5169903333994594,
+      "market_cap": 63958052864,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.503,
@@ -2446,13 +2446,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.06399434822414385,
+          "value": 0.06498008951018712,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 4.52,
+          "value": 4.55,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -2473,12 +2473,12 @@
     },
     "IBM": {
       "symbol": "IBM",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "IBM",
       "industry": "Information Technology Services",
-      "price": 285.5899963378906,
-      "day_pct": 0.3795952814297454,
-      "market_cap": 269917061120,
+      "price": 279.2200012207031,
+      "day_pct": -2.2304685734338414,
+      "market_cap": 263896645632,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.047,
@@ -2541,7 +2541,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.051934471803425065,
+          "value": 0.053119280718512414,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2568,12 +2568,12 @@
     },
     "INTC": {
       "symbol": "INTC",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "INTC",
       "industry": "Semiconductors",
-      "price": 56.56999969482422,
-      "day_pct": -1.617391835088311,
-      "market_cap": 300669534208,
+      "price": 55.52000045776367,
+      "day_pct": -1.8561061388102096,
+      "market_cap": 295088783360,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.209,
@@ -2636,7 +2636,7 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.01253203125459774,
+          "value": 0.012769038379216014,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2663,12 +2663,12 @@
     },
     "KLAC": {
       "symbol": "KLAC",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "KLAC",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 137.2899932861328,
-      "day_pct": -1.5348199828315368,
-      "market_cap": 178883706880,
+      "price": 134.24000549316406,
+      "day_pct": -2.221565985957996,
+      "market_cap": 174909685760,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.289,
@@ -2731,13 +2731,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02257120042077697,
+          "value": 0.02308402752229609,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 1.97,
+          "value": 1.94,
           "color": "yellow",
           "label": "Forward PEG",
           "source": "yf"
@@ -2758,12 +2758,12 @@
     },
     "LITE": {
       "symbol": "LITE",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "LITE",
       "industry": "Communication Equipment",
-      "price": 620.4099731445312,
-      "day_pct": -1.0399916429938316,
-      "market_cap": 56261824512,
+      "price": 605.4400024414062,
+      "day_pct": -2.4129158703317,
+      "market_cap": 54904274944,
       "lights": {
         "revenue_growth_yoy": {
           "value": 1.365,
@@ -2826,7 +2826,7 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.006332890962752288,
+          "value": 0.006489476463597974,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -2853,12 +2853,12 @@
     },
     "LRCX": {
       "symbol": "LRCX",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "LRCX",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 175.83999633789062,
-      "day_pct": -2.968769918647296,
-      "market_cap": 219654209536,
+      "price": 172.2899932861328,
+      "day_pct": -2.0188825783049924,
+      "market_cap": 215219650560,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.544,
@@ -2921,13 +2921,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.029762070182081192,
+          "value": 0.03037531184066987,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 1.52,
+          "value": 1.47,
           "color": "yellow",
           "label": "Forward PEG",
           "source": "yf"
@@ -2948,12 +2948,12 @@
     },
     "MDB": {
       "symbol": "MDB",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "MDB",
       "industry": "Software - Infrastructure",
-      "price": 285.3699951171875,
-      "day_pct": 2.041761918152951,
-      "market_cap": 22974838784,
+      "price": 281.7200012207031,
+      "day_pct": -1.2790391277770818,
+      "market_cap": 22680981504,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.244,
@@ -3016,7 +3016,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02868442325954212,
+          "value": 0.02905606178832145,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3043,12 +3043,12 @@
     },
     "META": {
       "symbol": "META",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Meta",
       "industry": "Internet Content & Information",
-      "price": 705.1900024414062,
-      "day_pct": -2.337724141924258,
-      "market_cap": 1802635706368,
+      "price": 703.1300048828125,
+      "day_pct": -0.2921195070068938,
+      "market_cap": 1797369888768,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.261,
@@ -3111,13 +3111,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.015892839523146244,
+          "value": 0.015939401332486627,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 1.54,
+          "value": 1.51,
           "color": "yellow",
           "label": "Forward PEG",
           "source": "yf"
@@ -3138,12 +3138,12 @@
     },
     "MRVL": {
       "symbol": "MRVL",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "MRVL",
       "industry": "Semiconductors",
-      "price": 157.9600067138672,
-      "day_pct": -1.03996269521347,
-      "market_cap": 142051655680,
+      "price": 155.5399932861328,
+      "day_pct": -1.5320418617847054,
+      "market_cap": 139875368960,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.521,
@@ -3206,7 +3206,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.01212798254094943,
+          "value": 0.01231667886068395,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3233,12 +3233,12 @@
     },
     "MSFT": {
       "symbol": "MSFT",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Microsoft",
       "industry": "Software - Infrastructure",
-      "price": 462.1700134277344,
-      "day_pct": 0.07145701811461791,
-      "market_cap": 3432164360192,
+      "price": 457.30999755859375,
+      "day_pct": -1.0515645169395071,
+      "market_cap": 3396072898560,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.188,
@@ -3301,7 +3301,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.01746915173859737,
+          "value": 0.017654803589588115,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3328,12 +3328,12 @@
     },
     "MU": {
       "symbol": "MU",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "MU",
       "industry": "Semiconductors",
-      "price": 698.219970703125,
-      "day_pct": -1.983576243010321,
-      "market_cap": 789446000640,
+      "price": 680.030029296875,
+      "day_pct": -2.605187787443586,
+      "market_cap": 768879427584,
       "lights": {
         "revenue_growth_yoy": {
           "value": 3.663,
@@ -3396,7 +3396,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.07468908570339071,
+          "value": 0.07668692630426543,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3423,12 +3423,12 @@
     },
     "NOW": {
       "symbol": "NOW",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "NOW",
       "industry": "Software - Application",
-      "price": 81.0199966430664,
-      "day_pct": 0.9594973745375768,
-      "market_cap": 84092035072,
+      "price": 81.62999725341797,
+      "day_pct": 0.7529013029202059,
+      "market_cap": 84725161984,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.205,
@@ -3491,13 +3491,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.05648573013999515,
+          "value": 0.05606362842831765,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 1.28,
+          "value": 1.29,
           "color": "yellow",
           "label": "Forward PEG",
           "source": "yf"
@@ -3518,12 +3518,12 @@
     },
     "NVDA": {
       "symbol": "NVDA",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "NVIDIA",
       "industry": "Semiconductors",
-      "price": 136.6699981689453,
-      "day_pct": -2.455215492413676,
-      "market_cap": 3280079945728,
+      "price": 134.85000610351562,
+      "day_pct": -1.3316690493987537,
+      "market_cap": 3236400201728,
       "lights": {
         "revenue_growth_yoy": {
           "value": 1.032,
@@ -3586,7 +3586,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03872039770415155,
+          "value": 0.03924298358781096,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3613,12 +3613,12 @@
     },
     "ONTO": {
       "symbol": "ONTO",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ONTO",
       "industry": "Semiconductor Equipment & Materials",
-      "price": 168.72000122070312,
-      "day_pct": 0.915125759288804,
-      "market_cap": 8281507840,
+      "price": 164.49000549316406,
+      "day_pct": -2.5071098251153945,
+      "market_cap": 8073881600,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.878,
@@ -3681,7 +3681,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02990312933157834,
+          "value": 0.030672111912069654,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3708,12 +3708,12 @@
     },
     "ORCL": {
       "symbol": "ORCL",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "ORCL",
       "industry": "Software - Infrastructure",
-      "price": 113.41999816894531,
-      "day_pct": -1.5963941811404592,
-      "market_cap": 356076093440,
+      "price": 111.04000091552734,
+      "day_pct": -2.0983929570099535,
+      "market_cap": 348604203008,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.376,
@@ -3776,7 +3776,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.080656917240751,
+          "value": -0.08238569630596483,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3803,12 +3803,12 @@
     },
     "PANW": {
       "symbol": "PANW",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "PANW",
       "industry": "Software - Infrastructure",
-      "price": 522.9199829101562,
-      "day_pct": 2.9958030590429896,
-      "market_cap": 429317292032,
+      "price": 514.1699829101562,
+      "day_pct": -1.6732961611649388,
+      "market_cap": 422133563392,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.392,
@@ -3871,13 +3871,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.009941365230827637,
+          "value": 0.010110544079236521,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 17.0,
+          "value": 17.51,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -3898,12 +3898,12 @@
     },
     "PATH": {
       "symbol": "PATH",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "PATH",
       "industry": "Software - Infrastructure",
-      "price": 9.140000343322754,
-      "day_pct": -0.21833520111909088,
-      "market_cap": 4793024512,
+      "price": 9.050000190734863,
+      "day_pct": -0.9846843458123145,
+      "market_cap": 4745828352,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.122,
@@ -3966,7 +3966,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.07572608883832889,
+          "value": 0.07647916719260225,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -3993,12 +3993,12 @@
     },
     "PLTR": {
       "symbol": "PLTR",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "PLTR",
       "industry": "Software - Infrastructure",
-      "price": 212.9199981689453,
-      "day_pct": 2.1052123988619442,
-      "market_cap": 513030225920,
+      "price": 210.5399932861328,
+      "day_pct": -1.117793022393343,
+      "market_cap": 507295596544,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.959,
@@ -4061,7 +4061,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.007901982758871908,
+          "value": 0.0079913092635102,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4088,12 +4088,12 @@
     },
     "QCOM": {
       "symbol": "QCOM",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "QCOM",
       "industry": "Semiconductors",
-      "price": 160.3800048828125,
-      "day_pct": -1.6556272491579316,
-      "market_cap": 171606605824,
+      "price": 158.27999877929688,
+      "day_pct": -1.3093939640730579,
+      "market_cap": 169359605760,
       "lights": {
         "revenue_growth_yoy": {
           "value": -0.084,
@@ -4156,7 +4156,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.05041181228694937,
+          "value": 0.05108065740457236,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4183,12 +4183,12 @@
     },
     "SIMO": {
       "symbol": "SIMO",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "SIMO",
       "industry": "Semiconductors",
-      "price": 152.80999755859375,
-      "day_pct": 0.30852122357982736,
-      "market_cap": 5181517312,
+      "price": 153.52000427246094,
+      "day_pct": 0.46463367921654175,
+      "market_cap": 5205592576,
       "lights": {
         "revenue_growth_yoy": {
           "value": 1.315,
@@ -4251,7 +4251,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.0784104299061348,
+          "value": -0.07804779073052066,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4278,12 +4278,12 @@
     },
     "SMCI": {
       "symbol": "SMCI",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "SMCI",
       "industry": "Computer Hardware",
-      "price": 26.06999969482422,
-      "day_pct": -1.0250586795731098,
-      "market_cap": 17186058240,
+      "price": 25.649999618530273,
+      "day_pct": -1.6110474921767204,
+      "market_cap": 16909181952,
       "lights": {
         "revenue_growth_yoy": {
           "value": 2.975,
@@ -4346,7 +4346,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": -0.37807977310799573,
+          "value": -0.3842705707730266,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4373,12 +4373,12 @@
     },
     "SNOW": {
       "symbol": "SNOW",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "SNOW",
       "industry": "Software - Application",
-      "price": 306.8900146484375,
-      "day_pct": 1.0770106000389967,
-      "market_cap": 109314220032,
+      "price": 312.79998779296875,
+      "day_pct": 1.9257626062879618,
+      "market_cap": 111419359232,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.431,
@@ -4441,7 +4441,7 @@
           "source": null
         },
         "fcf_yield": {
-          "value": 0.010917920830891228,
+          "value": 0.010711639415506777,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4468,12 +4468,12 @@
     },
     "SNPS": {
       "symbol": "SNPS",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "SNPS",
       "industry": "Software - Infrastructure",
-      "price": 411.4100036621094,
-      "day_pct": -1.9658771214810633,
-      "market_cap": 78286700544,
+      "price": 405.2699890136719,
+      "day_pct": -1.492432024934498,
+      "market_cap": 77118324736,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.159,
@@ -4536,13 +4536,13 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03509799213540349,
+          "value": 0.03562974182084805,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
         },
         "forward_peg": {
-          "value": 30.47,
+          "value": 29.87,
           "color": "red",
           "label": "Forward PEG",
           "source": "yf"
@@ -4563,12 +4563,12 @@
     },
     "STX": {
       "symbol": "STX",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "STX",
       "industry": "Computer Hardware",
-      "price": 606.5800170898438,
-      "day_pct": 0.6337526150256956,
-      "market_cap": 139247173632,
+      "price": 599.9299926757812,
+      "day_pct": -1.0963144559174465,
+      "market_cap": 137720594432,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.61,
@@ -4631,7 +4631,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.02985338870134662,
+          "value": 0.030184301898671606,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4753,12 +4753,12 @@
     },
     "TSLA": {
       "symbol": "TSLA",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "Tesla",
       "industry": "Auto Manufacturers",
-      "price": 387.5400085449219,
-      "day_pct": 0.8588430133297686,
-      "market_cap": 1531851833344,
+      "price": 389.989990234375,
+      "day_pct": 0.6321880671500191,
+      "market_cap": 1541536088064,
       "lights": {
         "revenue_growth_yoy": {
           "value": -0.002,
@@ -4821,7 +4821,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.00215164412657646,
+          "value": 0.0021381270445244094,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4848,12 +4848,12 @@
     },
     "TSM": {
       "symbol": "TSM",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "TSMC",
       "industry": "Semiconductors",
-      "price": 341.3800048828125,
-      "day_pct": -0.3531893715555956,
-      "market_cap": 1770558193664,
+      "price": 339.0899963378906,
+      "day_pct": -0.6708092191011539,
+      "market_cap": 1758681104384,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.509,
@@ -4916,7 +4916,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.8232343270139398,
+          "value": 0.8287939634801144,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -4943,12 +4943,12 @@
     },
     "UMC": {
       "symbol": "UMC",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "UMC",
       "industry": "Semiconductors",
-      "price": 12.380000114440918,
-      "day_pct": -0.9599990844726514,
-      "market_cap": 31113570304,
+      "price": 12.3100004196167,
+      "day_pct": -0.5654256395568713,
+      "market_cap": 30937645056,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.256,
@@ -5011,7 +5011,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 2.200527690362745,
+          "value": 2.213040872247054,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -5038,12 +5038,12 @@
     },
     "VIAV": {
       "symbol": "VIAV",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "VIAV",
       "industry": "Communication Equipment",
-      "price": 32.560001373291016,
-      "day_pct": 0.33898492377599787,
-      "market_cap": 8007224832,
+      "price": 31.84000015258789,
+      "day_pct": -2.2113058671236474,
+      "market_cap": 7830160384,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.569,
@@ -5106,7 +5106,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.019107743720215297,
+          "value": 0.01953982964546132,
           "color": "red",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -5133,12 +5133,12 @@
     },
     "VRT": {
       "symbol": "VRT",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "VRT",
       "industry": "Electrical Equipment & Parts",
-      "price": 180.5800018310547,
-      "day_pct": -1.5644563450154858,
-      "market_cap": 69534212096,
+      "price": 176.1300048828125,
+      "day_pct": -2.464280043814304,
+      "market_cap": 67820691456,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.612,
@@ -5201,7 +5201,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.044786586431733603,
+          "value": 0.04591813992371927,
           "color": "green",
           "label": "FCF 殖利率",
           "source": "yf"
@@ -5228,12 +5228,12 @@
     },
     "WDC": {
       "symbol": "WDC",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "name": "WDC",
       "industry": "Computer Hardware",
-      "price": 352.82000732421875,
-      "day_pct": 0.5528962649365532,
-      "market_cap": 132068737024,
+      "price": 346.04998779296875,
+      "day_pct": -1.9188309593307085,
+      "market_cap": 129534558208,
       "lights": {
         "revenue_growth_yoy": {
           "value": 0.555,
@@ -5296,7 +5296,7 @@
           "source": "yf"
         },
         "fcf_yield": {
-          "value": 0.03247551310512334,
+          "value": 0.03311085519829343,
           "color": "yellow",
           "label": "FCF 殖利率",
           "source": "yf"
